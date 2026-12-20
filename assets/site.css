@@ -407,6 +407,9 @@ ol {
 .tool-card--tarot .tool-icon {
   background: #efe8fb;
 }
+.tool-card--license .tool-icon {
+  background: #e6ecfb;
+}
 
 /* ── 특징 ── */
 .feature-grid {

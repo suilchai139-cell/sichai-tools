@@ -6,7 +6,7 @@
 - 라이브 사이트: <https://suilchai139-cell.github.io/sichai-tools/>
 - 호스팅: GitHub Pages (정적 사이트, 서버비 0원)
 
-## 포함된 도구 4종
+## 포함된 도구 5종
 
 | 도구 | URL | 설명 |
 | --- | --- | --- |
@@ -14,15 +14,16 @@
 | 간편 엑셀 뷰어 | `/tools/excel-viewer/` | xlsx·xls·CSV 열어보기, 시트 전환·검색·정렬·CSV/이미지 저장 |
 | 길일 달력 | `/tools/goodday-calendar/` | 2026~2028 양력·음력, 손 없는 날, 목적별 길일 등급, 메모·D-day |
 | 오늘의 타로 | `/tools/tarot/` | 메이저 아르카나 22장, 총운·연애운·재물운·이직·학업운 |
+| 국가자격증 가이드 | `/tools/license-guide/` | 인기 국가자격증 24종 응시자격·시험 방식·진로·국비지원 팁, 검색·필터·즐겨찾기·체크리스트(localStorage) |
 
 ## 사이트 구성
 
 ```
-index.html            허브 메인 (도구 카드 4종·FAQ·JSON-LD)
+index.html            허브 메인 (도구 카드 5종·FAQ·JSON-LD)
 about.html            사이트 소개
 privacy.html          개인정보처리방침 (로컬 처리 원칙·광고 쿠키 안내)
 contact.html          문의 (suilchai139@gmail.com)
-sitemap.xml           검색엔진 사이트맵 (8개 URL)
+sitemap.xml           검색엔진 사이트맵 (9개 URL)
 robots.txt            크롤링 허용 + sitemap 안내
 ads.txt               Google AdSense 게시자 확인 (pub-1042313847602855)
 assets/               site.css, favicon.svg, og-image.png, apple-touch-icon.png
@@ -31,7 +32,9 @@ tools/{slug}/index.html   도구별 단일 HTML (CSS·JS 인라인 번들)
 ```
 
 도구 페이지는 기존 앱인토스 미니앱(`pdftool80`, `sheet80`, `goodday80`, `tarot80`)의
-검증된 React 소스를 토스 SDK 없이(브라우저 API + localStorage 브리지로 교체) 번들한 것입니다.
+검증된 React 소스를 토스 SDK 없이(브라우저 API + localStorage 브리지로 교체) 번들한 것이고,
+국가자격증 가이드(`/tools/license-guide/`)는 순수 HTML·CSS·JS 단일 파일로 새로 제작했습니다.
+가이드의 시험 일정·응시료·합격률 등은 "참고 기준"이며 Q-net·주관기관 공식 공고 확인을 안내합니다.
 
 ## 배포 메모
 
