@@ -931,7 +931,7 @@ table.cmp tr:last-child td{border-bottom:none}
     var fav = isFav(d.id);
     var badges = '<span class="badge badge--kind-'+d.kindType+'">'+esc(d.kind)+'</span>';
     badges += '<span class="badge badge--cat">'+esc((CATS.filter(function(c){return c.id===d.cat;})[0]||{name:""}).name)+'</span>';
-    if(d.grade) badges += '<span class="badge badge--grade">'+esc(d.grade)+'</span>';
+    if(d.grade && d.grade !== d.kind) badges += '<span class="badge badge--grade">'+esc(d.grade)+'</span>';
     var tags = d.tags.map(function(t){ return '<span class="tag tag--quick">'+esc(quickName[t]||t)+'</span>'; }).join("");
     var prog = checks.length ? '<span class="card-progress">✓ 체크 '+checks.length+'/'+d.checklist.length+'</span>' : "";
     return '<article class="card" data-cat="'+d.cat+'" data-id="'+d.id+'">'
@@ -1000,7 +1000,7 @@ table.cmp tr:last-child td{border-bottom:none}
       + '<div class="sheet-badges">'
       + '<span class="badge badge--kind-'+d.kindType+'">'+esc(d.kind)+'</span>'
       + '<span class="badge badge--cat">'+esc(catName)+'</span>'
-      + (d.grade?'<span class="badge badge--grade">'+esc(d.grade)+'</span>':'')
+      + ((d.grade && d.grade !== d.kind)?'<span class="badge badge--grade">'+esc(d.grade)+'</span>':'')
       + d.tags.map(function(t){ return '<span class="tag tag--quick">'+esc(quickName[t]||t)+'</span>'; }).join("")
       + '</div>'
       + '<div class="sheet-body">'
