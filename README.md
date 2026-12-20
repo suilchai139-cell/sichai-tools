@@ -1,0 +1,49 @@
+# 시차이 도구함 (Sichai Tools)
+
+설치·회원가입 없이 브라우저에서 바로 쓰는 무료 웹 도구 허브입니다.
+모든 파일과 입력값은 **기기 브라우저 안에서만** 처리되며 서버로 전송되지 않습니다.
+
+- 라이브 사이트: <https://suilchai139-cell.github.io/sichai-tools/>
+- 호스팅: GitHub Pages (정적 사이트, 서버비 0원)
+
+## 포함된 도구 4종
+
+| 도구 | URL | 설명 |
+| --- | --- | --- |
+| 초간단 PDF | `/tools/pdf/` | 사진(JPG·PNG)→PDF, PDF 합치기, 페이지 추출 |
+| 간편 엑셀 뷰어 | `/tools/excel-viewer/` | xlsx·xls·CSV 열어보기, 시트 전환·검색·정렬·CSV/이미지 저장 |
+| 길일 달력 | `/tools/goodday-calendar/` | 2026~2028 양력·음력, 손 없는 날, 목적별 길일 등급, 메모·D-day |
+| 오늘의 타로 | `/tools/tarot/` | 메이저 아르카나 22장, 총운·연애운·재물운·이직·학업운 |
+
+## 사이트 구성
+
+```
+index.html            허브 메인 (도구 카드 4종·FAQ·JSON-LD)
+about.html            사이트 소개
+privacy.html          개인정보처리방침 (로컬 처리 원칙·광고 쿠키 안내)
+contact.html          문의 (suilchai139@gmail.com)
+sitemap.xml           검색엔진 사이트맵 (8개 URL)
+robots.txt            크롤링 허용 + sitemap 안내
+ads.txt               Google AdSense 게시자 확인 (pub-1042313847602855)
+assets/               site.css, favicon.svg, og-image.png, apple-touch-icon.png
+tools/{slug}/index.html   도구별 단일 HTML (CSS·JS 인라인 번들)
+.nojekyll             Jekyll 빌드 건너뛰기
+```
+
+도구 페이지는 기존 앱인토스 미니앱(`pdftool80`, `sheet80`, `goodday80`, `tarot80`)의
+검증된 React 소스를 토스 SDK 없이(브라우저 API + localStorage 브리지로 교체) 번들한 것입니다.
+
+## 배포 메모
+
+GitHub Pages가 `gh-pages` 브랜치(/)에서 배포되도록 설정되어 있습니다.
+사이트를 수정할 때는 `main`과 `gh-pages` 브랜치를 같은 내용으로 함께 푸시하거나,
+저장소 Settings → Pages → Source를 `main`으로 바꾸면 `main`만 푸시해도 됩니다.
+
+```bash
+git push origin main
+git push origin main:gh-pages
+```
+
+## 문의
+
+이메일: <suilchai139@gmail.com>
