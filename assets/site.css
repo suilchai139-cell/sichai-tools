@@ -410,6 +410,9 @@ ol {
 .tool-card--license .tool-icon {
   background: #e6ecfb;
 }
+.tool-card--travel .tool-icon {
+  background: #dff2f7;
+}
 
 /* ── 특징 ── */
 .feature-grid {
