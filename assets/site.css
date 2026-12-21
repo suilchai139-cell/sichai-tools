@@ -413,6 +413,9 @@ ol {
 .tool-card--travel .tool-icon {
   background: #dff2f7;
 }
+.tool-card--discount .tool-icon {
+  background: #e0f3ee;
+}
 
 /* ── 특징 ── */
 .feature-grid {
