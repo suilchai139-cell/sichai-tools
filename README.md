@@ -6,7 +6,7 @@
 - 라이브 사이트: <https://suilchai139-cell.github.io/sichai-tools/>
 - 호스팅: GitHub Pages (정적 사이트, 서버비 0원)
 
-## 포함된 도구 8종
+## 포함된 도구 12종
 
 | 도구 | URL | 설명 |
 | --- | --- | --- |
@@ -18,15 +18,19 @@
 | 여행 생존 회화 | `/tools/travel-phrases/` | 12개국(영·일·중·태·베·스·프·이·독·인니·포·튀) 생존 필수 문장 50개·한글 발음·음성 듣기·큰 글씨 보여 주기 카드·즐겨찾기(localStorage) |
 | 우리동네 할인지도 | `/tools/discount-map/` | 전국 착한가격업소 12,935곳(대표 메뉴·가격) + 온누리상품권 가맹점 208,185곳·4,387개 시장·상점가, 시도·시군구·업종·검색 필터, 카카오맵·네이버지도 링크, 주소 복사, Leaflet·OSM 시군구 중심 지도 |
 | 대본 계산기 | `/tools/script-calc/` | 숏폼·오디오 대본 글자 수(공백 포함·제외·UTF-8·EUC-KR·단어·문장·문단·줄), 속도별 낭독 시간(숏폼 420자·일반 350자·수면 280자 + 슬라이더 120~600자), 목표 시간(15초·30초·60초·3분·10분·직접) 초과·부족 게이지, 3초 훅 구간, TTS·프롬프터용 1문장 1줄 호흡 컷, 특수문자·해시태그·URL 제거, 샘플 프리셋 3종, 결과 텍스트·이미지 저장, localStorage 자동 저장 |
+| 구독료 컷 | `/tools/subcut/` | 인기 구독 프리셋 38종, 카드 결제 문자에서 가맹점·금액·결제일 자동 추출, 월·연 구독료 합계, 결제 D-Day·7일 알림, 결제일 달력, 해지 체크리스트, 절약액·절약 리포트 PNG, localStorage 자동 저장 |
+| 인테리어 견적표 | `/tools/homeq/` | 평수(10~80평)·주거 유형·등급·연식 30초 예상 견적 범위, 12개 공정별 최소~최대 금액과 금액 직접 조정, 예비비·부가세 10%, 업체 A·B·C 비교(적정·낮음·높음), 계약 전 체크리스트 12항목, 예산 요약표 PNG, localStorage 자동 저장 |
+| 사장님 순이익 장부 | `/tools/profit/` | 매출·지출 10초 기록, 채널 7종 수수료율 자동 차감·설정, 오늘 요약·채널별 순이익·지출 비중·6개월 추이, 하루 본전(손익분기) 매출, 일반·간이과세 부가세·종합소득세 적립금 참고 계산, 월간 리포트 PNG, localStorage 자동 저장 |
+| 우리집 관리비 분석기 | `/tools/aptfee/` | 관리비 항목 입력·고지서 텍스트 자동 입력, ㎡당·평당·1인당 단가와 계절별·난방 방식별 참고 범위 진단, 항목별 비중 TOP 3, 절약 팁 체크리스트, 월별 추이, 장기수선충당금 반환 계산·반환 요청 문구, localStorage 자동 저장 |
 
 ## 사이트 구성
 
 ```
-index.html            허브 메인 (도구 카드 8종·FAQ·JSON-LD)
+index.html            허브 메인 (도구 카드 12종·FAQ·JSON-LD)
 about.html            사이트 소개
 privacy.html          개인정보처리방침 (로컬 처리 원칙·광고 쿠키 안내)
 contact.html          문의 (suilchai139@gmail.com)
-sitemap.xml           검색엔진 사이트맵 (12개 URL)
+sitemap.xml           검색엔진 사이트맵 (16개 URL)
 robots.txt            크롤링 허용 + sitemap 안내
 ads.txt               Google AdSense 게시자 확인 (pub-1042313847602855)
 assets/               site.css, favicon.svg, og-image.png, apple-touch-icon.png
@@ -39,6 +43,10 @@ tools/discount-map/data/  우리동네 할인지도 정적 데이터 (meta.json,
 검증된 React 소스를 토스 SDK 없이(브라우저 API + localStorage 브리지로 교체) 번들한 것이고,
 국가자격증 가이드(`/tools/license-guide/`)와 대본 계산기(`/tools/script-calc/`)는 순수 HTML·CSS·JS 단일 파일로 새로 제작했습니다.
 대본 계산기는 외부 라이브러리·CDN 없이 브라우저 로컬에서만 계산하며(서버 전송 0건), 대본은 localStorage에만 자동 저장됩니다.
+9~12호(`/tools/subcut/`, `/tools/homeq/`, `/tools/profit/`, `/tools/aptfee/`)는 기존 앱인토스 미니앱(`subcut80`, `homeq80`, `profit80`, `aptfee80`)의
+검증된 React 소스를 `work/hub-build/build-9-12.mjs`로 토스 SDK 없이(웹 전용 브리지: localStorage·클립보드·PNG 다운로드) 번들한 단일 HTML입니다.
+각 페이지에는 허브 상단바·히어로·가이드·표·FAQ(JSON-LD FAQPage)가 포함되고, 앱 하단 탭바는 `position: sticky`로 웹 페이지 안에서 동작합니다.
+브리지에서 토스 SDK 의존성을 제거했는지 빌드 요약의 `hasTossSdk: false`로 확인합니다.
 결과 이미지 저장은 브라우저 내장 `<canvas>`로 PNG를 만들어 내려받습니다.
 여행 생존 회화(`/tools/travel-phrases/`)는 `apps/talk80` 소스를 `apps/talk80/tools/build-web.mjs`로
 웹 전용 브리지와 함께 번들한 단일 HTML입니다(토스 SDK 의존성 0건, 서버 전송 없음).

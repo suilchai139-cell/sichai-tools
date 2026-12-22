@@ -419,6 +419,18 @@ ol {
 .tool-card--script .tool-icon {
   background: #ffe7d1;
 }
+.tool-card--subcut .tool-icon {
+  background: #d4f0eb;
+}
+.tool-card--homeq .tool-icon {
+  background: #dde5ff;
+}
+.tool-card--profit .tool-icon {
+  background: #d5f0e1;
+}
+.tool-card--aptfee .tool-icon {
+  background: #d9f2e8;
+}
 
 /* ── 특징 ── */
 .feature-grid {
