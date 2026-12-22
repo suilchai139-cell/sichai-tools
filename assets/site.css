@@ -416,6 +416,9 @@ ol {
 .tool-card--discount .tool-icon {
   background: #e0f3ee;
 }
+.tool-card--script .tool-icon {
+  background: #ffe7d1;
+}
 
 /* ── 특징 ── */
 .feature-grid {

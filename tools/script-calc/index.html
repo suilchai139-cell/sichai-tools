@@ -1,0 +1,1298 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>대본 글자 수 &amp; 낭독 시간 계산기 — 숏폼·오디오 대본 계산 | 시차이 도구함</title>
+<meta name="description" content="쇼츠·릴스·유튜브·수면 낭독 대본을 붙여넣으면 공백 포함·제외 글자 수, 바이트(UTF-8·EUC-KR), 단어·문장·문단 수와 속도별 낭독 시간을 실시간으로 계산합니다. 목표 시간(15초·30초·60초·3분·10분) 초과·부족 게이지, 3초 훅 구간 미리보기, TTS·프롬프터용 1문장 1줄 호흡 컷, 특수문자·해시태그·URL 제거, 결과 이미지 저장까지 무료. 회원가입 없이 모든 처리는 내 브라우저에서만 이뤄집니다.">
+<meta name="keywords" content="대본 글자 수, 글자 수 세기, 낭독 시간 계산기, 발표 시간 계산, 쇼츠 대본 글자 수, 릴스 대본, 유튜브 대본, TTS 대본, 프롬프터 대본, 호흡 컷, 공백 제외 글자 수, 바이트 계산, UTF-8, EUC-KR, 숏폼 대본, 오디오북 낭독, 수면 낭독, 크리에이터 도구">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-1042313847602855">
+<meta name="author" content="시차이 도구함">
+<meta name="theme-color" content="#faf6f0">
+<link rel="canonical" href="https://suilchai139-cell.github.io/sichai-tools/tools/script-calc/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="시차이 도구함">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="대본 글자 수 &amp; 낭독 시간 계산기 — 숏폼·오디오 대본 계산 | 시차이 도구함">
+<meta property="og:description" content="대본을 붙여넣으면 글자 수와 속도별 낭독 시간, 목표 시간 초과·부족 게이지, 3초 훅 구간, TTS용 1문장 1줄 호흡 컷까지 한 번에. 설치·회원가입 없는 무료 웹 도구.">
+<meta property="og:url" content="https://suilchai139-cell.github.io/sichai-tools/tools/script-calc/">
+<meta property="og:image" content="https://suilchai139-cell.github.io/sichai-tools/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="시차이 도구함 — 대본 글자 수 &amp; 낭독 시간 계산기">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="대본 글자 수 &amp; 낭독 시간 계산기 — 숏폼·오디오 대본 계산 | 시차이 도구함">
+<meta name="twitter:description" content="대본을 붙여넣으면 글자 수·낭독 시간·목표 시간 게이지·3초 훅·TTS 호흡 컷을 실시간으로. 무료 웹 도구.">
+<meta name="twitter:image" content="https://suilchai139-cell.github.io/sichai-tools/assets/og-image.png">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"대본 글자 수 & 낭독 시간 계산기","url":"https://suilchai139-cell.github.io/sichai-tools/tools/script-calc/","description":"쇼츠·릴스·유튜브·수면 낭독 대본을 붙여넣으면 공백 포함·제외 글자 수, UTF-8·EUC-KR 바이트, 단어·문장·문단·줄 수와 속도별 낭독 시간을 실시간으로 계산하는 무료 웹 도구. 목표 시간 초과·부족 게이지, 3초 훅 구간 미리보기, TTS·프롬프터용 1문장 1줄 호흡 컷, 특수문자·해시태그·URL 제거, 결과 이미지 저장, localStorage 자동 저장을 지원합니다.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","browserRequirements":"JavaScript 지원 브라우저 (PC·모바일)","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"featureList":["공백 포함·제외 글자 수와 바이트 계산","속도별 낭독 시간(숏폼 420자·일반 350자·수면 280자, 직접 조절)","목표 시간(15초·30초·60초·3분·10분·직접 입력) 초과·부족 게이지","3초 훅 구간 미리보기","TTS·프롬프터용 1문장 1줄 호흡 컷","특수문자·해시태그·URL 일괄 제거","샘플 대본 프리셋","localStorage 자동 저장","결과 텍스트·이미지 저장"],"isPartOf":{"@type":"WebSite","name":"시차이 도구함","url":"https://suilchai139-cell.github.io/sichai-tools/"},"publisher":{"@type":"Organization","name":"시차이 도구함","url":"https://suilchai139-cell.github.io/sichai-tools/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"시차이 도구함","item":"https://suilchai139-cell.github.io/sichai-tools/"},{"@type":"ListItem","position":2,"name":"대본 글자 수 & 낭독 시간 계산기","item":"https://suilchai139-cell.github.io/sichai-tools/tools/script-calc/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"대본 계산기는 정말 무료인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 글자 수·바이트 분석, 속도별 낭독 시간, 목표 시간 게이지, 3초 훅 구간, 1문장 1줄 호흡 컷, 특수문자·해시태그·URL 제거, 결과 이미지 저장까지 모두 무료이고 회원가입이나 앱 설치가 필요 없습니다. 사이트 운영 비용은 광고 수익으로 충당합니다."}},{"@type":"Question","name":"낭독 시간은 어떻게 계산되나요?","acceptedAnswer":{"@type":"Answer","text":"공백을 제외한 글자 수를 분당 글자 수(CPM)로 나눠 계산합니다. 기본값은 숏폼 빠르게 1.2배(분당 420자), 유튜브·발표 일반 1.0배(분당 350자), 수면·오디오북 낭독 0.8배(분당 280자)이고, 슬라이더로 분당 120~600자까지 직접 조절할 수 있습니다. 말의 속도는 사람과 문장에 따라 달라지므로 실제 녹음으로 한 번 확인하는 것이 가장 정확합니다."}},{"@type":"Question","name":"60초 쇼츠·릴스 대본은 몇 자 정도여야 하나요?","acceptedAnswer":{"@type":"Answer","text":"숏폼 빠르게(분당 420자) 기준으로 60초면 공백 제외 약 420자, 30초면 약 210자입니다. 일반 말하기 속도(분당 350자)라면 60초에 약 350자, 수면 낭독(분당 280자)이라면 3분에 약 840자입니다. 대본을 붙여넣고 목표 시간을 고르면 권장 글자 수와 초과·부족 분량을 게이지로 바로 보여 줍니다."}},{"@type":"Question","name":"글자 수의 공백 포함과 공백 제외는 어떻게 다른가요?","acceptedAnswer":{"@type":"Answer","text":"공백 포함 글자 수는 띄어쓰기와 줄바꿈까지 한 글자씩 세고, 공백 제외 글자 수는 띄어쓰기·줄바꿈·탭을 모두 빼고 셉니다. 낭독 시간은 말할 때 시간이 들지 않는 공백을 빼고 계산합니다. UTF-8 바이트는 한글 3바이트·영문 1바이트·이모지 4바이트, EUC-KR은 영문 1바이트·한글 2바이트 기준으로 표시합니다."}},{"@type":"Question","name":"3초 훅 구간은 어떻게 정해지나요?","acceptedAnswer":{"@type":"Answer","text":"현재 선택한 속도로 3초 동안 읽히는 글자 수(분당 420자면 약 21자, 350자면 약 18자, 280자면 약 15자)를 15~20자 범위로 맞춰 대본의 첫부분을 강조 표시합니다. 숏폼은 첫 3초에 계속 볼지 결정되므로 이 구간 안에 결과·궁금증·숫자 같은 핵심을 배치해 보세요."}},{"@type":"Question","name":"TTS·프롬프터용 1문장 1줄 호흡 컷은 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"대본을 문장 끝 마침표·물음표·느낌표·말줄임표 기준으로 잘라 문장마다 한 줄씩 배치하는 기능입니다. 텍스트 음성 변환(TTS)이나 프롬프터는 줄바꿈을 쉼표처럼 읽는 경우가 많아, 문장별로 줄을 나누면 호흡이 자연스러워지고 중간에 어색하게 끊기는 일이 줄어듭니다. 결과를 복사하거나 대본에 바로 반영할 수 있습니다."}},{"@type":"Question","name":"입력한 대본과 설정은 어디에 저장되나요?","acceptedAnswer":{"@type":"Answer","text":"대본과 속도·목표 시간 설정은 사용자의 브라우저 로컬 저장소(localStorage)에만 자동 저장되며 서버로 전송되지 않습니다. 새로고침하거나 다시 열어도 이어서 쓸 수 있고, 브라우저 기록을 지우면 함께 사라지며 다른 기기와 동기화되지 않습니다."}}]}]}
+</script>
+<style>
+.hub-skip{position:absolute;left:-9999px;top:0;padding:10px 14px;background:#111827;color:#fff;font-size:14px;border-radius:0 0 10px 0;z-index:9999;text-decoration:none}
+.hub-skip:focus{left:0}
+.hub-top{width:100%;background:#fff;border-bottom:1px solid rgba(17,24,39,.10);position:relative;z-index:30}
+.hub-top-inner{max-width:1040px;margin:0 auto;padding:9px 20px;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px}
+.hub-back{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;letter-spacing:-.01em;color:#1f2937;text-decoration:none;padding:7px 10px;margin-left:-10px;border-radius:10px;line-height:1.2;white-space:nowrap}
+.hub-back:hover,.hub-back:focus-visible{background:rgba(17,24,39,.06)}
+.hub-top-note{font-size:12px;font-weight:600;color:#6b7280;white-space:nowrap;letter-spacing:-.01em}
+.hub-foot{width:100%;margin-top:4px;border-top:1px solid rgba(17,24,39,.10);background:#fff;color:#374151}
+.hub-foot-inner{max-width:1040px;margin:0 auto;padding:18px 20px 30px;display:flex;flex-direction:column;gap:10px;text-align:left}
+.hub-foot-notice{margin:0;font-size:13px;line-height:1.55;font-weight:600;color:#374151;word-break:keep-all}
+.hub-foot-links{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 14px}
+.hub-foot-links li{margin:0;padding:0;list-style:none}
+.hub-foot-links a{font-size:13px;color:#4b5563;text-decoration:none;padding:3px 0;display:inline-block}
+.hub-foot-links a:hover,.hub-foot-links a:focus-visible{color:#111827;text-decoration:underline}
+.hub-foot-copy{margin:0;font-size:12px;color:#9ca3af}
+.hub-foot-tools{margin:0;font-size:12.5px;color:#6b7280;line-height:1.6}
+.hub-foot-tools a{color:#4b5563;text-decoration:none;font-weight:600}
+.hub-foot-tools a:hover{text-decoration:underline}
+[hidden]{display:none !important}
+
+:root{
+  --bg:#faf6f0;--bg-deep:#f3ebe0;--card:#ffffff;--ink:#2a1c10;--ink-2:#4b3625;--sub:#7c6753;--sub-2:#ab9885;
+  --line:#e9dccb;--line-soft:#f5ede3;
+  --primary:#c2410c;--primary-dark:#9a3412;--primary-soft:#ffedd5;
+  --amber:#b45309;--amber-soft:#fef3c7;--green:#15803d;--green-soft:#dcfce7;--red:#b91c1c;--red-soft:#fee2e2;
+  --violet:#6d28d9;--violet-soft:#ede9fe;
+  --shadow-card:0 1px 2px rgba(42,28,16,.04),0 10px 26px rgba(42,28,16,.07);
+  --radius-card:18px;
+  --safe-top:env(safe-area-inset-top,0px);
+  font-family:Pretendard,Pretendard Variable,-apple-system,BlinkMacSystemFont,Apple SD Gothic Neo,Noto Sans KR,Malgun Gothic,system-ui,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{font-size:15px;line-height:1.55;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere;overflow-x:hidden}
+button{font:inherit;color:inherit;border:none;background:none;cursor:pointer;padding:0}
+button:disabled{cursor:default}
+ul,ol,li{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4,p,pre{margin:0}
+a{color:var(--primary-dark);text-decoration:none}
+textarea,input{font:inherit;color:inherit}
+:focus-visible{outline:2px solid var(--primary);outline-offset:2px}
+
+/* ── 히어로 ── */
+.sc-hero{padding:32px 0 24px;background:radial-gradient(70% 90% at 100% 0%,rgba(194,65,12,.14),transparent 60%),radial-gradient(60% 80% at 0% 10%,rgba(245,158,11,.14),transparent 58%),linear-gradient(180deg,#fff 0%,#faf6f0 100%);border-bottom:1px solid var(--line)}
+.sc-wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 20px}
+.sc-eyebrow{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:var(--primary-soft);border:1px solid #f7cba3;color:var(--primary-dark);font-size:12.5px;font-weight:700}
+.sc-hero h1{margin-top:14px;font-size:clamp(26px,4.6vw,40px);line-height:1.2;letter-spacing:-.04em;font-weight:800;color:#2a1c10}
+.sc-lead{margin-top:12px;max-width:760px;color:var(--ink-2);font-size:clamp(14.5px,2vw,16.5px);line-height:1.7;word-break:keep-all}
+.sc-stats{margin-top:16px;display:flex;flex-wrap:wrap;gap:8px}
+.sc-stats span{display:inline-flex;align-items:center;gap:5px;padding:6px 11px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:12.5px;font-weight:700;color:var(--ink-2)}
+
+/* ── 앱 레이아웃 ── */
+.sc-app{padding:20px 0 34px;background:var(--bg)}
+.sc-grid{display:grid;grid-template-columns:minmax(0,1.18fr) minmax(0,1fr);gap:16px;align-items:start}
+.sc-col{display:flex;flex-direction:column;gap:14px;min-width:0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-card);padding:16px;box-shadow:var(--shadow-card);min-width:0}
+.card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:12px}
+.section-title{font-size:15.5px;font-weight:800;letter-spacing:-.02em;color:var(--ink)}
+.sub-meta{font-size:12px;font-weight:700;color:var(--sub);white-space:nowrap}
+.save-badge{font-size:11.5px;font-weight:700;color:var(--sub);background:var(--line-soft);border-radius:999px;padding:4px 9px;white-space:nowrap;max-width:60%;overflow:hidden;text-overflow:ellipsis}
+.save-badge.is-saved{color:var(--green);background:var(--green-soft)}
+.badge-soft{font-size:12.5px;font-weight:800;color:var(--primary-dark);background:var(--primary-soft);border-radius:999px;padding:4px 10px;white-space:nowrap}
+
+/* ── 편집기 ── */
+.preset-row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px}
+.pill-btn{display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-size:12.5px;font-weight:800;color:var(--ink-2);white-space:nowrap;transition:background .12s,border-color .12s,color .12s,transform .1s}
+.pill-btn:hover{background:var(--line-soft)}
+.pill-btn:active{transform:scale(.97)}
+.pill-btn--sample{border-color:#f7cba3;background:#fff7ef;color:var(--primary-dark)}
+.pill-btn--sample:hover{background:var(--primary-soft)}
+.pill-btn--ghost{color:var(--sub)}
+#script{display:block;width:100%;min-height:270px;padding:14px;border-radius:14px;border:1.5px solid var(--line);background:#fffdfa;font-size:15.5px;line-height:1.75;color:var(--ink);resize:vertical;outline:none;letter-spacing:-.005em}
+#script::placeholder{color:var(--sub-2)}
+#script:focus{border-color:var(--primary);background:#fff;box-shadow:0 0 0 3px rgba(194,65,12,.10)}
+.editor-foot{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:8px;font-size:12px;color:var(--sub);line-height:1.5}
+.editor-foot b{color:var(--ink-2);font-weight:800}
+.clean-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.tool-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:44px;padding:0 14px;border-radius:13px;border:1.5px solid var(--line);background:#fff;font-size:13.5px;font-weight:800;color:var(--ink-2);line-height:1.25;transition:background .12s,border-color .12s,transform .1s}
+.tool-btn:hover{background:var(--line-soft)}
+.tool-btn:active{transform:scale(.98)}
+.tool-btn--primary{background:linear-gradient(135deg,#e05a1c,#9a3412);border-color:#9a3412;color:#fff;box-shadow:0 5px 14px rgba(154,52,18,.24)}
+.tool-btn--primary:hover{background:linear-gradient(135deg,#d24f14,#8a2e10)}
+.tool-btn--soft{background:var(--primary-soft);border-color:#f7cba3;color:var(--primary-dark)}
+.tool-btn--flex{flex:1 1 160px}
+
+.sub-box{margin-top:14px;padding:13px 14px;border-radius:14px;background:#fffaf4;border:1px solid var(--line-soft)}
+.sub-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px}
+.sub-head h3{font-size:14px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.hook-text{font-size:15.5px;line-height:1.7;color:var(--ink-2);word-break:keep-all;white-space:pre-wrap;overflow-wrap:anywhere}
+.hook-text.is-empty,.breath-out.is-empty{color:var(--sub);font-size:13.5px;font-weight:500}
+.hook-hl{background:linear-gradient(transparent 52%,#fcd34d 52%);font-weight:900;color:#2a1c10;border-radius:3px}
+.hook-rest{color:var(--sub-2)}
+.hook-tip{margin-top:8px;font-size:12px;line-height:1.55;color:var(--sub)}
+.breath-out{display:block;max-height:180px;overflow:auto;padding:10px 12px;border-radius:11px;background:#fff;border:1px dashed var(--line);font-family:inherit;font-size:13.5px;line-height:1.7;color:var(--ink-2);white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
+.breath-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.breath-actions .tool-btn{flex:1 1 130px;min-height:42px;font-size:13px}
+
+/* ── 결과: 낭독 시간 ── */
+.time-hero{display:flex;flex-direction:column;gap:3px;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,#fff3e6,#ffe6cf);border:1px solid #f7cba3;margin-bottom:12px}
+.time-label{font-size:12.5px;font-weight:800;color:var(--primary-dark)}
+.time-big{font-size:clamp(34px,7vw,46px);font-weight:900;letter-spacing:-.04em;color:#2a1c10;line-height:1.15}
+.time-sub{font-size:12px;color:var(--sub);font-weight:600}
+.speed-list{display:flex;flex-direction:column;gap:7px}
+.speed-btn{display:flex;align-items:center;justify-content:space-between;gap:10px;width:100%;min-height:52px;padding:8px 12px;border-radius:13px;border:1.5px solid var(--line);background:#fff;text-align:left;transition:background .12s,border-color .12s,box-shadow .12s}
+.speed-btn:hover{background:var(--line-soft)}
+.speed-btn.is-on{background:var(--primary-soft);border-color:var(--primary);box-shadow:0 3px 10px rgba(194,65,12,.12)}
+.speed-info{display:flex;flex-direction:column;gap:1px;min-width:0}
+.speed-info b{font-size:13.5px;font-weight:800;color:var(--ink);letter-spacing:-.01em}
+.speed-info small{font-size:11.5px;color:var(--sub);font-weight:600;line-height:1.35}
+.speed-time{flex:none;font-size:16px;font-weight:900;color:var(--primary-dark);letter-spacing:-.02em;white-space:nowrap}
+.speed-btn.is-on .speed-time{color:#7c2d12}
+.slider-row{margin-top:13px;padding-top:12px;border-top:1px solid var(--line-soft)}
+.slider-row label{display:block;font-size:12.5px;font-weight:800;color:var(--ink-2);margin-bottom:6px}
+.slider-row label b{color:var(--primary-dark);font-weight:900}
+#cpmRange{width:100%;height:28px;accent-color:var(--primary);cursor:pointer}
+.slider-ticks{display:flex;justify-content:space-between;font-size:11px;color:var(--sub-2);font-weight:600;margin-top:-2px}
+
+/* ── 결과: 통계 ── */
+.stat-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.stat{display:flex;flex-direction:column;gap:2px;padding:10px 8px;border-radius:12px;background:#fffaf4;border:1px solid var(--line-soft);min-width:0}
+.stat-label{font-size:11px;font-weight:700;color:var(--sub);letter-spacing:-.01em;line-height:1.3}
+.stat-value{font-size:clamp(14px,3.4vw,17px);font-weight:900;color:var(--ink);letter-spacing:-.03em;line-height:1.25;font-variant-numeric:tabular-nums}
+.stat-unit{font-size:10.5px;font-weight:700;color:var(--sub-2);margin-left:1px}
+
+/* ── 목표 시간 게이지 ── */
+.goal-chips{display:flex;flex-wrap:wrap;gap:6px}
+.goal-chip{display:inline-flex;align-items:center;justify-content:center;min-height:38px;padding:0 12px;border-radius:999px;border:1.5px solid var(--line);background:#fff;font-size:13px;font-weight:800;color:var(--ink-2);white-space:nowrap;transition:background .12s,border-color .12s,color .12s}
+.goal-chip:hover{background:var(--line-soft)}
+.goal-chip[aria-pressed="true"]{background:var(--primary-dark);border-color:var(--primary-dark);color:#fff}
+.custom-goal{display:flex;align-items:center;gap:8px;margin-top:10px}
+.custom-goal label{font-size:12.5px;font-weight:800;color:var(--ink-2);white-space:nowrap}
+#customSec{width:108px;height:42px;padding:0 10px;border-radius:11px;border:1.5px solid var(--line);background:#fffdfa;font-size:14.5px;font-weight:800;color:var(--ink);outline:none}
+#customSec:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(194,65,12,.10)}
+.custom-goal span{font-size:12px;color:var(--sub);font-weight:600}
+.gauge-wrap{margin-top:12px}
+.gauge-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px;margin-bottom:7px}
+.gauge-top #goalStatus{font-size:13.5px;font-weight:800;color:var(--ink);line-height:1.4}
+.gauge-top #goalPct{font-size:19px;font-weight:900;color:var(--primary-dark);letter-spacing:-.02em;white-space:nowrap;font-variant-numeric:tabular-nums}
+.gauge{position:relative;height:18px;border-radius:999px;background:#f1e6d8;overflow:hidden}
+.gauge-fill{height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,#f59e0b,#c2410c);transition:width .2s ease,background .2s ease}
+.gauge-wrap.is-good .gauge-fill{background:linear-gradient(90deg,#22c55e,#15803d)}
+.gauge-wrap.is-over .gauge-fill{background:linear-gradient(90deg,#f97316,#b91c1c)}
+.gauge-mark{position:absolute;top:0;right:0;width:2px;height:100%;background:rgba(42,28,16,.28)}
+.gauge-foot{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:7px;font-size:12px;font-weight:700;color:var(--sub)}
+.gauge-foot #goalDiff{font-weight:900;color:var(--primary-dark);font-variant-numeric:tabular-nums}
+.gauge-wrap.is-good .gauge-foot #goalDiff,.gauge-wrap.is-good .gauge-top #goalPct{color:var(--green)}
+.gauge-wrap.is-over .gauge-foot #goalDiff,.gauge-wrap.is-over .gauge-top #goalPct{color:var(--red)}
+.goal-note{margin-top:10px;padding:9px 11px;border-radius:11px;background:var(--line-soft);font-size:12.5px;line-height:1.55;color:var(--ink-2);font-weight:600}
+
+/* ── 공유 ── */
+.share-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+
+/* ── SEO 영역 ── */
+.sc-seo{padding:34px 0 44px;background:#f4ece2;border-top:1px solid var(--line)}
+.sc-sec-head{margin-bottom:16px}
+.sc-sec-head h2{font-size:clamp(20px,3vw,26px);letter-spacing:-.03em;color:var(--ink);font-weight:800}
+.sc-sec-head p{margin-top:6px;color:var(--sub);font-size:14px;line-height:1.65;word-break:keep-all}
+.sc-guide-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-bottom:22px}
+.sc-guide-card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 16px 14px;box-shadow:0 1px 2px rgba(42,28,16,.04),0 8px 20px rgba(42,28,16,.05)}
+.sc-guide-card .step{display:inline-flex;width:26px;height:26px;align-items:center;justify-content:center;border-radius:8px;background:var(--primary);color:#fff;font-weight:800;font-size:13px;margin-bottom:8px}
+.sc-guide-card h3{font-size:16px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.sc-guide-card p{margin-top:6px;font-size:13.5px;line-height:1.65;color:var(--ink-2);word-break:keep-all}
+.sc-seo h3{margin:24px 0 10px;font-size:17px;font-weight:800;color:var(--ink);letter-spacing:-.02em}
+.sc-seo p.sc-p{font-size:13.5px;line-height:1.75;color:var(--ink-2);margin-bottom:6px;word-break:keep-all}
+.sc-table-wrap{overflow-x:auto;border:1px solid var(--line);border-radius:14px;background:#fff}
+.sc-table{width:100%;border-collapse:collapse;font-size:13px;min-width:640px}
+.sc-table th,.sc-table td{padding:9px 12px;text-align:left;border-bottom:1px solid var(--line-soft);vertical-align:top}
+.sc-table th{background:#fbf2e7;color:var(--primary-dark);font-weight:800;white-space:nowrap}
+.sc-table tr:last-child td{border-bottom:none}
+.sc-table td:first-child{font-weight:800;color:var(--ink);white-space:nowrap}
+.sc-note{margin:14px 0 0;padding:12px 14px;border-radius:12px;background:var(--amber-soft);border:1px solid #f6d98a;color:#7c3d06;font-size:13px;line-height:1.6;font-weight:600;word-break:keep-all}
+.sc-faq{margin-top:8px;display:flex;flex-direction:column;gap:8px}
+.sc-faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:0}
+.sc-faq summary{cursor:pointer;list-style:none;padding:13px 16px;font-size:14.5px;font-weight:800;color:var(--ink);display:flex;align-items:center;justify-content:space-between;gap:10px}
+.sc-faq summary::-webkit-details-marker{display:none}
+.sc-faq summary::after{content:'+';font-size:18px;color:var(--primary);font-weight:800;flex:none}
+.sc-faq details[open] summary::after{content:'−'}
+.sc-faq details p{padding:0 16px 14px;font-size:13.5px;line-height:1.7;color:var(--ink-2);word-break:keep-all}
+
+/* ── 토스트 ── */
+.toast{position:fixed;left:50%;top:calc(14px + var(--safe-top));transform:translate(-50%,-8px);z-index:120;max-width:min(90vw,420px);padding:12px 18px;border-radius:999px;background:#2a1c10;color:#fff;font-size:13px;font-weight:700;text-align:center;box-shadow:0 10px 26px rgba(42,28,16,.35);pointer-events:none;word-break:keep-all;opacity:0;visibility:hidden;transition:opacity .18s ease,transform .18s ease,visibility .18s}
+.toast.is-on{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ── 반응형 ── */
+@media (max-width:900px){
+  .sc-grid{grid-template-columns:1fr}
+  #script{min-height:220px}
+}
+@media (max-width:720px){
+  .sc-wrap{padding:0 16px}
+  .hub-top-inner{padding:9px 16px}
+  .hub-foot-inner{padding:18px 16px 28px}
+  .sc-hero{padding:24px 0 18px}
+  .sc-guide-grid{grid-template-columns:1fr}
+  .sc-seo{padding:26px 0 32px}
+  .card{padding:14px}
+}
+@media (max-width:420px){
+  .stat-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .stat{flex-direction:row;align-items:baseline;justify-content:space-between;gap:6px;padding:9px 10px}
+  .stat-label{font-size:11.5px}
+  .stat-value{font-size:16px}
+  .share-actions{grid-template-columns:1fr}
+  .goal-chip{padding:0 10px;font-size:12.5px}
+}
+@media (max-width:359px){
+  .sc-wrap{padding:0 12px}
+  .pill-btn{padding:0 10px;font-size:12px}
+}
+</style>
+</head>
+<body>
+<a class="hub-skip" href="#app">본문으로 건너뛰기</a>
+<header class="hub-top">
+  <div class="hub-top-inner">
+    <a class="hub-back" href="../../" aria-label="시차이 도구함 홈으로 돌아가기">← 도구 허브</a>
+    <span class="hub-top-note">무료 · 설치 없음 · 기기 내 처리</span>
+  </div>
+</header>
+
+<main id="main">
+  <section class="sc-hero">
+    <div class="sc-wrap">
+      <p class="sc-eyebrow">🎬 대본 계산기 · 숏폼·오디오 크리에이터</p>
+      <h1>대본 글자 수 &amp; 낭독 시간,<br>붙여넣으면 한눈에</h1>
+      <p class="sc-lead">쇼츠·릴스 대본부터 유튜브 내레이션, 수면 낭독까지. 대본을 붙여넣으면 공백 포함·제외 글자 수와 바이트, 단어·문장 수를 실시간으로 세고, 속도별 낭독 시간과 목표 시간(15초·30초·60초·3분·10분) 대비 초과·부족 분량을 게이지로 보여 드립니다. TTS·프롬프터용 1문장 1줄 호흡 컷과 해시태그·URL 정리까지 무료로, 브라우저 안에서만 동작합니다.</p>
+      <div class="sc-stats">
+        <span>⚡ 실시간 글자 수 분석</span>
+        <span>⏱ 속도 3단계 + 직접 조절</span>
+        <span>🎯 목표 시간 게이지</span>
+        <span>✂ 1문장 1줄 호흡 컷</span>
+        <span>🖼 결과 이미지 저장</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="sc-app" id="app" aria-label="대본 계산기">
+    <div class="sc-wrap">
+      <div class="sc-grid">
+        <div class="sc-col">
+          <article class="card">
+            <div class="card-head">
+              <h2 class="section-title">대본 입력</h2>
+              <span class="save-badge" id="saveBadge">자동 저장 준비됨</span>
+            </div>
+            <div class="preset-row" role="group" aria-label="샘플 대본 프리셋">
+              <button type="button" class="pill-btn pill-btn--sample" data-preset="shorts60">쇼츠 60초</button>
+              <button type="button" class="pill-btn pill-btn--sample" data-preset="reels30">릴스 30초</button>
+              <button type="button" class="pill-btn pill-btn--sample" data-preset="sleep3">수면 낭독 3분</button>
+              <button type="button" class="pill-btn pill-btn--ghost" id="clearBtn">지우기</button>
+            </div>
+            <label for="script" class="hub-skip">대본 입력</label>
+            <textarea id="script" spellcheck="false" enterkeyhint="enter" placeholder="여기에 대본을 붙여넣거나 입력하세요. 글자 수와 낭독 시간이 바로 계산되고, 입력한 내용은 이 브라우저에 자동 저장됩니다."></textarea>
+            <div class="editor-foot">
+              <span id="charHint">대본을 붙여넣거나 샘플을 눌러 보세요</span>
+              <span>입력한 대본은 이 기기의 브라우저에만 저장됩니다</span>
+            </div>
+            <div class="clean-row">
+              <button type="button" class="tool-btn tool-btn--flex" id="cleanBtn">🧹 특수문자·해시태그·URL 제거</button>
+              <button type="button" class="tool-btn" id="undoBtn" hidden>↩ 되돌리기</button>
+            </div>
+
+            <div class="sub-box">
+              <div class="sub-head">
+                <h3>🎯 3초 훅 구간 미리보기</h3>
+                <span class="sub-meta" id="hookMeta">첫 18자 기준</span>
+              </div>
+              <p class="hook-text" id="hookText">대본을 입력하면 첫 3초 동안 읽히는 부분을 표시해 드려요.</p>
+              <p class="hook-tip">시청자는 첫 3초에 계속 볼지 결정해요. 강조된 구간 안에 결과·궁금증·숫자를 던져 보세요.</p>
+            </div>
+
+            <div class="sub-box">
+              <div class="sub-head">
+                <h3>✂ TTS·프롬프터용 1문장 1줄 호흡 컷</h3>
+                <span class="sub-meta" id="breathMeta">0문장</span>
+              </div>
+              <pre class="breath-out is-empty" id="breathOut">대본을 입력하면 문장마다 한 줄씩 호흡 컷을 만들어 드려요.</pre>
+              <div class="breath-actions">
+                <button type="button" class="tool-btn tool-btn--soft" id="breathCopyBtn">📋 호흡 컷 복사</button>
+                <button type="button" class="tool-btn" id="breathApplyBtn">대본에 반영</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="sc-col">
+          <article class="card">
+            <div class="card-head">
+              <h2 class="section-title">낭독 시간</h2>
+              <span class="badge-soft" id="cpmBadge">분당 350자</span>
+            </div>
+            <div class="time-hero">
+              <span class="time-label" id="timeLabel">유튜브·발표 일반 (1.0x)</span>
+              <strong class="time-big" id="timeBig">0초</strong>
+              <span class="time-sub" id="timeSub">대본을 입력하면 낭독 시간이 계산됩니다</span>
+            </div>
+            <div class="speed-list" id="speedList" role="group" aria-label="낭독 속도 프리셋">
+              <button type="button" class="speed-btn" data-cpm="420" aria-pressed="false">
+                <span class="speed-info"><b>숏폼 빠르게</b><small>1.2x · 분당 420자 · 쇼츠·릴스·틱톡</small></span>
+                <span class="speed-time" id="speedTime420">0초</span>
+              </button>
+              <button type="button" class="speed-btn" data-cpm="350" aria-pressed="false">
+                <span class="speed-info"><b>유튜브·발표 일반</b><small>1.0x · 분당 350자 · 유튜브·강의·브이로그</small></span>
+                <span class="speed-time" id="speedTime350">0초</span>
+              </button>
+              <button type="button" class="speed-btn" data-cpm="280" aria-pressed="false">
+                <span class="speed-info"><b>수면·오디오북 낭독</b><small>0.8x · 분당 280자 · 수면·ASMR·낭독</small></span>
+                <span class="speed-time" id="speedTime280">0초</span>
+              </button>
+            </div>
+            <div class="slider-row">
+              <label for="cpmRange">직접 조절 · 분당 <b id="cpmVal">350</b>자</label>
+              <input type="range" id="cpmRange" min="120" max="600" step="10" value="350" aria-label="분당 글자 수 직접 조절">
+              <div class="slider-ticks"><span>120 (느리게)</span><span>350 (보통)</span><span>600 (아주 빠르게)</span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h2 class="section-title">대본 분석</h2>
+              <span class="sub-meta">실시간</span>
+            </div>
+            <div class="stat-grid">
+              <div class="stat"><span class="stat-label">공백 포함</span><span class="stat-value"><span id="statWithSpace">0</span><span class="stat-unit">자</span></span></div>
+              <div class="stat"><span class="stat-label">공백 제외</span><span class="stat-value"><span id="statNoSpace">0</span><span class="stat-unit">자</span></span></div>
+              <div class="stat"><span class="stat-label">UTF-8</span><span class="stat-value"><span id="statUtf8">0</span><span class="stat-unit">B</span></span></div>
+              <div class="stat"><span class="stat-label">EUC-KR</span><span class="stat-value"><span id="statEuc">0</span><span class="stat-unit">B</span></span></div>
+              <div class="stat"><span class="stat-label">단어</span><span class="stat-value"><span id="statWords">0</span><span class="stat-unit">개</span></span></div>
+              <div class="stat"><span class="stat-label">문장</span><span class="stat-value"><span id="statSentences">0</span><span class="stat-unit">개</span></span></div>
+              <div class="stat"><span class="stat-label">문단</span><span class="stat-value"><span id="statParagraphs">0</span><span class="stat-unit">개</span></span></div>
+              <div class="stat"><span class="stat-label">줄 (빈 줄 제외)</span><span class="stat-value"><span id="statLines">0</span><span class="stat-unit">줄</span></span></div>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h2 class="section-title">목표 시간 게이지</h2>
+              <span class="badge-soft" id="goalBadge">60초</span>
+            </div>
+            <div class="goal-chips" id="goalChips" role="group" aria-label="목표 시간 선택">
+              <button type="button" class="goal-chip" data-goal="15" aria-pressed="false">15초</button>
+              <button type="button" class="goal-chip" data-goal="30" aria-pressed="false">30초</button>
+              <button type="button" class="goal-chip" data-goal="60" aria-pressed="true">60초 (쇼츠·릴스)</button>
+              <button type="button" class="goal-chip" data-goal="180" aria-pressed="false">3분</button>
+              <button type="button" class="goal-chip" data-goal="600" aria-pressed="false">10분</button>
+              <button type="button" class="goal-chip" data-goal="custom" aria-pressed="false">직접 입력</button>
+            </div>
+            <div class="custom-goal" id="customGoal" hidden>
+              <label for="customSec">목표 시간</label>
+              <input id="customSec" type="number" min="1" max="3600" step="1" inputmode="numeric" value="45">
+              <span>초 (1~3600초)</span>
+            </div>
+            <div class="gauge-wrap" id="gaugeWrap">
+              <div class="gauge-top">
+                <span id="goalStatus">대본을 입력해 주세요</span>
+                <b id="goalPct">0%</b>
+              </div>
+              <div class="gauge" id="gauge" role="progressbar" aria-label="목표 시간 대비 분량" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div class="gauge-fill" id="gaugeFill"></div><span class="gauge-mark"></span></div>
+              <div class="gauge-foot">
+                <span id="goalTarget">권장 0자</span>
+                <span id="goalDiff">0자</span>
+              </div>
+            </div>
+            <p class="goal-note" id="goalNote">대본을 붙여넣으면 목표 시간에 맞는 분량인지 바로 보여 드려요.</p>
+          </article>
+
+          <article class="card">
+            <div class="card-head">
+              <h2 class="section-title">결과 공유</h2>
+              <span class="sub-meta">텍스트 · 이미지</span>
+            </div>
+            <div class="share-actions">
+              <button type="button" class="tool-btn tool-btn--primary" id="copySummaryBtn">📋 결과 텍스트 복사</button>
+              <button type="button" class="tool-btn" id="saveImageBtn">🖼 결과 이미지 저장</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sc-seo" aria-labelledby="guide-title">
+    <div class="sc-wrap">
+      <div class="sc-sec-head">
+        <h2 id="guide-title">대본 계산기, 이렇게 활용하세요</h2>
+        <p>글자 수만 세는 도구가 아니라, 실제로 녹음·촬영에 들어가기 전에 분량과 호흡을 맞춰 주는 크리에이터용 대본 점검 도구입니다. 아래 순서대로 확인해 보세요.</p>
+      </div>
+
+      <div class="sc-guide-grid">
+        <article class="sc-guide-card">
+          <span class="step">1</span>
+          <h3>대본을 붙여넣으면 글자 수·낭독 시간이 즉시 계산</h3>
+          <p>쇼츠·릴스·유튜브·수면 낭독 대본을 그대로 붙여넣으면 공백 포함·제외 글자 수, UTF-8·EUC-KR 바이트, 단어·문장·문단·줄 수가 실시간으로 바뀝니다. 낭독 시간은 말할 때 시간이 들지 않는 공백을 뺀 글자 수로 계산해요.</p>
+        </article>
+        <article class="sc-guide-card">
+          <span class="step">2</span>
+          <h3>속도 모드를 고르고, 필요하면 슬라이더로 직접 조절</h3>
+          <p>숏폼 빠르게(1.2x·분당 420자), 유튜브·발표 일반(1.0x·분당 350자), 수면·오디오북 낭독(0.8x·분당 280자) 중 하나를 누르면 해당 속도로 읽었을 때 걸리는 시간이 크게 표시됩니다. 세 모드의 시간은 목록에 항상 함께 나오고, 슬라이더로 분당 120~600자까지 직접 맞출 수 있어요.</p>
+        </article>
+        <article class="sc-guide-card">
+          <span class="step">3</span>
+          <h3>목표 시간을 정하고 게이지로 초과·부족 맞추기</h3>
+          <p>15초·30초·60초(쇼츠·릴스)·3분·10분 또는 직접 입력한 목표 시간을 고르면, 현재 속도 기준 권장 글자 수와 게이지가 나옵니다. 게이지가 100%에 가까우면 목표 시간에 딱 맞는 분량이고, 넘치면 몇 자 초과인지·몇 초 길어지는지, 모자라면 몇 자 부족한지 알려 줍니다.</p>
+        </article>
+        <article class="sc-guide-card">
+          <span class="step">4</span>
+          <h3>3초 훅과 호흡 컷·클린업으로 완성도 높이기</h3>
+          <p>3초 훅 미리보기는 현재 속도로 첫 3초 동안 읽히는 15~20자를 강조해 보여 줍니다. TTS·프롬프터용 1문장 1줄 호흡 컷은 문장마다 줄을 나눠 복사하거나 대본에 바로 반영할 수 있고, 특수문자·해시태그·URL 제거 버튼으로 지저분한 기호를 한 번에 정리할 수 있어요.</p>
+        </article>
+      </div>
+
+      <h3>속도별 분당 글자 수와 목표 분량 한눈에 보기</h3>
+      <div class="sc-table-wrap">
+        <table class="sc-table">
+          <thead>
+            <tr><th>속도 모드</th><th>배율</th><th>분당 글자(CPM)</th><th>30초 목표</th><th>60초 목표</th><th>3분 목표</th><th>어울리는 콘텐츠</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>숏폼 빠르게</td><td>1.2x</td><td>420자</td><td>210자</td><td>420자</td><td>1,260자</td><td>쇼츠·릴스·틱톡</td></tr>
+            <tr><td>유튜브·발표 일반</td><td>1.0x</td><td>350자</td><td>175자</td><td>350자</td><td>1,050자</td><td>유튜브·강의·브이로그</td></tr>
+            <tr><td>수면·오디오북 낭독</td><td>0.8x</td><td>280자</td><td>140자</td><td>280자</td><td>840자</td><td>수면·ASMR·오디오북</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sc-note">꼭 확인하세요 · 낭독 시간은 공백을 제외한 글자 수를 기준으로 한 참고용 추정치입니다. 실제 말의 속도는 사람마다, 문장의 길이와 쉼표·화자 수에 따라 달라지므로 녹음 전에 한 번 직접 읽어 보거나 실제 녹음으로 확인하는 것이 가장 정확합니다. 글자 수의 ‘공백 포함’은 띄어쓰기와 줄바꿈을 한 글자씩 포함한 값입니다.</p>
+
+      <h3>60초 쇼츠·릴스 대본은 몇 자가 알맞을까요?</h3>
+      <p class="sc-p">숏폼 빠르게(1.2x, 분당 420자) 기준으로 60초면 공백 제외 약 420자, 30초면 약 210자입니다. 일반 말하기 속도(1.0x, 분당 350자)라면 60초에 약 350자, 수면·오디오북 낭독(0.8x, 분당 280자)이라면 3분에 약 840자입니다. 위 계산기에 대본을 붙여넣고 목표 시간을 고르면 권장 글자 수와 부족하거나 넘치는 글자 수를 바로 알려 줍니다. 정확히 딱 맞추기보다 목표의 98~102% 범위 안에 들어오면 ‘딱 맞아요’로 표시돼요.</p>
+
+      <h3>TTS·프롬프터에 넣기 좋은 호흡 컷</h3>
+      <p class="sc-p">AI 음성(TTS)이나 프롬프터는 줄바꿈을 쉼표처럼 읽는 경우가 많습니다. 문장 끝(마침표·물음표·느낌표·말줄임표)마다 한 줄씩 나눠 두면 호흡이 자연스러워지고, 문장 중간에서 어색하게 끊겨 읽히는 일도 줄어듭니다. 계산기에 대본을 넣으면 자동으로 1문장 1줄로 바꿔 주고, 결과를 복사하거나 대본에 바로 반영할 수 있습니다. 해시태그·URL·이모지·장식 기호는 ‘특수문자·해시태그·URL 제거’ 버튼으로 한 번에 정리해 보세요.</p>
+
+      <h3 id="faq-title">대본 계산기 자주 묻는 질문</h3>
+      <div class="sc-faq" aria-labelledby="faq-title">
+        <details>
+          <summary>대본 계산기는 정말 무료인가요?</summary>
+          <p>네. 글자 수·바이트 분석, 속도별 낭독 시간, 목표 시간 게이지, 3초 훅 구간, 1문장 1줄 호흡 컷, 특수문자·해시태그·URL 제거, 결과 이미지 저장까지 모두 무료이고 회원가입이나 앱 설치가 필요 없습니다. 사이트 운영 비용은 광고 수익으로 충당합니다.</p>
+        </details>
+        <details>
+          <summary>낭독 시간은 어떻게 계산되나요?</summary>
+          <p>공백을 제외한 글자 수를 분당 글자 수(CPM)로 나눠 계산합니다. 기본값은 숏폼 빠르게 1.2배(분당 420자), 유튜브·발표 일반 1.0배(분당 350자), 수면·오디오북 낭독 0.8배(분당 280자)이고, 슬라이더로 분당 120~600자까지 직접 조절할 수 있습니다. 말의 속도는 사람과 문장에 따라 달라지므로 실제 녹음으로 한 번 확인하는 것이 가장 정확합니다.</p>
+        </details>
+        <details>
+          <summary>60초 쇼츠·릴스 대본은 몇 자 정도여야 하나요?</summary>
+          <p>숏폼 빠르게(분당 420자) 기준으로 60초면 공백 제외 약 420자, 30초면 약 210자입니다. 일반 말하기 속도(분당 350자)라면 60초에 약 350자, 수면 낭독(분당 280자)이라면 3분에 약 840자입니다. 대본을 붙여넣고 목표 시간을 고르면 권장 글자 수와 초과·부족 분량을 게이지로 바로 보여 줍니다.</p>
+        </details>
+        <details>
+          <summary>글자 수의 공백 포함과 공백 제외는 어떻게 다른가요?</summary>
+          <p>공백 포함 글자 수는 띄어쓰기와 줄바꿈까지 한 글자씩 세고, 공백 제외 글자 수는 띄어쓰기·줄바꿈·탭을 모두 빼고 셉니다. 낭독 시간은 말할 때 시간이 들지 않는 공백을 빼고 계산합니다. UTF-8 바이트는 한글 3바이트·영문 1바이트·이모지 4바이트, EUC-KR은 영문 1바이트·한글 2바이트 기준으로 표시합니다.</p>
+        </details>
+        <details>
+          <summary>3초 훅 구간은 어떻게 정해지나요?</summary>
+          <p>현재 선택한 속도로 3초 동안 읽히는 글자 수(분당 420자면 약 21자, 350자면 약 18자, 280자면 약 15자)를 15~20자 범위로 맞춰 대본의 첫부분을 강조 표시합니다. 숏폼은 첫 3초에 계속 볼지 결정되므로 이 구간 안에 결과·궁금증·숫자 같은 핵심을 배치해 보세요.</p>
+        </details>
+        <details>
+          <summary>TTS·프롬프터용 1문장 1줄 호흡 컷은 무엇인가요?</summary>
+          <p>대본을 문장 끝 마침표·물음표·느낌표·말줄임표 기준으로 잘라 문장마다 한 줄씩 배치하는 기능입니다. 텍스트 음성 변환(TTS)이나 프롬프터는 줄바꿈을 쉼표처럼 읽는 경우가 많아, 문장별로 줄을 나누면 호흡이 자연스러워지고 중간에 어색하게 끊기는 일이 줄어듭니다. 결과를 복사하거나 대본에 바로 반영할 수 있습니다.</p>
+        </details>
+        <details>
+          <summary>입력한 대본과 설정은 어디에 저장되나요?</summary>
+          <p>대본과 속도·목표 시간 설정은 사용자의 브라우저 로컬 저장소(localStorage)에만 자동 저장되며 서버로 전송되지 않습니다. 새로고침하거나 다시 열어도 이어서 쓸 수 있고, 브라우저 기록을 지우면 함께 사라지며 다른 기기와 동기화되지 않습니다.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="hub-foot">
+  <div class="hub-foot-inner">
+    <p class="hub-foot-notice">모든 처리는 기기 브라우저 안에서만 진행되며 서버로 전송되지 않습니다.</p>
+    <p class="hub-foot-tools">다른 무료 도구: <a href="../pdf/">초간단 PDF</a> · <a href="../excel-viewer/">간편 엑셀 뷰어</a> · <a href="../goodday-calendar/">길일 달력</a> · <a href="../tarot/">오늘의 타로</a> · <a href="../license-guide/">국가자격증 가이드</a> · <a href="../travel-phrases/">여행 생존 회화</a> · <a href="../discount-map/">우리동네 할인지도</a></p>
+    <ul class="hub-foot-links">
+      <li><a href="../../">도구 허브</a></li>
+      <li><a href="../../about.html">사이트 소개</a></li>
+      <li><a href="../../privacy.html">개인정보처리방침</a></li>
+      <li><a href="../../contact.html">문의</a></li>
+    </ul>
+    <p class="hub-foot-copy">© 2026 시차이 도구함 (Sichai Tools)</p>
+  </div>
+</footer>
+
+<canvas id="shareCanvas" width="1080" height="1080" hidden aria-hidden="true"></canvas>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  var STORAGE_KEY = "sichai_script_calc_v1";
+  var SITE_URL = "https://suilchai139-cell.github.io/sichai-tools/tools/script-calc/";
+  var CANVAS_FONT = '"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif';
+
+  var SPEEDS = [
+    { id: "fast",   name: "숏폼 빠르게",       sub: "1.2x", cpm: 420 },
+    { id: "normal", name: "유튜브·발표 일반", sub: "1.0x", cpm: 350 },
+    { id: "slow",   name: "수면·오디오북 낭독", sub: "0.8x", cpm: 280 }
+  ];
+
+  var GOALS = [
+    { id: "15",     label: "15초",              short: "15초", sec: 15 },
+    { id: "30",     label: "30초",              short: "30초", sec: 30 },
+    { id: "60",     label: "60초 (쇼츠·릴스)",  short: "60초", sec: 60 },
+    { id: "180",    label: "3분",               short: "3분",  sec: 180 },
+    { id: "600",    label: "10분",              short: "10분", sec: 600 },
+    { id: "custom", label: "직접 입력",         short: "직접", sec: 45 }
+  ];
+
+  var SAMPLES = {
+    shorts60: `냉장고 냄새, 베이킹소다만 넣으면 절반만 해결됩니다. 진짜 원인은 문틈 고무패킹에 낀 곰팡이예요. 오늘은 삼 분이면 끝나는 냉장고 냄새 완전 정리법, 지금 바로 알려드릴게요.
+
+첫째, 냉장고 전원을 뽑고 음식은 아이스박스에 잠시 옮겨 두세요. 둘째, 선반과 서랍은 미지근한 물에 식초 한 스푼을 풀어 닦아 주세요. 셋째, 고무패킹 틈은 면봉에 소주를 살짝 묻혀 닦으면 곰팡이가 싹 사라집니다. 배수구 구멍도 빼먹지 말고 이쑤시개로 살살 긁어 주세요.
+
+마지막으로 문을 열어 두고 한 시간만 환기하세요. 물기 없는 마른 행주로 안쪽을 한 번 닦아 주면 더 좋아요. 이 세 가지만 해도 냄새가 다시 올라오지 않아요. 베이킹소다를 한 통 놓아 두는 것보다 훨씬 효과가 큽니다. 양파 껍질이나 식빵을 넣어 두는 방법도 있지만, 원인을 없애는 게 먼저예요. 새 냄새가 배면 김치통은 밀폐 용기에 따로 보관하세요. 마무리는 주방 세제가 아니라 베이킹소다를 푼 물로 닦은 뒤 마른 행주로 물기를 없애 주세요. 그래야 세제 향이 음식에 배지 않습니다.
+
+오늘 밤 문을 열기 전에 꼭 한 번 해 보세요. 팔로우하고 생활 꿀팁 더 받아 가세요.`,
+    reels30: `아침에 커피에 얼음을 넣고 마시면 맛이 밍밍해지는 이유, 아세요? 얼음을 먼저 넣어서 그런 거예요. 오늘은 카페 사장님이 알려 준 순서로 한 번 해 보세요. 컵 안에 찬 공기가 남아 있으면 얼음이 더 빨리 녹거든요.
+
+얼음컵에 우유를 먼저 붓고, 에스프레소를 천천히 부은 뒤 마지막에 얼음을 올리면 끝. 거품도 살고 쓴맛도 덜해져요. 우유 대신 두유를 넣어도 맛있어요. 얼음은 미리 만들어 두세요. 내일 아침 바로 한 잔 해 보세요!
+
+#커피꿀팁 #홈카페 https://example.com/coffee`,
+    sleep3: `지금부터 아주 편안한 밤 이야기를 들려드릴게요. 오늘 하루도 정말 수고 많으셨어요. 어깨에 힘을 빼고, 깊게 숨을 한 번 들이마셔 보세요. 천천히 내쉬면서 몸이 바닥에 살짝 가라앉는 느낌을 느껴 보세요.
+
+창밖에는 조용한 밤바람이 불고 있어요. 멀리서 들리는 작은 소리들은 당신을 방해하지 않고, 오히려 포근하게 감싸 줍니다. 눈을 감고, 오늘 만난 사람들의 웃는 얼굴을 하나씩 떠올려 보세요. 그리고 그 모든 기억을 조용히 내려놓아도 괜찮다고, 스스로에게 말해 주세요.
+
+지금부터는 아무것도 하지 않아도 괜찮아요. 할 일 목록은 내일의 당신에게 맡겨 두고, 오늘의 당신은 그냥 쉬어도 됩니다. 들이마시는 공기는 조금 서늘하고, 내쉬는 공기는 조금 따뜻해요. 숨을 내쉴 때마다 어깨가 조금씩 내려앉고, 손끝의 힘도 스르르 풀립니다. 이불을 턱끝까지 끌어올리고, 몸을 살짝 옆으로 돌려 보세요. 아주 편한 자세를 찾는 것만으로도 몸은 안전하다고 느낍니다.
+
+방 안의 공기는 차분하고, 당신의 숨은 점점 더 느려지고 있어요. 생각이 떠오르면 밀어내지 말고, 그냥 하늘에 뜬 구름처럼 흘러가게 두세요. 오늘 있었던 걱정도, 내일 해야 할 일도, 지금은 이 방 밖에 잠시 세워 두어도 괜찮습니다. 당신은 지금 이 순간, 아무것도 아니어도 충분해요. 창문 틈으로 스며드는 밤공기는 당신의 이마를 살며시 식혀 줍니다. 그 감촉이 편하다면, 그대로 눈을 감고 있어도 좋아요.
+
+이제 숨을 아주 천천히 세어 볼게요. 하나, 들이마시고. 둘, 내쉬고. 셋, 다시 들이마시고. 넷, 길게 내쉬세요. 숫자를 세지 않아도 괜찮아요. 그냥 이 목소리를 따라 숨을 쉬기만 하면 됩니다. 잠이 오지 않아도 조급해하지 마세요. 가만히 누워 있는 것만으로도 몸은 충분히 쉬고 있으니까요. 발끝까지 힘을 뺀다고 생각하고, 다섯까지 세어 볼게요. 다섯, 아주 천천히 내쉬세요.
+
+오늘 밤은 아무 꿈도 꾸지 않아도 좋아요. 내일 아침, 눈을 떴을 때 창문 사이로 들어오는 햇살이 당신을 반갑게 맞이해 줄 거예요. 창밖의 새소리도, 따뜻한 이불 속도, 모두 당신이 편히 쉬기를 바라고 있습니다. 그때까지 마음 편히 잠에 들 수 있도록, 이 이야기는 여기서 조용히 멈추겠습니다. 잘 자요. 내일도 좋은 하루가 될 거예요. 편안한 밤 되세요.`
+  };
+
+  var $ = function(id){ return document.getElementById(id); };
+  var els = {
+    script: $("script"),
+    saveBadge: $("saveBadge"),
+    charHint: $("charHint"),
+    clearBtn: $("clearBtn"),
+    cleanBtn: $("cleanBtn"),
+    undoBtn: $("undoBtn"),
+    hookMeta: $("hookMeta"),
+    hookText: $("hookText"),
+    breathMeta: $("breathMeta"),
+    breathOut: $("breathOut"),
+    breathCopyBtn: $("breathCopyBtn"),
+    breathApplyBtn: $("breathApplyBtn"),
+    cpmBadge: $("cpmBadge"),
+    timeLabel: $("timeLabel"),
+    timeBig: $("timeBig"),
+    timeSub: $("timeSub"),
+    speedList: $("speedList"),
+    cpmRange: $("cpmRange"),
+    cpmVal: $("cpmVal"),
+    statWithSpace: $("statWithSpace"),
+    statNoSpace: $("statNoSpace"),
+    statUtf8: $("statUtf8"),
+    statEuc: $("statEuc"),
+    statWords: $("statWords"),
+    statSentences: $("statSentences"),
+    statParagraphs: $("statParagraphs"),
+    statLines: $("statLines"),
+    goalBadge: $("goalBadge"),
+    goalChips: $("goalChips"),
+    customGoal: $("customGoal"),
+    customSec: $("customSec"),
+    gaugeWrap: $("gaugeWrap"),
+    gauge: $("gauge"),
+    gaugeFill: $("gaugeFill"),
+    goalStatus: $("goalStatus"),
+    goalPct: $("goalPct"),
+    goalTarget: $("goalTarget"),
+    goalDiff: $("goalDiff"),
+    goalNote: $("goalNote"),
+    copySummaryBtn: $("copySummaryBtn"),
+    saveImageBtn: $("saveImageBtn"),
+    shareCanvas: $("shareCanvas"),
+    toast: $("toast")
+  };
+
+  var state = { text: "", cpm: 350, goalId: "60", customSec: 45 };
+  var undoStack = [];
+  var saveTimer = null;
+  var toastTimer = null;
+
+  /* ────────── 유틸 ────────── */
+  function clamp(n, lo, hi){ return Math.max(lo, Math.min(hi, n)); }
+  function pad2(n){ return (n < 10 ? "0" : "") + n; }
+  function fmtNum(n){ return Number(n).toLocaleString("ko-KR"); }
+  function readSeconds(chars, cpm){ return chars > 0 && cpm > 0 ? chars / (cpm / 60) : 0; }
+
+  function fmtTime(sec){
+    if (!isFinite(sec) || sec <= 0) return "0초";
+    if (sec < 0.5) return "1초 미만";
+    var s = Math.round(sec);
+    if (s < 60) return s + "초";
+    var m = Math.floor(s / 60);
+    var r = s % 60;
+    if (m >= 60){
+      var h = Math.floor(m / 60);
+      var mm = m % 60;
+      return h + "시간 " + (mm ? mm + "분 " : "") + (r ? r + "초" : "");
+    }
+    return m + "분" + (r ? " " + r + "초" : "");
+  }
+
+  function utf8Bytes(str){
+    if (window.TextEncoder){
+      try { return new TextEncoder().encode(str).length; } catch(e){ /* fall through */ }
+    }
+    var b = 0;
+    for (var i = 0; i < str.length; i++){
+      var c = str.charCodeAt(i);
+      if (c < 0x80) b += 1;
+      else if (c < 0x800) b += 2;
+      else if (c >= 0xD800 && c <= 0xDBFF && i + 1 < str.length){
+        var c2 = str.charCodeAt(i + 1);
+        if (c2 >= 0xDC00 && c2 <= 0xDFFF){ b += 4; i++; }
+        else b += 3;
+      } else b += 3;
+    }
+    return b;
+  }
+
+  function eucKrBytes(str){
+    var b = 0;
+    for (var i = 0; i < str.length; i++){
+      b += str.charCodeAt(i) <= 0x7F ? 1 : 2;
+    }
+    return b;
+  }
+
+  function analyze(text){
+    var normalized = text.replace(/\r\n?/g, "\n");
+    var chars = Array.from(normalized);
+    var noSpaceStr = normalized.replace(/\s/g, "");
+    var trimmed = normalized.trim();
+
+    var words = trimmed ? trimmed.split(/\s+/).filter(Boolean).length : 0;
+
+    var sentences = 0;
+    if (trimmed){
+      var marked = normalized.replace(/([.!?…。！？])(\s+|$)/g, "$1\u0001");
+      sentences = marked.split("\u0001").filter(function(p){ return p.trim().length > 0; }).length;
+      if (sentences === 0) sentences = 1;
+    }
+
+    var lines = normalized.split("\n").filter(function(l){ return l.trim().length > 0; }).length;
+    var paragraphs = trimmed ? trimmed.split(/\n[ \t]*\n+/).filter(function(p){ return p.trim().length > 0; }).length : 0;
+
+    return {
+      withSpace: chars.length,
+      noSpace: Array.from(noSpaceStr).length,
+      utf8: utf8Bytes(normalized),
+      euc: eucKrBytes(normalized),
+      words: words,
+      sentences: sentences,
+      paragraphs: paragraphs,
+      lines: lines
+    };
+  }
+
+  function breathCut(text){
+    var normalized = text.replace(/\r\n?/g, "\n");
+    var out = [];
+    normalized.split(/\n+/).forEach(function(line){
+      line = line.replace(/^[\s\-–—•·*]+/, "").trim();
+      if (!line) return;
+      var marked = line.replace(/([.!?…。！？])(\s+|$)/g, "$1\u0001");
+      marked.split("\u0001").forEach(function(part){
+        part = part.trim();
+        if (part) out.push(part);
+      });
+    });
+    return out.join("\n");
+  }
+
+  function isWordChar(ch){
+    return /[0-9A-Za-z가-힣ㄱ-ㅎㅏ-ㅣ]/.test(ch) || /[\u00C0-\u024F]/.test(ch);
+  }
+
+  function cleanScript(text){
+    var s = text.replace(/\r\n?/g, "\n");
+    var counts = { url: 0, tag: 0, sym: 0 };
+
+    s = s.replace(/https?:\/\/[^\s]+/g, function(){ counts.url++; return " "; });
+    s = s.replace(/www\.[^\s]+/g, function(){ counts.url++; return " "; });
+    s = s.replace(/\b[a-z0-9][a-z0-9-]*\.(?:com|co\.kr|net|org|kr|io|me|ly|app|link)(?:\/[^\s]*)?/gi, function(){ counts.url++; return " "; });
+    s = s.replace(/#[^\s#]+/g, function(){ counts.tag++; return " "; });
+
+    var punct = /[.,?!~…'"“”‘’%+&\-():;\/]/;
+    var kept = [];
+    Array.from(s).forEach(function(ch){
+      if (/\s/.test(ch) || isWordChar(ch)){ kept.push(ch); return; }
+      if (punct.test(ch)){ kept.push(ch); return; }
+      counts.sym++;
+    });
+    s = kept.join("");
+
+    s = s.split("\n").map(function(line){
+      return line.replace(/[ \t]+/g, " ").replace(/\s+([.,?!~…])/g, "$1").trim();
+    }).join("\n");
+    s = s.replace(/\n{3,}/g, "\n\n").trim();
+    return { text: s, counts: counts };
+  }
+
+  /* ────────── 상태·저장 ────────── */
+  function currentGoal(){
+    if (state.goalId === "custom"){
+      var cs = parseInt(state.customSec, 10);
+      if (!isFinite(cs) || cs < 1) cs = 1;
+      if (cs > 3600) cs = 3600;
+      return { id: "custom", label: cs + "초 (직접)", short: cs + "초", sec: cs };
+    }
+    for (var i = 0; i < GOALS.length; i++){
+      if (GOALS[i].id === state.goalId) return GOALS[i];
+    }
+    return GOALS[2];
+  }
+
+  function loadState(){
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return false;
+      var d = JSON.parse(raw);
+      if (!d || typeof d !== "object") return false;
+      if (typeof d.text === "string") state.text = d.text;
+      if (typeof d.cpm === "number" && d.cpm >= 120 && d.cpm <= 600) state.cpm = Math.round(d.cpm / 10) * 10;
+      if (typeof d.goalId === "string"){
+        for (var i = 0; i < GOALS.length; i++){ if (GOALS[i].id === d.goalId){ state.goalId = d.goalId; break; } }
+      }
+      if (d.customSec != null && isFinite(parseInt(d.customSec, 10))) state.customSec = parseInt(d.customSec, 10);
+      return true;
+    } catch(e){ return false; }
+  }
+
+  function saveState(){
+    try {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify({
+        v: 1, text: state.text, cpm: state.cpm, goalId: state.goalId, customSec: state.customSec, savedAt: Date.now()
+      }));
+      var d = new Date();
+      els.saveBadge.textContent = "✓ 저장됨 " + pad2(d.getHours()) + ":" + pad2(d.getMinutes());
+      els.saveBadge.classList.add("is-saved");
+    } catch(e){
+      els.saveBadge.textContent = "저장할 수 없어요";
+      els.saveBadge.classList.remove("is-saved");
+    }
+  }
+
+  function scheduleSave(){
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(saveState, 280);
+  }
+
+  function pushUndo(){
+    undoStack.push(state.text);
+    if (undoStack.length > 10) undoStack.shift();
+    els.undoBtn.hidden = false;
+  }
+
+  function setText(t){
+    state.text = t;
+    els.script.value = t;
+    scheduleSave();
+    render();
+  }
+
+  function toast(msg){
+    els.toast.textContent = msg;
+    els.toast.classList.add("is-on");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ els.toast.classList.remove("is-on"); }, 2200);
+  }
+
+  function copyText(text, okMsg){
+    if (!text){ toast("복사할 내용이 없어요"); return; }
+    function fallback(){
+      var ta = document.createElement("textarea");
+      ta.value = text;
+      ta.setAttribute("readonly", "");
+      ta.style.position = "fixed";
+      ta.style.left = "-9999px";
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try { ok = document.execCommand("copy"); } catch(e){ ok = false; }
+      document.body.removeChild(ta);
+      toast(ok ? okMsg : "복사에 실패했어요. 직접 선택해 복사해 주세요");
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(okMsg); }, fallback);
+    } else {
+      fallback();
+    }
+  }
+
+  /* ────────── 계산 ────────── */
+  function compute(){
+    var a = analyze(state.text);
+    var cpm = state.cpm;
+    var sec = readSeconds(a.noSpace, cpm);
+    var g = currentGoal();
+    var targetChars = Math.max(1, Math.round(cpm * g.sec / 60));
+    var pct = a.noSpace / targetChars * 100;
+    var diffChars = a.noSpace - targetChars;
+    var diffSec = a.noSpace ? Math.abs(a.noSpace / (cpm / 60) - g.sec) : g.sec;
+    var empty = !state.text.trim();
+    var within = !empty && Math.abs(pct - 100) <= 2;
+    var over = diffChars > 0;
+    var status, shortDiff, note;
+
+    if (empty){
+      status = "대본을 입력해 주세요";
+      shortDiff = "0%";
+      note = "대본을 붙여넣으면 목표 시간에 맞는 분량인지 바로 보여 드려요.";
+    } else if (within){
+      status = "딱 맞아요! 목표 시간에 거의 맞았어요";
+      shortDiff = "딱 맞아요";
+      note = "목표 시간에 딱 맞는 분량이에요. 이대로 녹음해 보세요.";
+    } else if (over){
+      status = fmtNum(diffChars) + "자 초과 · 약 " + fmtTime(diffSec) + " 길어요";
+      shortDiff = "+" + fmtNum(diffChars) + "자 초과";
+      note = fmtNum(diffChars) + "자를 줄이거나, 더 빠른 속도 모드를 골라 보세요.";
+    } else {
+      status = fmtNum(-diffChars) + "자 부족 · 약 " + fmtTime(diffSec) + " 짧아요";
+      shortDiff = "-" + fmtNum(-diffChars) + "자 부족";
+      note = fmtNum(-diffChars) + "자를 더 채우거나, 더 느린 속도 모드를 골라 보세요.";
+    }
+
+    var hookChars = clamp(Math.round(cpm * 3 / 60), 15, 20);
+
+    return {
+      a: a, cpm: cpm, sec: sec, g: g, targetChars: targetChars, pct: pct,
+      diffChars: diffChars, diffSec: diffSec, empty: empty, within: within, over: over,
+      status: status, shortDiff: shortDiff, note: note, hookChars: hookChars
+    };
+  }
+
+  /* ────────── 렌더 ────────── */
+  function render(){
+    var c = compute();
+    var a = c.a;
+
+    els.statWithSpace.textContent = fmtNum(a.withSpace);
+    els.statNoSpace.textContent = fmtNum(a.noSpace);
+    els.statUtf8.textContent = fmtNum(a.utf8);
+    els.statEuc.textContent = fmtNum(a.euc);
+    els.statWords.textContent = fmtNum(a.words);
+    els.statSentences.textContent = fmtNum(a.sentences);
+    els.statParagraphs.textContent = fmtNum(a.paragraphs);
+    els.statLines.textContent = fmtNum(a.lines);
+
+    els.timeBig.textContent = fmtTime(c.sec);
+    els.timeSub.textContent = a.noSpace
+      ? "공백 제외 " + fmtNum(a.noSpace) + "자 · 분당 " + c.cpm + "자 기준"
+      : "대본을 입력하면 낭독 시간이 계산됩니다";
+    var preset = null;
+    SPEEDS.forEach(function(s){ if (s.cpm === c.cpm) preset = s; });
+    els.timeLabel.textContent = preset
+      ? preset.name + " (" + preset.sub + ")"
+      : "직접 설정 · 분당 " + c.cpm + "자";
+    els.cpmBadge.textContent = "분당 " + c.cpm + "자";
+    els.cpmVal.textContent = c.cpm;
+    if (String(els.cpmRange.value) !== String(c.cpm)) els.cpmRange.value = c.cpm;
+
+    var speedBtns = els.speedList.querySelectorAll(".speed-btn");
+    Array.prototype.forEach.call(speedBtns, function(btn){
+      var bcpm = parseInt(btn.getAttribute("data-cpm"), 10);
+      var on = bcpm === c.cpm;
+      btn.classList.toggle("is-on", on);
+      btn.setAttribute("aria-pressed", on ? "true" : "false");
+      var t = $("speedTime" + bcpm);
+      if (t) t.textContent = fmtTime(readSeconds(a.noSpace, bcpm));
+    });
+
+    // 목표 게이지
+    els.goalBadge.textContent = c.g.short;
+    var goalChips = els.goalChips.querySelectorAll(".goal-chip");
+    Array.prototype.forEach.call(goalChips, function(chip){
+      var gid = chip.getAttribute("data-goal");
+      chip.setAttribute("aria-pressed", gid === state.goalId ? "true" : "false");
+    });
+    els.customGoal.hidden = state.goalId !== "custom";
+
+    var pctShown = c.pct;
+    els.goalStatus.textContent = c.status;
+    els.goalPct.textContent = (pctShown >= 1000 ? "999%+" : Math.round(pctShown) + "%");
+    els.gaugeFill.style.width = clamp(pctShown, 0, 100) + "%";
+    els.gauge.setAttribute("aria-valuenow", String(Math.round(clamp(pctShown, 0, 100))));
+    els.gaugeWrap.classList.toggle("is-good", c.within);
+    els.gaugeWrap.classList.toggle("is-over", !c.within && c.over && !c.empty);
+    els.goalTarget.textContent = "목표 " + c.g.label + " · 권장 " + fmtNum(c.targetChars) + "자 (분당 " + c.cpm + "자 기준)";
+    els.goalDiff.textContent = c.empty ? "—" : (c.diffChars > 0 ? "+" : "") + fmtNum(c.diffChars) + "자";
+    els.goalNote.textContent = c.note;
+
+    // 3초 훅
+    var chars = Array.from(state.text.replace(/\r\n?/g, "\n"));
+    els.hookText.textContent = "";
+    els.hookText.classList.toggle("is-empty", c.empty);
+    if (c.empty){
+      els.hookText.textContent = "대본을 입력하면 첫 3초 동안 읽히는 부분을 표시해 드려요.";
+      els.hookMeta.textContent = "첫 " + c.hookChars + "자 기준";
+    } else {
+      var hl = chars.slice(0, c.hookChars).join("");
+      var rest = chars.slice(c.hookChars, c.hookChars + 60).join("");
+      var span1 = document.createElement("span");
+      span1.className = "hook-hl";
+      span1.textContent = hl;
+      els.hookText.appendChild(span1);
+      if (rest){
+        var span2 = document.createElement("span");
+        span2.className = "hook-rest";
+        span2.textContent = rest + (chars.length > c.hookChars + 60 ? "…" : "");
+        els.hookText.appendChild(span2);
+      }
+      els.hookMeta.textContent = chars.length <= c.hookChars
+        ? "대본 전체가 3초 안에 읽혀요 · " + c.hookChars + "자"
+        : "3초 기준 첫 " + c.hookChars + "자";
+    }
+
+    // 호흡 컷
+    var out = breathCut(state.text);
+    if (out){
+      els.breathOut.textContent = out;
+      els.breathOut.classList.remove("is-empty");
+      els.breathMeta.textContent = out.split("\n").length + "문장 · 1문장 1줄";
+    } else {
+      els.breathOut.textContent = "대본을 입력하면 문장마다 한 줄씩 호흡 컷을 만들어 드려요.";
+      els.breathOut.classList.add("is-empty");
+      els.breathMeta.textContent = "0문장";
+    }
+
+    els.charHint.innerHTML = state.text.trim()
+      ? "현재 <b>" + fmtNum(a.withSpace) + "자</b>(공백 포함) · <b>" + fmtNum(a.noSpace) + "자</b>(공백 제외)"
+      : "대본을 붙여넣거나 샘플을 눌러 보세요";
+    els.undoBtn.hidden = undoStack.length === 0;
+  }
+
+  /* ────────── 요약·이미지 ────────── */
+  function buildSummary(){
+    var c = compute();
+    var a = c.a;
+    var timeLines = SPEEDS.map(function(s){
+      return "  · " + s.name + "(" + s.cpm + "자): " + fmtTime(readSeconds(a.noSpace, s.cpm));
+    });
+    var lines = [
+      "🎬 대본 계산 결과 — 시차이 도구함",
+      "",
+      "• 낭독 시간: " + fmtTime(c.sec) + " (분당 " + c.cpm + "자 기준)",
+      "• 글자 수: " + fmtNum(a.withSpace) + "자 (공백 포함) / " + fmtNum(a.noSpace) + "자 (공백 제외)",
+      "• 바이트: UTF-8 " + fmtNum(a.utf8) + "B / EUC-KR " + fmtNum(a.euc) + "B",
+      "• 단어 " + fmtNum(a.words) + " · 문장 " + fmtNum(a.sentences) + " · 문단 " + fmtNum(a.paragraphs) + " · 줄 " + fmtNum(a.lines),
+      "• 목표 " + c.g.label + " (권장 " + fmtNum(c.targetChars) + "자): " + c.status,
+      "",
+      "속도별 낭독 시간"
+    ].concat(timeLines).concat(["", SITE_URL]);
+    return lines.join("\n");
+  }
+
+  function roundRect(ctx, x, y, w, h, r){
+    r = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.lineTo(x + w - r, y);
+    ctx.quadraticCurveTo(x + w, y, x + w, y + r);
+    ctx.lineTo(x + w, y + h - r);
+    ctx.quadraticCurveTo(x + w, y + h, x + w - r, y + h);
+    ctx.lineTo(x + r, y + h);
+    ctx.quadraticCurveTo(x, y + h, x, y + h - r);
+    ctx.lineTo(x, y + r);
+    ctx.quadraticCurveTo(x, y, x + r, y);
+    ctx.closePath();
+  }
+
+  function drawShareImage(){
+    var c = compute();
+    var a = c.a;
+    var cv = els.shareCanvas;
+    var W = 1080, H = 1080;
+    var ctx = cv.getContext("2d");
+    if (!ctx) return false;
+
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = "#faf6f0";
+    ctx.fillRect(0, 0, W, H);
+
+    var grad = ctx.createLinearGradient(0, 0, W, 0);
+    grad.addColorStop(0, "#c2410c");
+    grad.addColorStop(1, "#f59e0b");
+    ctx.fillStyle = grad;
+    ctx.fillRect(0, 0, W, 18);
+
+    ctx.textBaseline = "alphabetic";
+    ctx.fillStyle = "#9a3412";
+    ctx.font = "800 30px " + CANVAS_FONT;
+    ctx.fillText("시차이 도구함 · 대본 계산기", 70, 112);
+
+    ctx.fillStyle = "#7c6753";
+    ctx.font = "700 32px " + CANVAS_FONT;
+    ctx.fillText("예상 낭독 시간", 70, 196);
+
+    var timeStr = fmtTime(c.sec);
+    var fsize = 124;
+    ctx.font = "900 " + fsize + "px " + CANVAS_FONT;
+    while (ctx.measureText(timeStr).width > 900 && fsize > 54){
+      fsize -= 8;
+      ctx.font = "900 " + fsize + "px " + CANVAS_FONT;
+    }
+    ctx.fillStyle = "#c2410c";
+    ctx.fillText(timeStr, 70, 342);
+
+    ctx.fillStyle = "#7c6753";
+    ctx.font = "600 30px " + CANVAS_FONT;
+    ctx.fillText("분당 " + c.cpm + "자 기준 · 공백 제외 " + fmtNum(a.noSpace) + "자", 70, 396);
+
+    var items = [
+      ["공백 포함", fmtNum(a.withSpace) + "자"],
+      ["공백 제외", fmtNum(a.noSpace) + "자"],
+      ["UTF-8", fmtNum(a.utf8) + "B"],
+      ["EUC-KR", fmtNum(a.euc) + "B"],
+      ["단어", fmtNum(a.words) + "개"],
+      ["문장", fmtNum(a.sentences) + "개"],
+      ["문단", fmtNum(a.paragraphs) + "개"],
+      ["줄", fmtNum(a.lines) + "줄"]
+    ];
+    var gx = 70, gy = 444, gw = 223, gh = 108, gap = 16;
+    items.forEach(function(it, i){
+      var col = i % 4, row = Math.floor(i / 4);
+      var x = gx + col * (gw + gap);
+      var y = gy + row * (gh + gap);
+      roundRect(ctx, x, y, gw, gh, 20);
+      ctx.fillStyle = "#ffffff";
+      ctx.fill();
+      ctx.strokeStyle = "#e9dccb";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.fillStyle = "#7c6753";
+      ctx.font = "700 22px " + CANVAS_FONT;
+      ctx.fillText(it[0], x + 20, y + 40);
+      ctx.fillStyle = "#2a1c10";
+      ctx.font = "900 34px " + CANVAS_FONT;
+      ctx.fillText(it[1], x + 20, y + 84);
+    });
+
+    var goalY = 728;
+    ctx.fillStyle = "#2a1c10";
+    ctx.font = "800 30px " + CANVAS_FONT;
+    ctx.fillText("목표 " + c.g.short + " · " + c.shortDiff, 70, goalY);
+    ctx.textAlign = "right";
+    ctx.fillStyle = c.within ? "#15803d" : (c.over ? "#b91c1c" : "#c2410c");
+    ctx.font = "900 32px " + CANVAS_FONT;
+    ctx.fillText((c.pct >= 1000 ? "999%+" : Math.round(c.pct) + "%"), 1010, goalY);
+    ctx.textAlign = "left";
+
+    var barY = goalY + 26, barW = 940, barH = 34;
+    roundRect(ctx, 70, barY, barW, barH, 17);
+    ctx.fillStyle = "#f1e6d8";
+    ctx.fill();
+    var fillW = Math.max(0, Math.min(1, c.pct / 100)) * barW;
+    if (fillW > 0){
+      ctx.save();
+      roundRect(ctx, 70, barY, barW, barH, 17);
+      ctx.clip();
+      var fg = ctx.createLinearGradient(70, 0, 70 + barW, 0);
+      if (c.within){ fg.addColorStop(0, "#22c55e"); fg.addColorStop(1, "#15803d"); }
+      else if (c.over){ fg.addColorStop(0, "#f97316"); fg.addColorStop(1, "#b91c1c"); }
+      else { fg.addColorStop(0, "#f59e0b"); fg.addColorStop(1, "#c2410c"); }
+      ctx.fillStyle = fg;
+      ctx.fillRect(70, barY, fillW, barH);
+      ctx.restore();
+    }
+    ctx.fillStyle = "#7c6753";
+    ctx.font = "600 24px " + CANVAS_FONT;
+    ctx.fillText("권장 " + fmtNum(c.targetChars) + "자 (분당 " + c.cpm + "자 · 목표 " + c.g.label + ")", 70, barY + barH + 40);
+
+    var sy = barY + barH + 94;
+    ctx.fillStyle = "#7c6753";
+    ctx.font = "700 24px " + CANVAS_FONT;
+    ctx.fillText("속도별 낭독 시간", 70, sy);
+    SPEEDS.forEach(function(s, i){
+      var x = 70 + i * 316;
+      roundRect(ctx, x, sy + 16, 300, 74, 16);
+      ctx.fillStyle = s.cpm === c.cpm ? "#ffedd5" : "#ffffff";
+      ctx.fill();
+      ctx.strokeStyle = s.cpm === c.cpm ? "#c2410c" : "#e9dccb";
+      ctx.lineWidth = 2;
+      ctx.stroke();
+      ctx.fillStyle = "#7c6753";
+      ctx.font = "700 22px " + CANVAS_FONT;
+      ctx.fillText(s.name, x + 18, sy + 46);
+      ctx.fillStyle = "#9a3412";
+      ctx.font = "900 27px " + CANVAS_FONT;
+      ctx.fillText(fmtTime(readSeconds(a.noSpace, s.cpm)), x + 18, sy + 78);
+    });
+
+    ctx.fillStyle = "#ab9885";
+    ctx.font = "600 22px " + CANVAS_FONT;
+    ctx.fillText("suilchai139-cell.github.io/sichai-tools/tools/script-calc/", 70, 1040);
+    return true;
+  }
+
+  function triggerDownload(url, name){
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+  }
+
+  function saveShareImage(){
+    if (!state.text.trim()){ toast("대본을 입력하면 결과 이미지를 저장할 수 있어요"); return; }
+    if (!drawShareImage()){ toast("이 브라우저에서는 이미지를 만들 수 없어요"); return; }
+    var d = new Date();
+    var name = "대본계산결과_" + d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()) + ".png";
+    var cv = els.shareCanvas;
+    if (cv.toBlob){
+      cv.toBlob(function(blob){
+        if (!blob){ toast("이미지를 만들지 못했어요"); return; }
+        var url = URL.createObjectURL(blob);
+        triggerDownload(url, name);
+        setTimeout(function(){ URL.revokeObjectURL(url); }, 3000);
+        toast("결과 이미지를 저장했어요");
+      }, "image/png");
+    } else {
+      triggerDownload(cv.toDataURL("image/png"), name);
+      toast("결과 이미지를 저장했어요");
+    }
+  }
+
+  /* ────────── 이벤트 ────────── */
+  els.script.addEventListener("input", function(){
+    state.text = els.script.value;
+    scheduleSave();
+    render();
+  });
+
+  var presetBtns = document.querySelectorAll("[data-preset]");
+  Array.prototype.forEach.call(presetBtns, function(btn){
+    btn.addEventListener("click", function(){
+      var key = btn.getAttribute("data-preset");
+      var sample = SAMPLES[key];
+      if (!sample) return;
+      if (state.text.trim() && state.text !== sample){
+        if (!window.confirm("샘플 대본으로 바꾸면 지금 쓰던 대본이 덮어써집니다. 계속할까요?")) return;
+      }
+      pushUndo();
+      if (key === "shorts60"){ state.cpm = 420; state.goalId = "60"; }
+      else if (key === "reels30"){ state.cpm = 420; state.goalId = "30"; }
+      else if (key === "sleep3"){ state.cpm = 280; state.goalId = "180"; }
+      setText(sample);
+      scheduleSave();
+      toast(btn.textContent.trim() + " 샘플 대본을 불러왔어요");
+    });
+  });
+
+  els.clearBtn.addEventListener("click", function(){
+    if (!state.text){ toast("이미 비어 있어요"); return; }
+    if (state.text.trim() && !window.confirm("대본을 모두 지울까요?")) return;
+    pushUndo();
+    setText("");
+    scheduleSave();
+    toast("대본을 지웠어요");
+  });
+
+  els.cleanBtn.addEventListener("click", function(){
+    if (!state.text.trim()){ toast("먼저 대본을 입력해 주세요"); return; }
+    var res = cleanScript(state.text);
+    var removed = res.counts.url + res.counts.tag + res.counts.sym;
+    if (!removed || res.text === state.text){ toast("지울 특수문자·해시태그·URL이 없어요"); return; }
+    pushUndo();
+    setText(res.text);
+    var parts = [];
+    if (res.counts.tag) parts.push("해시태그 " + res.counts.tag + "개");
+    if (res.counts.url) parts.push("URL " + res.counts.url + "개");
+    if (res.counts.sym) parts.push("특수문자 " + res.counts.sym + "개");
+    toast("정리 완료 · " + parts.join(" · ") + " 제거");
+  });
+
+  els.undoBtn.addEventListener("click", function(){
+    if (!undoStack.length) return;
+    var prev = undoStack.pop();
+    state.text = prev;
+    els.script.value = prev;
+    scheduleSave();
+    render();
+    toast("이전 대본으로 되돌렸어요");
+  });
+
+  els.breathCopyBtn.addEventListener("click", function(){
+    var out = breathCut(state.text);
+    if (!out){ toast("먼저 대본을 입력해 주세요"); return; }
+    copyText(out, "1문장 1줄 호흡 컷을 복사했어요");
+  });
+
+  els.breathApplyBtn.addEventListener("click", function(){
+    var out = breathCut(state.text);
+    if (!out){ toast("먼저 대본을 입력해 주세요"); return; }
+    if (out === state.text.replace(/\r\n?/g, "\n").trim()){ toast("이미 1문장 1줄로 정리되어 있어요"); return; }
+    pushUndo();
+    setText(out);
+    toast("대본에 1문장 1줄 호흡 컷을 반영했어요");
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll(".speed-btn"), function(btn){
+    btn.addEventListener("click", function(){
+      state.cpm = parseInt(btn.getAttribute("data-cpm"), 10);
+      scheduleSave();
+      render();
+    });
+  });
+
+  els.cpmRange.addEventListener("input", function(){
+    var v = parseInt(els.cpmRange.value, 10);
+    if (!isFinite(v)) return;
+    state.cpm = clamp(v, 120, 600);
+    scheduleSave();
+    render();
+  });
+
+  Array.prototype.forEach.call(document.querySelectorAll(".goal-chip"), function(chip){
+    chip.addEventListener("click", function(){
+      state.goalId = chip.getAttribute("data-goal");
+      scheduleSave();
+      render();
+      if (state.goalId === "custom"){
+        try { els.customSec.focus(); els.customSec.select(); } catch(e){}
+      }
+    });
+  });
+
+  els.customSec.addEventListener("input", function(){
+    var v = parseInt(els.customSec.value, 10);
+    state.customSec = isFinite(v) ? v : "";
+    scheduleSave();
+    render();
+  });
+
+  els.copySummaryBtn.addEventListener("click", function(){
+    if (!state.text.trim()){ toast("먼저 대본을 입력해 주세요"); return; }
+    copyText(buildSummary(), "결과 텍스트를 복사했어요");
+  });
+
+  els.saveImageBtn.addEventListener("click", saveShareImage);
+
+  /* ────────── 초기화 ────────── */
+  var restored = loadState();
+  if (!restored){
+    state.text = SAMPLES.shorts60;
+    state.cpm = 420;
+    state.goalId = "60";
+  }
+  els.script.value = state.text;
+  els.cpmRange.value = state.cpm;
+  els.customSec.value = state.customSec;
+  els.saveBadge.textContent = restored ? "이전 대본을 불러왔어요" : "샘플 대본으로 시작해요";
+  render();
+  if (!restored) scheduleSave();
+})();
+</script>
+</body>
+</html>

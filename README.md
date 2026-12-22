@@ -6,7 +6,7 @@
 - 라이브 사이트: <https://suilchai139-cell.github.io/sichai-tools/>
 - 호스팅: GitHub Pages (정적 사이트, 서버비 0원)
 
-## 포함된 도구 7종
+## 포함된 도구 8종
 
 | 도구 | URL | 설명 |
 | --- | --- | --- |
@@ -17,15 +17,16 @@
 | 국가자격증 가이드 | `/tools/license-guide/` | 인기 국가자격증 24종 응시자격·시험 방식·진로·국비지원 팁, 검색·필터·즐겨찾기·체크리스트(localStorage) |
 | 여행 생존 회화 | `/tools/travel-phrases/` | 12개국(영·일·중·태·베·스·프·이·독·인니·포·튀) 생존 필수 문장 50개·한글 발음·음성 듣기·큰 글씨 보여 주기 카드·즐겨찾기(localStorage) |
 | 우리동네 할인지도 | `/tools/discount-map/` | 전국 착한가격업소 12,935곳(대표 메뉴·가격) + 온누리상품권 가맹점 208,185곳·4,387개 시장·상점가, 시도·시군구·업종·검색 필터, 카카오맵·네이버지도 링크, 주소 복사, Leaflet·OSM 시군구 중심 지도 |
+| 대본 계산기 | `/tools/script-calc/` | 숏폼·오디오 대본 글자 수(공백 포함·제외·UTF-8·EUC-KR·단어·문장·문단·줄), 속도별 낭독 시간(숏폼 420자·일반 350자·수면 280자 + 슬라이더 120~600자), 목표 시간(15초·30초·60초·3분·10분·직접) 초과·부족 게이지, 3초 훅 구간, TTS·프롬프터용 1문장 1줄 호흡 컷, 특수문자·해시태그·URL 제거, 샘플 프리셋 3종, 결과 텍스트·이미지 저장, localStorage 자동 저장 |
 
 ## 사이트 구성
 
 ```
-index.html            허브 메인 (도구 카드 7종·FAQ·JSON-LD)
+index.html            허브 메인 (도구 카드 8종·FAQ·JSON-LD)
 about.html            사이트 소개
 privacy.html          개인정보처리방침 (로컬 처리 원칙·광고 쿠키 안내)
 contact.html          문의 (suilchai139@gmail.com)
-sitemap.xml           검색엔진 사이트맵 (11개 URL)
+sitemap.xml           검색엔진 사이트맵 (12개 URL)
 robots.txt            크롤링 허용 + sitemap 안내
 ads.txt               Google AdSense 게시자 확인 (pub-1042313847602855)
 assets/               site.css, favicon.svg, og-image.png, apple-touch-icon.png
@@ -36,7 +37,9 @@ tools/discount-map/data/  우리동네 할인지도 정적 데이터 (meta.json,
 
 도구 페이지는 기존 앱인토스 미니앱(`pdftool80`, `sheet80`, `goodday80`, `tarot80`, `talk80`)의
 검증된 React 소스를 토스 SDK 없이(브라우저 API + localStorage 브리지로 교체) 번들한 것이고,
-국가자격증 가이드(`/tools/license-guide/`)는 순수 HTML·CSS·JS 단일 파일로 새로 제작했습니다.
+국가자격증 가이드(`/tools/license-guide/`)와 대본 계산기(`/tools/script-calc/`)는 순수 HTML·CSS·JS 단일 파일로 새로 제작했습니다.
+대본 계산기는 외부 라이브러리·CDN 없이 브라우저 로컬에서만 계산하며(서버 전송 0건), 대본은 localStorage에만 자동 저장됩니다.
+결과 이미지 저장은 브라우저 내장 `<canvas>`로 PNG를 만들어 내려받습니다.
 여행 생존 회화(`/tools/travel-phrases/`)는 `apps/talk80` 소스를 `apps/talk80/tools/build-web.mjs`로
 웹 전용 브리지와 함께 번들한 단일 HTML입니다(토스 SDK 의존성 0건, 서버 전송 없음).
 우리동네 할인지도(`/tools/discount-map/`)는 공공데이터포털의 행정안전부 착한가격업소 등록현황(2026-09-30 기준, 12,935곳)과
