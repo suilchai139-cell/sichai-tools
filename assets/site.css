@@ -440,6 +440,9 @@ ol {
 .tool-card--aiguard .tool-icon {
   background: #d9f2ec;
 }
+.tool-card--localgiving .tool-icon {
+  background: #ffe4e6;
+}
 
 /* ── 특징 ── */
 .feature-grid {
