@@ -434,6 +434,9 @@ ol {
 .tool-card--zeromenu .tool-icon {
   background: #ffe3cf;
 }
+.tool-card--dream .tool-icon {
+  background: #ece7ff;
+}
 
 /* ── 특징 ── */
 .feature-grid {
