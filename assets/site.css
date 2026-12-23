@@ -437,6 +437,9 @@ ol {
 .tool-card--dream .tool-icon {
   background: #ece7ff;
 }
+.tool-card--aiguard .tool-icon {
+  background: #d9f2ec;
+}
 
 /* ── 특징 ── */
 .feature-grid {

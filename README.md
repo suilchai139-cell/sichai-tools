@@ -6,7 +6,7 @@
 - 라이브 사이트: <https://suilchai139-cell.github.io/sichai-tools/>
 - 호스팅: GitHub Pages (정적 사이트, 서버비 0원)
 
-## 포함된 도구 14종
+## 포함된 도구 15종
 
 | 도구 | URL | 설명 |
 | --- | --- | --- |
@@ -24,15 +24,16 @@
 | 우리집 관리비 분석기 | `/tools/aptfee/` | 관리비 항목 입력·고지서 텍스트 자동 입력, ㎡당·평당·1인당 단가와 계절별·난방 방식별 참고 범위 진단, 항목별 비중 TOP 3, 절약 팁 체크리스트, 월별 추이, 장기수선충당금 반환 계산·반환 요청 문구, localStorage 자동 저장 |
 | 수수료 0원 포장 메뉴판 | `/tools/zero-menu/` | 동네 매장 포장·QR 메뉴판 빌더. 업종 프리셋 5종(카페·분식·한식·반찬·베이커리·치킨·피자), 가게 정보·메뉴 등록·수정·순서 변경·품절 토글, URL `#data=` 압축 인코딩 공유 링크(서버 없음), 손님용 장바구니·픽업 시간·요청사항·전화(tel:)·문자(sms:)·주문서 복사(카톡), 배달앱 수수료 7.8% 대비 절약 표시, 내장 오프라인 QR(qrcode-generator MIT)로 만드는 A5 포스터(1240×1754)·정사각 카드(1080×1080) PNG, 단독 실행 menu.html 다운로드, 링크 글자 수·QR 초과 경고, localStorage 자동 저장 |
 | 나·우리 아이 꿈 로드맵 | `/tools/dream-roadmap/` | 직업 64종(초·중·고 인기 꿈 40종 + 성인 전직·자격증 24종) 정적 JSON DB. 직업별 학교→학과→자격증→실습→입직 5단계 추천 트랙·자격증·연봉 참고·작은 실천 3단계·공식 확인처(커리어넷·Q-net·고용24). 대상 토글·8개 관심 분야 필터·키워드 검색·저장한 꿈만 보기, 체크리스트 진행률(localStorage), 1080×1080 ‘나의 꿈 로드맵’ PNG 저장, `#job=` 링크 공유, 국가자격증 가이드 내부 링크 |
+| AI·스마트폰 보안 점검 & 개인정보 가리개 | `/tools/ai-guard/` | 4개 탭의 브라우저 내 예방·점검·마스킹 도구(서버 전송 0건·외부 API 0건). ① AI 프롬프트 개인정보 가리개(이름·전화번호·주민번호·계좌번호·카드번호·이메일·사업자번호·도로명주소·API 키 9종 자동 탐지, 항목별 ON/OFF, 하이라이트 미리보기·원클릭 복사·메모리 내 매핑으로 `[전화번호]` 등 원문 복원, 예시 3종) ② 스미싱·피싱 문자·링크 위험 신호 진단기(단축 URL·IP 직접 링크·`@` 위장·비정상 TLD·브랜드 사칭 도메인·원격제어/APK 유도·협박/유혹 키워드 규칙 점수 0~100, 주의/경고/고위험·탐지 사유·강조 표시·공식 대처 순서 118·112·1332·계좌 지급정지) ③ AI·스마트폰 보안 점검표 20항목(4개 분야, 체크 상태만 `sichai_ai_guard_checks_v1`에 localStorage 저장, 보안 점수 0~100·등급·핵심 추천 3개) ④ 안전 비밀번호 생성(`crypto.getRandomValues`, 길이 10~32·문자 조합·유사 글자 제외)·로컬 강도 체크(엔트로피·연속 문자·키보드 배열·흔한 단어·반복·연도 패턴). 원문·문자·비밀번호는 저장하지 않음 |
 
 ## 사이트 구성
 
 ```
-index.html            허브 메인 (도구 카드 14종·FAQ·JSON-LD)
+index.html            허브 메인 (도구 카드 15종·FAQ·JSON-LD)
 about.html            사이트 소개
 privacy.html          개인정보처리방침 (로컬 처리 원칙·광고 쿠키 안내)
 contact.html          문의 (suilchai139@gmail.com)
-sitemap.xml           검색엔진 사이트맵 (18개 URL)
+sitemap.xml           검색엔진 사이트맵 (19개 URL)
 robots.txt            크롤링 허용 + sitemap 안내
 ads.txt               Google AdSense 게시자 확인 (pub-1042313847602855)
 assets/               site.css, favicon.svg, og-image.png, apple-touch-icon.png
@@ -52,6 +53,7 @@ tools/discount-map/data/  우리동네 할인지도 정적 데이터 (meta.json,
 결과 이미지 저장은 브라우저 내장 `<canvas>`로 PNG를 만들어 내려받습니다.
 13호 수수료 0원 포장 메뉴판(`/tools/zero-menu/`)은 `work/zero-menu/`의 부품(헤드·본문·앱 스크립트)과 MIT 라이선스 `qrcode-generator` v2.0.4 축소본(20.8KB)을 합쳐 만든 순수 HTML·CSS·JS 단일 파일입니다(외부 요청 0건). 메뉴판 데이터는 JSON→deflate-raw→Base64URL로 링크 `#data=z.…`에 담기며, 손님 화면은 같은 스크립트를 단독 `menu.html`로 내려받을 수 있도록 함수 단위로 분리했습니다. QR 포스터는 캔버스에 직접 그려 PNG로 저장합니다.
 14호 나·우리 아이 꿈 로드맵(`/tools/dream-roadmap/`)은 `work/dream-roadmap/`의 `jobs.json`(직업 64종 정적 DB)·`faq.json`·`template.html`을 `build.py`로 합쳐 만든 순수 HTML·CSS·JS 단일 파일입니다(외부 요청 0건, 서버·외부 API 0원). 입시 정원·시험 제도·응시자격·보수는 참고 정보로만 표기하고 커리어넷·Q-net·고용24 등 공식 확인처를 함께 안내합니다. 꿈 카드 PNG는 브라우저 캔버스에서 1080×1080으로 그려 내려받습니다.
+15호 AI·스마트폰 보안 점검 & 개인정보 가리개(`/tools/ai-guard/`)는 `work/ai-guard/`의 `faq.json`(8문항)·`template.html`을 `build.py`로 합친 순수 HTML·CSS·JS 단일 파일입니다(외부 요청 0건, 서버 전송 0건·외부 API 0건). 해킹 차단·백신·100% 보호를 표방하지 않는 예방·점검·마스킹 도구이며, localStorage에는 보안 점검표 체크 상태(`sichai_ai_guard_checks_v1`)만 저장하고 원문·치환 매핑·붙여넣은 문자·비밀번호는 저장하지 않습니다. 비밀번호 생성은 `crypto.getRandomValues`(rejection sampling)를 사용합니다.
 여행 생존 회화(`/tools/travel-phrases/`)는 `apps/talk80` 소스를 `apps/talk80/tools/build-web.mjs`로
 웹 전용 브리지와 함께 번들한 단일 HTML입니다(토스 SDK 의존성 0건, 서버 전송 없음).
 우리동네 할인지도(`/tools/discount-map/`)는 공공데이터포털의 행정안전부 착한가격업소 등록현황(2026-09-30 기준, 12,935곳)과
