@@ -1,0 +1,1479 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>수수료 0원 동네 매장 포장·QR 메뉴판 빌더 — 배달앱 수수료 없이 직거래 | 시차이 도구함</title>
+<meta name="description" content="동네 매장 사장님이 가게 정보와 메뉴만 입력하면 서버 없이 링크 하나로 열리는 포장 메뉴판과 실제 스캔되는 QR 포스터(A5·정사각 PNG)를 바로 만듭니다. 손님은 장바구니에 담아 전화·문자·카톡 주문서로 매장에 바로 주문하고, 배달앱 중개수수료(7.8%) 대비 절약 금액도 보여 줍니다. 중개수수료 0원·결제수수료 0원·서버비 0원, 회원가입 없이 내 브라우저에서만 동작하는 무료 도구입니다.">
+<meta name="keywords" content="수수료 0원 메뉴판, 포장 메뉴판, QR 메뉴판, 동네 매장 메뉴판, 배달앱 수수료 절약, 소상공인 메뉴판, 매장 QR 포스터, QR 포스터 만들기, 픽업 메뉴판, 직접 주문 메뉴판, 메뉴판 빌더, 카페 메뉴판, 분식 메뉴판, 베이커리 메뉴판, 치킨 메뉴판, 전화 주문서, 문자 주문서, 카톡 주문, 무료 메뉴판 제작">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-1042313847602855">
+<meta name="author" content="시차이 도구함">
+<meta name="theme-color" content="#fff8f1">
+<link rel="canonical" href="https://suilchai139-cell.github.io/sichai-tools/tools/zero-menu/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="시차이 도구함">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="수수료 0원 동네 매장 포장·QR 메뉴판 빌더 | 시차이 도구함">
+<meta property="og:description" content="가게 정보와 메뉴만 넣으면 서버 없는 공유 링크, 손님용 포장 주문 메뉴판, 실제 스캔되는 A5·정사각 QR 포스터 PNG, 단독 menu.html을 바로 만듭니다. 중개수수료 0원·결제수수료 0원.">
+<meta property="og:url" content="https://suilchai139-cell.github.io/sichai-tools/tools/zero-menu/">
+<meta property="og:image" content="https://suilchai139-cell.github.io/sichai-tools/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="시차이 도구함 — 무료 웹 도구 13가지">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="수수료 0원 동네 매장 포장·QR 메뉴판 빌더 | 시차이 도구함">
+<meta name="twitter:description" content="동네 매장 포장 메뉴판·공유 링크·QR 포스터·단독 menu.html을 서버 없이 무료로. 손님은 전화·문자·카톡으로 바로 주문.">
+<meta name="twitter:image" content="https://suilchai139-cell.github.io/sichai-tools/assets/og-image.png">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"수수료 0원 동네 매장 포장·QR 메뉴판 빌더","url":"https://suilchai139-cell.github.io/sichai-tools/tools/zero-menu/","description":"동네 매장 사장님이 가게 정보와 메뉴를 입력하면 서버 없이 링크 하나로 열리는 포장 메뉴판, 손님용 장바구니·전화·문자·카톡 주문서, 실제 스캔되는 A5·정사각 QR 포스터 PNG, 단독 menu.html을 만들어 주는 무료 웹 도구. 중개수수료 0원·결제수수료 0원이며 모든 데이터는 브라우저 localStorage에만 저장됩니다.","applicationCategory":"BusinessApplication","operatingSystem":"Any (web browser)","browserRequirements":"JavaScript 지원 브라우저 (PC·모바일)","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"featureList":["업종 프리셋 5종(카페·분식·한식·반찬·베이커리·치킨·피자) 예시 메뉴","메뉴 등록·수정·순서 변경·품절 토글","localStorage 자동 저장","URL #data= 압축 인코딩 공유 링크(서버 없는 포장 메뉴판)","손님용 장바구니·수량 조절·합계·픽업 요청 시간·요청사항","전화 주문(tel:), 문자 주문서(sms:), 주문서 복사로 카톡 보내기","배달앱 수수료 7.8% 대비 절약 금액 표시","실제 스캔되는 QR 코드 내장 — A5 포스터(1240×1754)·정사각 카드(1080×1080) PNG 저장","단독 실행 menu.html 다운로드(오프라인 보관용)","링크 글자 수·QR 길이 초과 안내"],"isPartOf":{"@type":"WebSite","name":"시차이 도구함","url":"https://suilchai139-cell.github.io/sichai-tools/"},"publisher":{"@type":"Organization","name":"시차이 도구함","url":"https://suilchai139-cell.github.io/sichai-tools/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"시차이 도구함","item":"https://suilchai139-cell.github.io/sichai-tools/"},{"@type":"ListItem","position":2,"name":"수수료 0원 포장 메뉴판","item":"https://suilchai139-cell.github.io/sichai-tools/tools/zero-menu/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"정말 수수료 0원인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 시차이 도구함은 메뉴판을 만들어 주는 무료 도구일 뿐 주문을 중개하지 않습니다. 손님이 매장으로 전화·문자·카카오톡으로 직접 주문하고 결제도 매장과 손님 사이에서 이뤄지므로 중개수수료·결제수수료가 0원입니다. 전화·문자 요금은 손님과 매장의 통신사 요금제에 따릅니다."}},{"@type":"Question","name":"공유 링크는 어떻게 만들어지나요? 서버가 필요한가요?","acceptedAnswer":{"@type":"Answer","text":"메뉴판 내용 전체가 압축 인코딩되어 링크의 #data= 부분에 담깁니다. 서버나 데이터베이스가 없어도 링크 하나만 있으면 손님 휴대폰에서 바로 열리고, 모든 생성은 내 브라우저 안에서 이뤄집니다. 대신 메뉴가 많거나 설명이 길면 링크가 길어져 QR 코드에 담기 어려울 수 있어, 도구가 글자 수와 QR 버전을 보여 주고 초과 시 안내합니다."}},{"@type":"Question","name":"QR 코드는 어떻게 만들어지나요? 실제로 스캔되나요?","acceptedAnswer":{"@type":"Answer","text":"외부 QR 생성 서비스나 CDN 없이 기기 안에서 QR 코드 표준(ISO/IEC 18004)에 맞춰 직접 만듭니다. 링크 주소를 담은 QR을 A5 포스터(1240×1754)나 정사각 카드(1080×1080) PNG로 저장해 매장에 붙이면, 손님이 휴대폰 카메라로 찍어 포장 메뉴판을 열 수 있습니다. 링크가 너무 길어 QR에 담을 수 없으면 경고와 함께 크기를 줄이는 방법을 안내합니다."}},{"@type":"Question","name":"배달앱 수수료 절약은 어떻게 계산하나요?","acceptedAnswer":{"@type":"Answer","text":"주문 합계에 배달앱 중개수수료 7.8%를 가정해 계산합니다. 예를 들어 15,000원 주문이면 배달앱 수수료 1,170원이 0원이 되어 그만큼 사장님께 남습니다. 실제 배민·쿠팡이츠 등의 수수료율은 요금제·부가세·결제 수수료에 따라 달라질 수 있어 참고용입니다."}},{"@type":"Question","name":"menu.html 다운로드는 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"메뉴판 데이터와 화면이 통째로 들어 있는 단독 HTML 파일입니다. 파일 하나만 있으면 인터넷 연결 없이도 손님 휴대폰이나 매장 태블릿에서 열 수 있고, 카카오톡·문자로 파일을 보내 공유할 수도 있습니다. 파일은 내 기기에서 만들어지며 어디로도 전송되지 않습니다."}},{"@type":"Question","name":"입력한 가게 정보와 메뉴는 어디에 저장되나요?","acceptedAnswer":{"@type":"Answer","text":"브라우저의 로컬 저장소(localStorage)에만 자동 저장되며 서버로 전송되지 않습니다. 브라우저 기록을 지우면 함께 사라지므로, 중요한 메뉴판은 menu.html과 QR 포스터 PNG를 저장해 두시길 권합니다."}},{"@type":"Question","name":"가격 변경이나 품절은 어떻게 반영되나요?","acceptedAnswer":{"@type":"Answer","text":"빌더에서 가격을 고치거나 품절을 켜고 공유 링크를 다시 만들면 새 링크와 QR에 바로 반영됩니다. 이미 손님에게 보낸 링크나 인쇄한 포스터는 만든 시점의 메뉴판이 담겨 있으므로, 매장에 붙인 QR 포스터는 새 링크로 다시 출력해 바꿔 주세요."}},{"@type":"Question","name":"어떤 가게에서 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"카페·분식·한식·반찬·베이커리·치킨·피자처럼 포장 판매가 되는 동네 매장이면 어디든 무료로 쓸 수 있습니다. 업종 프리셋 5종으로 예시 메뉴를 불러와 바로 고쳐 쓸 수 있고, 주류 등 일부 품목은 매장의 판매 규정을 확인해 주세요."}}]}]}
+</script>
+<style id="guestCss">
+/* ===== zero-menu guest view (main page + standalone menu.html 공용) ===== */
+:root{
+  --zm-bg:#fff8f1; --zm-card:#ffffff; --zm-ink:#1c1917; --zm-ink2:#44403c; --zm-sub:#78716c; --zm-sub2:#a8a29e;
+  --zm-line:#ece7e1; --zm-line-soft:#faf5ef;
+  --zm-primary:#ea580c; --zm-primary-dark:#c2410c; --zm-primary-soft:#ffedd5; --zm-primary-tint:#fff7ed;
+  --zm-green:#15803d; --zm-green-soft:#dcfce7; --zm-red:#dc2626; --zm-red-soft:#fee2e2; --zm-blue:#2563eb;
+  --zm-shadow:0 1px 2px rgba(28,25,23,.04),0 10px 26px rgba(28,25,23,.08);
+  --zm-radius:22px;
+}
+*,*::before,*::after{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0}
+body{background:var(--zm-bg);color:var(--zm-ink);font-family:Pretendard,"Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;font-size:15px;line-height:1.5;letter-spacing:-.01em;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+h1,h2,h3,p,ul,ol,li,dl,dt,dd{margin:0;padding:0}
+ul,ol{list-style:none}
+button{font:inherit;color:inherit;border:none;background:none;cursor:pointer;padding:0}
+button:disabled{cursor:default;opacity:.5}
+input,select,textarea{font:inherit;color:inherit}
+a{color:inherit}
+img{max-width:100%}
+.zm-btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 16px;border-radius:14px;font-size:14px;font-weight:800;letter-spacing:-.02em;background:var(--zm-line-soft);color:var(--zm-ink);border:1px solid transparent;text-align:center;text-decoration:none;transition:transform .08s ease,opacity .15s ease}
+.zm-btn:active{transform:scale(.98)}
+.zm-btn:disabled{opacity:.45}
+.zm-btn.primary{background:linear-gradient(135deg,#f97316,#c2410c);color:#fff;box-shadow:0 6px 14px rgba(194,65,12,.24)}
+.zm-btn.soft{background:var(--zm-primary-tint);color:var(--zm-primary-dark);border-color:#fed7aa}
+.zm-btn.ghost{background:#fff;color:var(--zm-ink2);border-color:var(--zm-line)}
+.zm-btn.danger-text{background:#fff5f5;color:var(--zm-red);border-color:#fecaca}
+.zm-btn.is-off{opacity:.45}
+.zm-toast{position:fixed;left:50%;bottom:96px;transform:translate(-50%,12px);max-width:calc(100% - 32px);padding:11px 16px;border-radius:14px;background:rgba(28,25,23,.94);color:#fff;font-size:13.5px;font-weight:700;text-align:center;opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:90;line-height:1.4}
+.zm-toast.is-on{opacity:1;transform:translate(-50%,0)}
+
+.zm-guest-wrap{width:100%;max-width:600px;margin:0 auto;padding:14px 14px 120px;display:flex;flex-direction:column;gap:14px}
+.zm-g-head{background:linear-gradient(150deg,#fb923c 0%,#ea580c 55%,#c2410c 100%);color:#fff;border-radius:26px;padding:20px 18px 18px;display:flex;flex-direction:column;gap:10px;box-shadow:0 12px 26px rgba(194,65,12,.25)}
+.zm-g-store{display:flex;align-items:center;gap:12px}
+.zm-g-emoji{flex:0 0 auto;width:56px;height:56px;border-radius:18px;background:rgba(255,255,255,.2);display:inline-flex;align-items:center;justify-content:center;font-size:30px;line-height:1}
+.zm-g-store-text{min-width:0;display:flex;flex-direction:column;gap:2px}
+.zm-g-type{font-size:12.5px;font-weight:800;letter-spacing:.01em;color:rgba(255,255,255,.86)}
+.zm-g-name{font-size:26px;font-weight:900;letter-spacing:-.04em;line-height:1.18;overflow-wrap:anywhere}
+.zm-g-tagline{font-size:14px;font-weight:600;color:rgba(255,255,255,.94);line-height:1.5;overflow-wrap:anywhere}
+.zm-g-info{display:flex;flex-direction:column;gap:5px;background:rgba(255,255,255,.14);border-radius:16px;padding:11px 12px}
+.zm-g-info-row{display:flex;gap:7px;font-size:13px;font-weight:600;line-height:1.5;overflow-wrap:anywhere;align-items:flex-start}
+.zm-g-info-row a{color:#fff;font-weight:800;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+.zm-g-links{display:flex;gap:8px;flex-wrap:wrap}
+.zm-g-link{display:inline-flex;align-items:center;gap:5px;min-height:38px;padding:0 13px;border-radius:999px;background:#fff;color:var(--zm-primary-dark);font-size:13px;font-weight:800;text-decoration:none}
+.zm-g-pay{font-size:12.5px;font-weight:600;color:rgba(255,255,255,.92);background:rgba(0,0,0,.12);border-radius:12px;padding:9px 11px;line-height:1.5;overflow-wrap:anywhere}
+
+.zm-g-catnav{display:flex;gap:7px;flex-wrap:wrap}
+.zm-g-catbtn{min-height:38px;padding:0 13px;border-radius:999px;background:#fff;border:1px solid var(--zm-line);font-size:13px;font-weight:800;color:var(--zm-ink2);white-space:nowrap}
+.zm-g-catbtn:active{transform:scale(.97)}
+.zm-g-cat{margin-top:2px}
+.zm-g-cat-title{font-size:17px;font-weight:900;letter-spacing:-.03em;display:flex;align-items:baseline;gap:6px;margin:0 0 8px 2px}
+.zm-g-cat-title span{font-size:12px;font-weight:700;color:var(--zm-sub)}
+.zm-g-items{display:flex;flex-direction:column;gap:8px}
+.zm-g-item{display:flex;align-items:center;gap:10px;background:var(--zm-card);border:1px solid var(--zm-line);border-radius:18px;padding:13px 12px 13px 14px;min-width:0}
+.zm-g-item.is-soldout{background:#faf8f6;opacity:.82}
+.zm-g-item-main{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:3px}
+.zm-g-item-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.zm-g-item-name{font-size:15px;font-weight:800;letter-spacing:-.02em;overflow-wrap:anywhere}
+.zm-g-item-price{font-size:14.5px;font-weight:900;color:var(--zm-primary-dark);white-space:nowrap}
+.zm-g-item-desc{font-size:12.5px;color:var(--zm-sub);line-height:1.5;overflow-wrap:anywhere}
+.zm-g-soldout{font-size:11.5px;font-weight:800;color:var(--zm-red);background:var(--zm-red-soft);border-radius:999px;padding:2px 8px;align-self:flex-start;white-space:nowrap}
+.zm-g-qty{flex:0 0 auto;display:flex;align-items:center;gap:6px}
+.zm-g-add{min-height:40px;padding:0 12px;border-radius:12px;background:var(--zm-primary-tint);border:1px solid #fed7aa;color:var(--zm-primary-dark);font-size:13px;font-weight:800;white-space:nowrap}
+.zm-g-add:disabled{opacity:.5}
+.zm-g-qbtn{width:36px;height:36px;border-radius:11px;border:1px solid #fed7aa;background:var(--zm-primary-tint);color:var(--zm-primary-dark);font-size:18px;font-weight:900;line-height:1;display:inline-flex;align-items:center;justify-content:center}
+.zm-g-qnum{min-width:18px;text-align:center;font-size:14.5px;font-weight:900}
+
+.zm-g-cart{background:var(--zm-card);border-radius:26px;box-shadow:var(--zm-shadow);padding:16px;display:flex;flex-direction:column;gap:12px;scroll-margin-top:12px}
+.zm-g-cart-title{font-size:18px;font-weight:900;letter-spacing:-.03em}
+.zm-g-cart-empty{font-size:13px;color:var(--zm-sub);line-height:1.55;background:var(--zm-line-soft);border-radius:14px;padding:12px}
+.zm-g-clist{display:flex;flex-direction:column;gap:7px}
+.zm-g-crow{display:flex;align-items:center;gap:8px;padding:9px 10px;border-radius:14px;background:var(--zm-line-soft);border:1px solid var(--zm-line);min-width:0}
+.zm-g-crow-main{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:1px}
+.zm-g-crow-name{font-size:13.5px;font-weight:800;overflow-wrap:anywhere}
+.zm-g-crow-meta{font-size:12px;color:var(--zm-sub)}
+.zm-g-crow-price{font-size:13px;font-weight:800;white-space:nowrap}
+.zm-g-totals{display:flex;flex-direction:column;gap:8px}
+.zm-g-totalrow{display:flex;align-items:baseline;justify-content:space-between;gap:8px;padding-top:2px}
+.zm-g-totalrow span{font-size:13px;font-weight:700;color:var(--zm-sub)}
+.zm-g-totalrow strong{font-size:24px;font-weight:900;letter-spacing:-.03em;color:var(--zm-ink)}
+.zm-g-save{display:flex;flex-direction:column;gap:2px;background:var(--zm-green-soft);border:1px solid #bbf7d0;border-radius:14px;padding:10px 12px}
+.zm-g-save strong{font-size:13.5px;font-weight:900;color:#166534;line-height:1.45;overflow-wrap:anywhere}
+.zm-g-save span{font-size:12px;font-weight:600;color:#15803d;line-height:1.5;overflow-wrap:anywhere}
+.zm-g-field{display:flex;flex-direction:column;gap:6px}
+.zm-g-label{font-size:12.5px;font-weight:800;color:var(--zm-ink2)}
+.zm-g-input,.zm-g-textarea{width:100%;border-radius:13px;border:1px solid var(--zm-line);background:#fffdfa;padding:0 12px;font-size:14.5px;outline:none}
+.zm-g-input{height:46px}
+.zm-g-textarea{min-height:70px;padding:10px 12px;resize:vertical;line-height:1.5}
+.zm-g-input:focus,.zm-g-textarea:focus{border-color:var(--zm-primary);box-shadow:0 0 0 3px rgba(234,88,12,.16)}
+.zm-g-chips{display:flex;gap:6px;flex-wrap:wrap}
+.zm-g-chip{min-height:34px;padding:0 11px;border-radius:999px;background:var(--zm-line-soft);border:1px solid var(--zm-line);font-size:12.5px;font-weight:800;color:var(--zm-ink2);white-space:nowrap}
+.zm-g-ordertext{margin:0;background:#1c1917;color:#fafaf9;border-radius:14px;padding:12px 13px;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:12.5px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.zm-g-actions{display:flex;flex-direction:column;gap:8px}
+.zm-g-actions .zm-btn{width:100%;min-height:48px;font-size:14.5px}
+.zm-g-note{font-size:12px;color:var(--zm-sub2);line-height:1.55;overflow-wrap:anywhere;text-align:center}
+.zm-g-made{font-size:12px;color:var(--zm-sub);text-align:center;line-height:1.6}
+.zm-g-made a{color:var(--zm-primary-dark);font-weight:800}
+
+.zm-g-bar{position:fixed;left:0;right:0;bottom:0;z-index:30;display:flex;justify-content:center;padding:10px 12px calc(12px + env(safe-area-inset-bottom,0px));background:linear-gradient(to top,rgba(255,248,241,.98) 60%,rgba(255,248,241,0));pointer-events:none}
+.zm-g-bar[hidden]{display:none}
+.zm-g-bar-inner{pointer-events:auto;width:100%;max-width:576px;min-height:54px;border-radius:18px;background:linear-gradient(135deg,#f97316,#c2410c);color:#fff;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:0 16px;box-shadow:0 10px 22px rgba(194,65,12,.32);font-size:14px;font-weight:800;text-align:left}
+.zm-g-bar-inner strong{font-size:15px}
+.zm-g-bar-inner .zm-g-bar-cta{font-size:12.5px;font-weight:800;background:rgba(255,255,255,.2);border-radius:999px;padding:5px 10px;white-space:nowrap}
+@media (max-width:380px){
+  .zm-guest-wrap{padding:10px 10px 116px}
+  .zm-g-name{font-size:23px}
+  .zm-g-item{flex-wrap:wrap}
+  .zm-g-qty{margin-left:auto}
+}
+</style>
+<style>
+/* ===== 시차이 도구함 허브 프레임 ===== */
+.hub-skip{position:absolute;left:-9999px;top:0;padding:10px 14px;background:#111827;color:#fff;font-size:14px;border-radius:0 0 10px 0;z-index:9999;text-decoration:none}
+.hub-skip:focus{left:0}
+.hub-top{width:100%;background:#fff;border-bottom:1px solid rgba(17,24,39,.10);position:relative;z-index:30}
+.hub-top-inner{max-width:1040px;margin:0 auto;padding:9px 20px;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px}
+.hub-back{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;letter-spacing:-.01em;color:#1f2937;text-decoration:none;padding:7px 10px;margin-left:-10px;border-radius:10px;line-height:1.2;white-space:nowrap}
+.hub-back:hover,.hub-back:focus-visible{background:rgba(17,24,39,.06)}
+.hub-top-note{font-size:12px;font-weight:600;color:#6b7280;white-space:nowrap;letter-spacing:-.01em}
+.hub-foot{width:100%;margin-top:4px;border-top:1px solid rgba(17,24,39,.10);background:#fff;color:#374151}
+.hub-foot-inner{max-width:1040px;margin:0 auto;padding:18px 20px 30px;display:flex;flex-direction:column;gap:10px;text-align:left}
+.hub-foot-notice{margin:0;font-size:13px;line-height:1.55;font-weight:600;color:#374151;word-break:keep-all}
+.hub-foot-links{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 14px}
+.hub-foot-links li{margin:0;padding:0;list-style:none}
+.hub-foot-links a{font-size:13px;color:#4b5563;text-decoration:none;padding:3px 0;display:inline-block}
+.hub-foot-links a:hover,.hub-foot-links a:focus-visible{color:#111827;text-decoration:underline}
+.hub-foot-copy{margin:0;font-size:12px;color:#9ca3af}
+.hub-foot-tools{margin:0;font-size:12.5px;color:#6b7280;line-height:1.6}
+.hub-foot-tools a{color:#4b5563;text-decoration:none;font-weight:600}
+.hub-foot-tools a:hover{text-decoration:underline}
+
+/* ===== 수수료 0원 포장 메뉴판 빌더 ===== */
+.zm-wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 20px}
+.zm-hero{padding:40px 0 22px;background:radial-gradient(110% 80% at 100% 0%,rgba(249,115,22,.16),transparent 60%),radial-gradient(100% 70% at 0% 0%,rgba(234,88,12,.08),transparent 55%)}
+.zm-eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:800;color:var(--zm-primary-dark);background:var(--zm-primary-soft);border-radius:999px;padding:6px 12px;margin:0 0 14px}
+.zm-hero h1{font-size:clamp(30px,5.2vw,48px);font-weight:900;letter-spacing:-.05em;line-height:1.16;margin:0}
+.zm-hero h1 em{font-style:normal;color:var(--zm-primary)}
+.zm-lead{font-size:16px;line-height:1.7;color:var(--zm-ink2);max-width:800px;margin:14px 0 0;word-break:keep-all}
+.zm-stats{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 0}
+.zm-stats span{font-size:12.5px;font-weight:800;color:var(--zm-ink2);background:#fff;border:1px solid var(--zm-line);border-radius:999px;padding:7px 12px}
+.zm-app{padding:10px 0 8px}
+.zm-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:16px;align-items:start}
+.zm-col{display:flex;flex-direction:column;gap:16px;min-width:0}
+.zm-card{background:#fff;border:1px solid var(--zm-line);border-radius:var(--zm-radius);box-shadow:var(--zm-shadow);padding:18px;display:flex;flex-direction:column;gap:13px;min-width:0}
+.zm-card-head{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.zm-card-head h2{font-size:17px;font-weight:900;letter-spacing:-.03em}
+.zm-badge{font-size:12px;font-weight:800;color:var(--zm-green);background:var(--zm-green-soft);border-radius:999px;padding:4px 9px;white-space:nowrap}
+.zm-count{font-size:12.5px;font-weight:800;color:var(--zm-sub);white-space:nowrap}
+.zm-preset-row{display:flex;gap:7px;flex-wrap:wrap}
+.zm-chip{min-height:38px;padding:0 12px;border-radius:999px;background:var(--zm-line-soft);border:1px solid var(--zm-line);font-size:13px;font-weight:800;color:var(--zm-ink2);white-space:nowrap}
+.zm-chip.is-on{background:var(--zm-primary);border-color:var(--zm-primary-dark);color:#fff}
+.zm-hint{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:12.5px;font-weight:700;color:var(--zm-ink2);background:var(--zm-primary-tint);border:1px solid #fed7aa;border-radius:12px;padding:9px 11px;line-height:1.5}
+.zm-hint button{font-size:12.5px;font-weight:800;color:#fff;background:var(--zm-primary);border-radius:999px;padding:7px 12px;white-space:nowrap}
+.zm-form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.zm-field{display:flex;flex-direction:column;gap:5px;min-width:0}
+.zm-field>span{font-size:12.5px;font-weight:800;color:var(--zm-ink2)}
+.zm-field input,.zm-field textarea{width:100%;height:46px;border-radius:13px;border:1px solid var(--zm-line);background:#fffdfa;padding:0 12px;font-size:14.5px;outline:none;min-width:0}
+.zm-field input:focus,.zm-field textarea:focus{border-color:var(--zm-primary);box-shadow:0 0 0 3px rgba(234,88,12,.16)}
+.zm-field input::placeholder,.zm-field textarea::placeholder{color:var(--zm-sub2)}
+.zm-span2{grid-column:1/-1}
+.zm-row{display:flex;gap:8px;flex-wrap:wrap}
+.zm-row .zm-btn{flex:1 1 auto}
+.zm-err{font-size:12.5px;font-weight:700;color:#991b1b;background:#fff5f5;border:1px solid #fecaca;border-radius:12px;padding:9px 11px;line-height:1.5}
+.zm-err[hidden]{display:none}
+.zm-item-form{display:flex;flex-direction:column;gap:10px}
+.zm-menu-list{display:flex;flex-direction:column;gap:10px}
+.zm-empty{font-size:13px;color:var(--zm-sub);line-height:1.6;background:var(--zm-line-soft);border-radius:14px;padding:14px;text-align:center}
+.zm-cat-head{display:flex;align-items:baseline;gap:6px;font-size:13.5px;font-weight:900;color:var(--zm-ink);margin:2px 2px 0}
+.zm-cat-head span{font-size:12px;font-weight:700;color:var(--zm-sub)}
+.zm-mitems{display:flex;flex-direction:column;gap:7px;margin-top:6px}
+.zm-mitem{display:flex;align-items:center;gap:8px;padding:10px 10px 10px 12px;border-radius:14px;border:1px solid var(--zm-line);background:#fffdfa;min-width:0}
+.zm-mitem.is-soldout{background:#f8f5f2}
+.zm-mitem.is-soldout .zm-mitem-name{color:var(--zm-sub);text-decoration:line-through}
+.zm-mitem.is-editing{border-color:var(--zm-primary);box-shadow:0 0 0 2px rgba(234,88,12,.14)}
+.zm-mitem-main{flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:2px}
+.zm-mitem-top{display:flex;align-items:baseline;justify-content:space-between;gap:8px}
+.zm-mitem-name{font-size:14px;font-weight:800;overflow-wrap:anywhere}
+.zm-price{font-size:13px;font-weight:800;color:var(--zm-primary-dark);white-space:nowrap}
+.zm-mitem-desc{font-size:12px;color:var(--zm-sub);overflow-wrap:anywhere;line-height:1.45}
+.zm-mitem-meta{display:flex;gap:5px;flex-wrap:wrap;margin-top:2px}
+.zm-tag{font-size:11.5px;font-weight:800;padding:2px 7px;border-radius:999px;background:var(--zm-line-soft);color:var(--zm-sub);border:1px solid var(--zm-line);white-space:nowrap}
+.zm-tag.is-soldout{background:var(--zm-red-soft);color:var(--zm-red);border-color:#fecaca}
+.zm-mitem-actions{flex:0 0 auto;display:flex;gap:4px;flex-wrap:wrap;justify-content:flex-end;max-width:170px}
+.zm-mini{min-height:32px;padding:0 7px;border-radius:9px;border:1px solid var(--zm-line);background:#fff;font-size:12px;font-weight:800;color:var(--zm-ink2);white-space:nowrap}
+.zm-mini.is-soldout{background:var(--zm-primary-tint);border-color:#fed7aa;color:var(--zm-primary-dark)}
+.zm-mini.danger{color:var(--zm-red);border-color:#fecaca;background:#fff5f5}
+.zm-mini.is-armed{background:var(--zm-red);color:#fff;border-color:var(--zm-red)}
+.zm-note-sm{font-size:12.5px;color:var(--zm-sub);line-height:1.55;overflow-wrap:anywhere}
+.zm-sub-title{font-size:13.5px;font-weight:900;letter-spacing:-.02em;margin:2px 0 0}
+.zm-hr{height:1px;background:var(--zm-line);border:0;margin:0;width:100%}
+.zm-link-box{display:flex;flex-direction:column;gap:8px}
+.zm-link-box[hidden]{display:none}
+.zm-link-box textarea{width:100%;border-radius:12px;border:1px solid var(--zm-line);background:var(--zm-line-soft);padding:9px 10px;font-size:12px;line-height:1.5;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;resize:vertical;color:var(--zm-ink2);outline:none;word-break:break-all}
+.zm-share-meta{font-size:12.5px;font-weight:800;color:var(--zm-ink2);line-height:1.5;overflow-wrap:anywhere}
+.zm-share-meta.is-ok{color:var(--zm-green)}
+.zm-warn{font-size:12.5px;font-weight:700;color:#9a3412;background:#fff7ed;border:1px solid #fdba74;border-radius:12px;padding:10px 11px;line-height:1.55;overflow-wrap:anywhere}
+.zm-warn.is-err{color:#991b1b;background:#fff5f5;border-color:#fecaca}
+.zm-poster-box{display:flex;flex-direction:column;gap:8px;background:var(--zm-line-soft);border-radius:16px;padding:10px}
+.zm-poster-box[hidden]{display:none}
+.zm-poster-box img{display:block;width:100%;max-width:300px;margin:0 auto;border-radius:10px;box-shadow:0 6px 18px rgba(28,25,23,.16)}
+.zm-poster-box .zm-row{justify-content:center}
+.zm-poster-box .zm-btn{flex:0 1 auto}
+
+.zm-guide-sec{padding:30px 0 6px}
+.zm-sec-head{margin:0 0 14px}
+.zm-sec-head h2{font-size:clamp(22px,3.4vw,30px);font-weight:900;letter-spacing:-.04em}
+.zm-sec-head p{font-size:14px;color:var(--zm-sub);margin-top:6px}
+.zm-guide-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.zm-guide-card{background:#fff;border:1px solid var(--zm-line);border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:8px}
+.zm-guide-card .step{width:28px;height:28px;border-radius:9px;background:var(--zm-primary);color:#fff;font-size:13px;font-weight:900;display:inline-flex;align-items:center;justify-content:center}
+.zm-guide-card h3{font-size:15px;font-weight:900;letter-spacing:-.02em;line-height:1.4}
+.zm-guide-card p{font-size:13px;color:var(--zm-ink2);line-height:1.65;word-break:keep-all}
+.zm-table-wrap{overflow-x:auto;margin:10px 0 0;border:1px solid var(--zm-line);border-radius:16px;background:#fff}
+.zm-table{width:100%;border-collapse:collapse;font-size:13.5px;min-width:520px}
+.zm-table th{background:var(--zm-line-soft);font-weight:800;text-align:left;padding:11px 12px;border-bottom:1px solid var(--zm-line);white-space:nowrap}
+.zm-table td{padding:10px 12px;border-bottom:1px solid var(--zm-line);color:var(--zm-ink2);white-space:nowrap}
+.zm-table tr:last-child td{border-bottom:0}
+.zm-table td:first-child{font-weight:800;color:var(--zm-ink)}
+.zm-table .is-good{color:var(--zm-green);font-weight:900}
+.zm-table .is-fee{color:var(--zm-red);font-weight:800}
+.zm-note{font-size:12.5px;color:var(--zm-sub);line-height:1.6;background:var(--zm-line-soft);border-radius:12px;padding:10px 12px;margin-top:10px;word-break:keep-all}
+.zm-p{font-size:14px;line-height:1.75;color:var(--zm-ink2);margin-top:8px;word-break:keep-all}
+.zm-faq-sec{padding:26px 0 44px}
+.zm-faq{display:flex;flex-direction:column;gap:8px}
+.zm-faq details{background:#fff;border:1px solid var(--zm-line);border-radius:14px;padding:0 14px}
+.zm-faq summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:14px 0;font-size:14.5px;font-weight:800;letter-spacing:-.01em}
+.zm-faq summary::-webkit-details-marker{display:none}
+.zm-faq summary::after{content:'＋';font-weight:900;color:var(--zm-primary);flex:0 0 auto}
+.zm-faq details[open] summary::after{content:'－'}
+.zm-faq details p{font-size:13.5px;color:var(--zm-ink2);line-height:1.7;padding:0 0 14px;word-break:keep-all}
+
+[hidden],.zm-hide{display:none!important}
+.zm-guest-wrap[hidden]{display:none!important}
+body.zm-guest-mode .builder-only{display:none!important}
+body.zm-guest-mode .zm-app{padding-top:10px}
+body.zm-guest-mode .zm-wrap{max-width:640px}
+
+@media (max-width:860px){
+  .zm-grid{grid-template-columns:minmax(0,1fr)}
+  .zm-guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:560px){
+  .zm-form-grid{grid-template-columns:minmax(0,1fr)}
+  .zm-guide-grid{grid-template-columns:minmax(0,1fr)}
+  .zm-wrap{padding:0 14px}
+  .zm-card{padding:15px}
+  .zm-mitem{flex-direction:column;align-items:stretch}
+  .zm-mitem-actions{max-width:none;justify-content:flex-start}
+  .zm-hero{padding:26px 0 14px}
+  .hub-top-inner{padding:9px 14px}
+  .hub-top-note{font-size:11px}
+  .hub-foot-inner{padding:18px 14px 30px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+}
+</style>
+</head>
+<body>
+<a class="hub-skip" href="#main">본문으로 건너뛰기</a>
+<header class="hub-top">
+  <div class="hub-top-inner">
+    <a class="hub-back" href="../../" aria-label="시차이 도구함 홈으로 돌아가기">← 도구 허브</a>
+    <span class="hub-top-note">무료 · 설치 없음 · 기기 내 처리</span>
+  </div>
+</header>
+
+<main id="main">
+  <section class="zm-hero builder-only">
+    <div class="zm-wrap">
+      <p class="zm-eyebrow">🏪 수수료 0원 동네 매장 포장·QR 메뉴판</p>
+      <h1>배달앱 수수료 <em>0원</em>,<br>우리 가게 포장 메뉴판</h1>
+      <p class="zm-lead">동네 매장 사장님을 위한 무료 메뉴판 빌더입니다. 가게 정보와 메뉴만 입력하면 서버 없이도 링크 하나로 손님 휴대폰에서 바로 열리는 포장 메뉴판이 만들어집니다. 손님은 장바구니에 담아 <strong>전화·문자·카카오톡 주문서</strong>로 매장에 바로 주문하고, 매장에 붙일 <strong>실제 스캔되는 QR 포스터(A5·정사각 PNG)</strong>와 오프라인용 <strong>menu.html</strong>도 한 번에 내려받을 수 있어요. 중개수수료 0원·결제수수료 0원·서버비 0원, 모든 처리는 내 브라우저 안에서만 이뤄집니다.</p>
+      <div class="zm-stats">
+        <span>💸 중개수수료 0원 · 결제수수료 0원</span>
+        <span>🔗 서버 없는 공유 링크(#data=)</span>
+        <span>📱 QR 찍으면 바로 열리는 포장 메뉴판</span>
+        <span>🖼 A5 포스터·정사각 카드 PNG</span>
+        <span>📄 단독 실행 menu.html</span>
+        <span>🔒 입력값은 기기 안에만</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="zm-app" id="app" aria-label="수수료 0원 포장 메뉴판 빌더">
+    <div class="zm-wrap">
+      <div class="zm-grid" id="builderView">
+        <div class="zm-col">
+
+          <div class="zm-card" id="storeCard">
+            <div class="zm-card-head">
+              <h2>1. 가게 기본 정보</h2>
+              <span class="zm-badge" id="saveBadge">자동 저장</span>
+            </div>
+            <div class="zm-preset-row" id="presetRow" role="group" aria-label="업종 프리셋 5종">
+              <button type="button" class="zm-chip" data-preset="cafe">☕ 카페</button>
+              <button type="button" class="zm-chip" data-preset="bunsik">🍢 분식</button>
+              <button type="button" class="zm-chip" data-preset="hansik">🍚 한식·반찬</button>
+              <button type="button" class="zm-chip" data-preset="bakery">🥐 베이커리</button>
+              <button type="button" class="zm-chip" data-preset="chicken">🍗 치킨·피자</button>
+            </div>
+            <p class="zm-hint" id="presetHint" hidden><span id="presetHintText"></span><button type="button" id="btnFillPreset">예시 메뉴 채우기</button></p>
+            <div class="zm-form-grid">
+              <label class="zm-field"><span>가게 이름 *</span><input id="fName" type="text" maxlength="30" autocomplete="organization" placeholder="예: 김씨네 분식"></label>
+              <label class="zm-field"><span>업종</span><input id="fType" type="text" maxlength="20" placeholder="예: 분식"></label>
+              <label class="zm-field"><span>전화번호 *</span><input id="fPhone" type="tel" inputmode="tel" maxlength="20" placeholder="예: 010-1234-5678"></label>
+              <label class="zm-field"><span>영업·포장 시간</span><input id="fHours" type="text" maxlength="50" placeholder="예: 매일 10:00~20:00 (브레이크 15~17시)"></label>
+              <label class="zm-field zm-span2"><span>픽업 주소</span><input id="fAddress" type="text" maxlength="70" placeholder="예: 서울 마포구 월드컵로 12길 3 1층"></label>
+              <label class="zm-field zm-span2"><span>한 줄 안내</span><input id="fTagline" type="text" maxlength="60" placeholder="예: 동네 친구들이 모이는 매콤 분식집"></label>
+              <label class="zm-field"><span>카카오채널 링크 (선택)</span><input id="fKakao" type="url" inputmode="url" maxlength="120" placeholder="https://pf.kakao.com/_xxxx"></label>
+              <label class="zm-field"><span>네이버 플레이스 링크 (선택)</span><input id="fNaver" type="url" inputmode="url" maxlength="120" placeholder="https://naver.me/xxxx"></label>
+              <label class="zm-field zm-span2"><span>지역화폐·계좌 안내 메모 (선택)</span><input id="fPay" type="text" maxlength="80" placeholder="예: 광주사랑카드·온누리상품권 가능 / 계좌: 카카오뱅크 3333-00-0000000"></label>
+            </div>
+            <div class="zm-row">
+              <button type="button" class="zm-btn ghost" id="btnSample">예시 가게 불러오기</button>
+              <button type="button" class="zm-btn danger-text" id="btnReset">전체 지우기</button>
+            </div>
+          </div>
+
+          <div class="zm-card" id="menuCard">
+            <div class="zm-card-head">
+              <h2>2. 메뉴 등록·수정</h2>
+              <span class="zm-count" id="menuCount">메뉴 0개</span>
+            </div>
+            <form class="zm-item-form" id="itemForm" novalidate>
+              <div class="zm-form-grid">
+                <label class="zm-field"><span>카테고리</span><input id="iCat" type="text" maxlength="16" list="catList" placeholder="예: 커피·음료"><datalist id="catList"></datalist></label>
+                <label class="zm-field"><span>메뉴명 *</span><input id="iName" type="text" maxlength="30" placeholder="예: 아메리카노"></label>
+                <label class="zm-field"><span>가격(원)</span><input id="iPrice" type="number" min="0" step="100" inputmode="numeric" placeholder="3000"></label>
+                <label class="zm-field zm-span2"><span>간단 설명 (선택)</span><input id="iDesc" type="text" maxlength="60" placeholder="예: 고소한 원두로 내린 기본 커피"></label>
+              </div>
+              <p class="zm-err" id="itemErr" hidden role="alert"></p>
+              <div class="zm-row">
+                <button type="submit" class="zm-btn primary" id="btnAddItem">메뉴 추가</button>
+                <button type="button" class="zm-btn ghost" id="btnCancelEdit" hidden>수정 취소</button>
+              </div>
+            </form>
+            <div class="zm-menu-list" id="menuList"></div>
+          </div>
+        </div>
+
+        <div class="zm-col">
+          <div class="zm-card" id="shareCard">
+            <div class="zm-card-head">
+              <h2>3. 공유 링크·QR 포스터</h2>
+              <span class="zm-count" id="linkLen"></span>
+            </div>
+            <p class="zm-note-sm">메뉴판 전체가 압축 인코딩되어 링크 뒤 <code>#data=</code> 부분에 담깁니다. 서버도 회원가입도 없이, 링크 하나만 있으면 손님 휴대폰에서 포장 메뉴판이 바로 열려요.</p>
+            <div class="zm-row">
+              <button type="button" class="zm-btn primary" id="btnMakeLink">공유 링크 만들기</button>
+              <button type="button" class="zm-btn soft" id="btnCopyLink" disabled>링크 복사</button>
+              <a class="zm-btn ghost" id="openGuestLink" hidden target="_blank" rel="noopener">손님 화면 열기 →</a>
+            </div>
+            <div class="zm-link-box" id="linkBox" hidden>
+              <textarea id="shareUrl" rows="3" readonly aria-label="공유 링크"></textarea>
+              <p class="zm-share-meta" id="shareMeta"></p>
+            </div>
+            <p class="zm-warn" id="shareWarn" hidden role="status"></p>
+            <hr class="zm-hr">
+            <h3 class="zm-sub-title">매장 보관용 파일 · QR POP 포스터</h3>
+            <div class="zm-row">
+              <button type="button" class="zm-btn ghost" id="btnHtml">📄 menu.html 다운로드</button>
+              <button type="button" class="zm-btn ghost" id="btnPosterA5">🖼 A5 포스터 PNG</button>
+              <button type="button" class="zm-btn ghost" id="btnPosterSq">🖼 정사각 카드 PNG</button>
+            </div>
+            <p class="zm-note-sm">menu.html은 메뉴판 화면과 데이터가 통째로 들어 있는 단독 파일이라 인터넷 없이도 열립니다. QR 포스터는 A5(1240×1754)와 정사각 카드(1080×1080) PNG로 저장되며, 아래에 미리보기가 표시돼요.</p>
+            <div class="zm-poster-box" id="posterBox" hidden>
+              <img id="posterImg" alt="QR 포스터 미리보기">
+              <div class="zm-row"><a class="zm-btn soft" id="posterDl" download>PNG 다시 저장</a></div>
+            </div>
+          </div>
+
+          <div class="zm-card">
+            <div class="zm-card-head">
+              <h2>왜 수수료 0원일까요?</h2>
+            </div>
+            <p class="zm-note-sm">이 도구는 주문을 중개하지 않고 <strong>메뉴판만 만들어 주는 무료 도구</strong>입니다. 손님은 메뉴판에서 담은 내용을 전화·문자·카카오톡 주문서로 매장에 직접 보내고, 결제도 매장과 손님 사이에서 이뤄집니다. 그래서 배달앱 중개수수료(7.8% 가정)가 0원이고, 그만큼이 사장님께 그대로 남습니다.</p>
+            <p class="zm-note-sm">예: 15,000원 포장 주문 → 배달앱 수수료 1,170원 대신 <strong style="color:var(--zm-green)">0원</strong>.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="guestRoot" class="zm-guest-wrap" hidden></div>
+    </div>
+  </section>
+
+  <section class="zm-guide-sec builder-only" aria-labelledby="guide-title">
+    <div class="zm-wrap">
+      <div class="zm-sec-head">
+        <h2 id="guide-title">30초면 끝나는 포장 메뉴판 만들기</h2>
+        <p>가게 정보 입력부터 QR 포스터 인쇄까지 네 단계면 충분합니다.</p>
+      </div>
+      <div class="zm-guide-grid">
+        <article class="zm-guide-card">
+          <span class="step">1</span>
+          <h3>업종을 고르고 가게 정보를 입력하세요</h3>
+          <p>카페·분식·한식·반찬·베이커리·치킨·피자 중 업종을 누르면 그 업종의 예시 메뉴를 바로 채울 수 있어요. 가게 이름·전화번호·픽업 주소·영업 시간·한 줄 안내를 적고, 카카오채널·네이버 플레이스·지역화폐·계좌 안내는 원하면 추가합니다.</p>
+        </article>
+        <article class="zm-guide-card">
+          <span class="step">2</span>
+          <h3>메뉴를 등록하고 품절을 표시하세요</h3>
+          <p>카테고리·메뉴명·가격·간단 설명을 넣고 ‘메뉴 추가’를 누르면 목록에 쌓입니다. ↑↓ 버튼으로 순서를 바꾸고, 수정을 누르면 같은 화면에서 고치고, 그날 다 팔린 메뉴는 품절 버튼 한 번으로 손님 화면에서 주문할 수 없게 됩니다. 입력 내용은 자동 저장됩니다.</p>
+        </article>
+        <article class="zm-guide-card">
+          <span class="step">3</span>
+          <h3>공유 링크를 만들어 손님에게 보내세요</h3>
+          <p>‘공유 링크 만들기’를 누르면 메뉴판 전체가 압축되어 링크 하나에 담깁니다. 링크를 복사해 카카오톡·문자·인스타그램 프로필에 붙이고, ‘손님 화면 열기’로 손님이 보는 장바구니·전화·문자·카톡 주문서를 미리 확인하세요.</p>
+        </article>
+        <article class="zm-guide-card">
+          <span class="step">4</span>
+          <h3>QR 포스터를 인쇄해 매장에 붙이세요</h3>
+          <p>A5 포스터(1240×1754)와 정사각 카드(1080×1080) PNG를 저장해 카운터·테이블·포장 봉투에 붙이면 끝. 손님이 QR을 찍는 순간 포장 메뉴판이 열리고, 오프라인 보관용으로 menu.html 파일도 내려받을 수 있어요.</p>
+        </article>
+      </div>
+
+      <h3 style="font-size:17px;font-weight:900;letter-spacing:-.02em;margin:26px 0 0">배달앱과 직접 포장 주문, 수수료 비교</h3>
+      <div class="zm-table-wrap">
+        <table class="zm-table">
+          <thead>
+            <tr><th>주문 금액</th><th>배달앱 수수료(7.8% 가정)</th><th>직접 포장 주문 수수료</th><th>사장님께 더 남는 금액</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>10,000원</td><td class="is-fee">780원</td><td class="is-good">0원</td><td class="is-good">+780원</td></tr>
+            <tr><td>15,000원</td><td class="is-fee">1,170원</td><td class="is-good">0원</td><td class="is-good">+1,170원</td></tr>
+            <tr><td>20,000원</td><td class="is-fee">1,560원</td><td class="is-good">0원</td><td class="is-good">+1,560원</td></tr>
+            <tr><td>30,000원</td><td class="is-fee">2,340원</td><td class="is-good">0원</td><td class="is-good">+2,340원</td></tr>
+            <tr><td>50,000원</td><td class="is-fee">3,900원</td><td class="is-good">0원</td><td class="is-good">+3,900원</td></tr>
+            <tr><td>하루 20건 × 15,000원</td><td class="is-fee">하루 23,400원</td><td class="is-good">0원</td><td class="is-good">한 달(30일) 약 702,000원</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="zm-note">꼭 확인하세요 · 위 표와 손님 화면의 절약 금액은 배달앱 중개수수료를 7.8%로 가정한 <strong>참고용 계산</strong>입니다. 배민·쿠팡이츠·요기요 등 실제 수수료율은 요금제·부가세·결제 수수료·프로모션에 따라 달라질 수 있습니다. 이 도구는 주문 접수·결제·정산을 대행하지 않으며, 주문과 결제는 매장과 손님 사이의 전화·문자·카카오톡으로 직접 이뤄집니다.</p>
+
+      <h3 style="font-size:17px;font-weight:900;letter-spacing:-.02em;margin:26px 0 0">서버 없이 링크 하나로 열리는 포장 메뉴판</h3>
+      <p class="zm-p">일반적인 주문 페이지는 서버와 데이터베이스가 있어야 합니다. 이 도구는 가게 정보와 메뉴를 JSON으로 정리한 뒤 브라우저에 내장된 압축(deflate-raw)과 Base64URL 인코딩으로 링크의 <code>#data=</code> 부분에 통째로 넣습니다. 그래서 서버비 0원으로 손님은 링크만 눌러 메뉴판을 열 수 있고, 링크를 만든 사장님의 브라우저 밖으로 정보가 나가지 않습니다.</p>
+      <p class="zm-p">대신 메뉴가 아주 많거나 설명이 길면 링크가 길어져 QR 코드에 담기 어려워집니다. 도구는 링크를 만들 때마다 <strong>글자 수와 QR 버전(모듈 수)</strong>을 표시하고, 1,600자를 넘으면 ‘조금 촘촘해요’, 2,200자를 넘으면 ‘아주 촘촘해요’, QR 한도(약 2,900자)를 넘으면 ‘QR로 만들 수 없어요’라고 안내합니다. 이때는 메뉴 설명을 줄이거나 카테고리별로 메뉴를 정리한 뒤 다시 만들어 보세요. 링크 복사와 menu.html 저장은 글자 수와 상관없이 그대로 쓸 수 있습니다.</p>
+      <p class="zm-p">QR 코드는 외부 이미지 생성 서비스나 CDN을 쓰지 않고, 기기 안에 내장된 오프라인 QR 생성기(MIT 라이선스 qrcode-generator)로 직접 그립니다. 링크 주소를 담은 QR을 A5 포스터나 정사각 카드 PNG에 넣어 인쇄하고 매장 카운터·테이블에 붙이면, 손님이 휴대폰 카메라로 찍어 포장 메뉴판을 바로 열 수 있습니다.</p>
+
+      <h3 id="faq-title" style="font-size:20px;font-weight:900;letter-spacing:-.03em;margin:28px 0 10px">수수료 0원 포장 메뉴판 자주 묻는 질문</h3>
+      <div class="zm-faq" aria-labelledby="faq-title">
+        <details>
+          <summary>정말 수수료 0원인가요?</summary>
+          <p>네. 시차이 도구함은 메뉴판을 만들어 주는 무료 도구일 뿐 주문을 중개하지 않습니다. 손님이 매장으로 전화·문자·카카오톡으로 직접 주문하고 결제도 매장과 손님 사이에서 이뤄지므로 중개수수료·결제수수료가 0원입니다. 전화·문자 요금은 손님과 매장의 통신사 요금제에 따릅니다.</p>
+        </details>
+        <details>
+          <summary>공유 링크는 어떻게 만들어지나요? 서버가 필요한가요?</summary>
+          <p>메뉴판 내용 전체가 압축 인코딩되어 링크의 #data= 부분에 담깁니다. 서버나 데이터베이스가 없어도 링크 하나만 있으면 손님 휴대폰에서 바로 열리고, 모든 생성은 내 브라우저 안에서 이뤄집니다. 대신 메뉴가 많거나 설명이 길면 링크가 길어져 QR 코드에 담기 어려울 수 있어, 도구가 글자 수와 QR 버전을 보여 주고 초과 시 안내합니다.</p>
+        </details>
+        <details>
+          <summary>QR 코드는 어떻게 만들어지나요? 실제로 스캔되나요?</summary>
+          <p>외부 QR 생성 서비스나 CDN 없이 기기 안에서 QR 코드 표준(ISO/IEC 18004)에 맞춰 직접 만듭니다. 링크 주소를 담은 QR을 A5 포스터(1240×1754)나 정사각 카드(1080×1080) PNG로 저장해 매장에 붙이면, 손님이 휴대폰 카메라로 찍어 포장 메뉴판을 열 수 있습니다. 링크가 너무 길어 QR에 담을 수 없으면 경고와 함께 크기를 줄이는 방법을 안내합니다.</p>
+        </details>
+        <details>
+          <summary>배달앱 수수료 절약은 어떻게 계산하나요?</summary>
+          <p>주문 합계에 배달앱 중개수수료 7.8%를 가정해 계산합니다. 예를 들어 15,000원 주문이면 배달앱 수수료 1,170원이 0원이 되어 그만큼 사장님께 남습니다. 실제 배민·쿠팡이츠 등의 수수료율은 요금제·부가세·결제 수수료에 따라 달라질 수 있어 참고용입니다.</p>
+        </details>
+        <details>
+          <summary>menu.html 다운로드는 무엇인가요?</summary>
+          <p>메뉴판 데이터와 화면이 통째로 들어 있는 단독 HTML 파일입니다. 파일 하나만 있으면 인터넷 연결 없이도 손님 휴대폰이나 매장 태블릿에서 열 수 있고, 카카오톡·문자로 파일을 보내 공유할 수도 있습니다. 파일은 내 기기에서 만들어지며 어디로도 전송되지 않습니다.</p>
+        </details>
+        <details>
+          <summary>입력한 가게 정보와 메뉴는 어디에 저장되나요?</summary>
+          <p>브라우저의 로컬 저장소(localStorage)에만 자동 저장되며 서버로 전송되지 않습니다. 브라우저 기록을 지우면 함께 사라지므로, 중요한 메뉴판은 menu.html과 QR 포스터 PNG를 저장해 두시길 권합니다.</p>
+        </details>
+        <details>
+          <summary>가격 변경이나 품절은 어떻게 반영되나요?</summary>
+          <p>빌더에서 가격을 고치거나 품절을 켜고 공유 링크를 다시 만들면 새 링크와 QR에 바로 반영됩니다. 이미 손님에게 보낸 링크나 인쇄한 포스터는 만든 시점의 메뉴판이 담겨 있으므로, 매장에 붙인 QR 포스터는 새 링크로 다시 출력해 바꿔 주세요.</p>
+        </details>
+        <details>
+          <summary>어떤 가게에서 쓸 수 있나요?</summary>
+          <p>카페·분식·한식·반찬·베이커리·치킨·피자처럼 포장 판매가 되는 동네 매장이면 어디든 무료로 쓸 수 있습니다. 업종 프리셋 5종으로 예시 메뉴를 불러와 바로 고쳐 쓸 수 있고, 주류 등 일부 품목은 매장의 판매 규정을 확인해 주세요.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="hub-foot builder-only">
+  <div class="hub-foot-inner">
+    <p class="hub-foot-notice">모든 처리는 기기 브라우저 안에서만 진행되며 서버로 전송되지 않습니다.</p>
+    <p class="hub-foot-tools">다른 무료 도구: <a href="../pdf/">초간단 PDF</a> · <a href="../excel-viewer/">간편 엑셀 뷰어</a> · <a href="../goodday-calendar/">길일 달력</a> · <a href="../tarot/">오늘의 타로</a> · <a href="../license-guide/">국가자격증 가이드</a> · <a href="../travel-phrases/">여행 생존 회화</a> · <a href="../discount-map/">우리동네 할인지도</a> · <a href="../script-calc/">대본 계산기</a> · <a href="../subcut/">구독료 컷</a> · <a href="../homeq/">인테리어 견적표</a> · <a href="../profit/">사장님 순이익 장부</a> · <a href="../aptfee/">우리집 관리비 분석기</a></p>
+    <ul class="hub-foot-links">
+      <li><a href="../../">도구 허브</a></li>
+      <li><a href="../../about.html">사이트 소개</a></li>
+      <li><a href="../../privacy.html">개인정보처리방침</a></li>
+      <li><a href="../../contact.html">문의</a></li>
+    </ul>
+    <p class="hub-foot-copy">© 2026 시차이 도구함 (Sichai Tools)</p>
+  </div>
+</footer>
+<canvas id="zmCanvas" width="1240" height="1754" hidden aria-hidden="true"></canvas>
+<div class="zm-toast" id="zmToast" role="status" aria-live="polite"></div>
+<script>
+/* qrcode-generator v2.0.4 (c) 2009 Kazuhiko Arase - MIT License. 오프라인 QR 생성용 내장(외부 요청 0) */
+var qrcode=(function(){var P=function(x,w){var g=236,l=17,n=x,s=O[w],t=null,r=0,h=null,i=[],v={},_=function(a,f){r=n*4+17,t=(function(e){for(var u=new Array(e),o=0;o<e;o+=1){u[o]=new Array(e);for(var d=0;d<e;d+=1)u[o][d]=null}return u})(r),B(0,0),B(r-7,0),B(0,r-7),E(),T(),m(a,f),n>=7&&N(a),h==null&&(h=nr(n,s,i)),U(h,f)},B=function(a,f){for(var e=-1;e<=7;e+=1)if(!(a+e<=-1||r<=a+e))for(var u=-1;u<=7;u+=1)f+u<=-1||r<=f+u||(0<=e&&e<=6&&(u==0||u==6)||0<=u&&u<=6&&(e==0||e==6)||2<=e&&e<=4&&2<=u&&u<=4?t[a+e][f+u]=!0:t[a+e][f+u]=!1)},y=function(){for(var a=0,f=0,e=0;e<8;e+=1){_(!0,e);var u=k.getLostPoint(v);(e==0||a>u)&&(a=u,f=e)}return f},T=function(){for(var a=8;a<r-8;a+=1)t[a][6]==null&&(t[a][6]=a%2==0);for(var f=8;f<r-8;f+=1)t[6][f]==null&&(t[6][f]=f%2==0)},E=function(){for(var a=k.getPatternPosition(n),f=0;f<a.length;f+=1)for(var e=0;e<a.length;e+=1){var u=a[f],o=a[e];if(t[u][o]==null)for(var d=-2;d<=2;d+=1)for(var c=-2;c<=2;c+=1)d==-2||d==2||c==-2||c==2||d==0&&c==0?t[u+d][o+c]=!0:t[u+d][o+c]=!1}},N=function(a){for(var f=k.getBCHTypeNumber(n),e=0;e<18;e+=1){var u=!a&&(f>>e&1)==1;t[Math.floor(e/3)][e%3+r-8-3]=u}for(var e=0;e<18;e+=1){var u=!a&&(f>>e&1)==1;t[e%3+r-8-3][Math.floor(e/3)]=u}},m=function(a,f){for(var e=s<<3|f,u=k.getBCHTypeInfo(e),o=0;o<15;o+=1){var d=!a&&(u>>o&1)==1;o<6?t[o][8]=d:o<8?t[o+1][8]=d:t[r-15+o][8]=d}for(var o=0;o<15;o+=1){var d=!a&&(u>>o&1)==1;o<8?t[8][r-o-1]=d:o<9?t[8][15-o-1+1]=d:t[8][15-o-1]=d}t[r-8][8]=!a},U=function(a,f){for(var e=-1,u=r-1,o=7,d=0,c=k.getMaskFunction(f),p=r-1;p>0;p-=2)for(p==6&&(p-=1);;){for(var b=0;b<2;b+=1)if(t[u][p-b]==null){var C=!1;d<a.length&&(C=(a[d]>>>o&1)==1);var A=c(u,p-b);A&&(C=!C),t[u][p-b]=C,o-=1,o==-1&&(d+=1,o=7)}if(u+=e,u<0||r<=u){u-=e,e=-e;break}}},H=function(a,f){for(var e=0,u=0,o=0,d=new Array(f.length),c=new Array(f.length),p=0;p<f.length;p+=1){var b=f[p].dataCount,C=f[p].totalCount-b;u=Math.max(u,b),o=Math.max(o,C),d[p]=new Array(b);for(var A=0;A<d[p].length;A+=1)d[p][A]=255&a.getBuffer()[A+e];e+=b;var R=k.getErrorCorrectPolynomial(C),I=K(d[p],R.getLength()-1),S=I.mod(R);c[p]=new Array(R.getLength()-1);for(var A=0;A<c[p].length;A+=1){var X=A+S.getLength()-c[p].length;c[p][A]=X>=0?S.getAt(X):0}}for(var Z=0,A=0;A<f.length;A+=1)Z+=f[A].totalCount;for(var J=new Array(Z),Q=0,A=0;A<u;A+=1)for(var p=0;p<f.length;p+=1)A<d[p].length&&(J[Q]=d[p][A],Q+=1);for(var A=0;A<o;A+=1)for(var p=0;p<f.length;p+=1)A<c[p].length&&(J[Q]=c[p][A],Q+=1);return J},nr=function(a,f,e){for(var u=Y.getRSBlocks(a,f),o=G(),d=0;d<e.length;d+=1){var c=e[d];o.put(c.getMode(),4),o.put(c.getLength(),k.getLengthInBits(c.getMode(),a)),c.write(o)}for(var p=0,d=0;d<u.length;d+=1)p+=u[d].dataCount;if(o.getLengthInBits()>p*8)throw"code length overflow. ("+o.getLengthInBits()+">"+p*8+")";for(o.getLengthInBits()+4<=p*8&&o.put(0,4);o.getLengthInBits()%8!=0;)o.putBit(!1);for(;!(o.getLengthInBits()>=p*8||(o.put(g,8),o.getLengthInBits()>=p*8));)o.put(l,8);return H(o,u)};v.addData=function(a,f){f=f||"Byte";var e=null;switch(f){case"Numeric":e=$(a);break;case"Alphanumeric":e=W(a);break;case"Byte":e=V(a);break;case"Kanji":e=q(a);break;default:throw"mode:"+f}i.push(e),h=null},v.isDark=function(a,f){if(a<0||r<=a||f<0||r<=f)throw a+","+f;return t[a][f]},v.getModuleCount=function(){return r},v.make=function(){if(n<1){for(var a=1;a<40;a++){for(var f=Y.getRSBlocks(a,s),e=G(),u=0;u<i.length;u++){var o=i[u];e.put(o.getMode(),4),e.put(o.getLength(),k.getLengthInBits(o.getMode(),a)),o.write(e)}for(var d=0,u=0;u<f.length;u++)d+=f[u].dataCount;if(e.getLengthInBits()<=d*8)break}n=a}_(!1,y())},v.createTableTag=function(a,f){a=a||2,f=typeof f>"u"?a*4:f;var e="";e+='<table style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: "+f+"px;",e+='">',e+="<tbody>";for(var u=0;u<v.getModuleCount();u+=1){e+="<tr>";for(var o=0;o<v.getModuleCount();o+=1)e+='<td style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: 0px;",e+=" width: "+a+"px;",e+=" height: "+a+"px;",e+=" background-color: ",e+=v.isDark(u,o)?"#000000":"#ffffff",e+=";",e+='"/>';e+="</tr>"}return e+="</tbody>",e+="</table>",e},v.createSvgTag=function(a,f,e,u){var o={};typeof arguments[0]=="object"&&(o=arguments[0],a=o.cellSize,f=o.margin,e=o.alt,u=o.title),a=a||2,f=typeof f>"u"?a*4:f,e=typeof e=="string"?{text:e}:e||{},e.text=e.text||null,e.id=e.text?e.id||"qrcode-description":null,u=typeof u=="string"?{text:u}:u||{},u.text=u.text||null,u.id=u.text?u.id||"qrcode-title":null;var d=v.getModuleCount()*a+f*2,c,p,b,C,A="",R;for(R="l"+a+",0 0,"+a+" -"+a+",0 0,-"+a+"z ",A+='<svg version="1.1" xmlns="http://www.w3.org/2000/svg"',A+=o.scalable?"":' width="'+d+'px" height="'+d+'px"',A+=' viewBox="0 0 '+d+" "+d+'" ',A+=' preserveAspectRatio="xMinYMin meet"',A+=u.text||e.text?' role="img" aria-labelledby="'+F([u.id,e.id].join(" ").trim())+'"':"",A+=">",A+=u.text?'<title id="'+F(u.id)+'">'+F(u.text)+"</title>":"",A+=e.text?'<description id="'+F(e.id)+'">'+F(e.text)+"</description>":"",A+='<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>',A+='<path d="',b=0;b<v.getModuleCount();b+=1)for(C=b*a+f,c=0;c<v.getModuleCount();c+=1)v.isDark(b,c)&&(p=c*a+f,A+="M"+p+","+C+R);return A+='" stroke="transparent" fill="black"/>',A+="</svg>",A},v.createDataURL=function(a,f){a=a||2,f=typeof f>"u"?a*4:f;var e=v.getModuleCount()*a+f*2,u=f,o=e-f;return er(e,e,function(d,c){if(u<=d&&d<o&&u<=c&&c<o){var p=Math.floor((d-u)/a),b=Math.floor((c-u)/a);return v.isDark(b,p)?0:1}else return 1})},v.createImgTag=function(a,f,e){a=a||2,f=typeof f>"u"?a*4:f;var u=v.getModuleCount()*a+f*2,o="";return o+="<img",o+=' src="',o+=v.createDataURL(a,f),o+='"',o+=' width="',o+=u,o+='"',o+=' height="',o+=u,o+='"',e&&(o+=' alt="',o+=F(e),o+='"'),o+="/>",o};var F=function(a){for(var f="",e=0;e<a.length;e+=1){var u=a.charAt(e);switch(u){case"<":f+="&lt;";break;case">":f+="&gt;";break;case"&":f+="&amp;";break;case'"':f+="&quot;";break;default:f+=u;break}}return f},ar=function(a){var f=1;a=typeof a>"u"?f*2:a;var e=v.getModuleCount()*f+a*2,u=a,o=e-a,d,c,p,b,C,A={"\u2588\u2588":"\u2588","\u2588 ":"\u2580"," \u2588":"\u2584","  ":" "},R={"\u2588\u2588":"\u2580","\u2588 ":"\u2580"," \u2588":" ","  ":" "},I="";for(d=0;d<e;d+=2){for(p=Math.floor((d-u)/f),b=Math.floor((d+1-u)/f),c=0;c<e;c+=1)C="\u2588",u<=c&&c<o&&u<=d&&d<o&&v.isDark(p,Math.floor((c-u)/f))&&(C=" "),u<=c&&c<o&&u<=d+1&&d+1<o&&v.isDark(b,Math.floor((c-u)/f))?C+=" ":C+="\u2588",I+=a<1&&d+1>=o?R[C]:A[C];I+=`
+`}return e%2&&a>0?I.substring(0,I.length-e-1)+Array(e+1).join("\u2580"):I.substring(0,I.length-1)};return v.createASCII=function(a,f){if(a=a||1,a<2)return ar(f);a-=1,f=typeof f>"u"?a*2:f;var e=v.getModuleCount()*a+f*2,u=f,o=e-f,d,c,p,b,C=Array(a+1).join("\u2588\u2588"),A=Array(a+1).join("  "),R="",I="";for(d=0;d<e;d+=1){for(p=Math.floor((d-u)/a),I="",c=0;c<e;c+=1)b=1,u<=c&&c<o&&u<=d&&d<o&&v.isDark(p,Math.floor((c-u)/a))&&(b=0),I+=b?C:A;for(p=0;p<a;p+=1)R+=I+`
+`}return R.substring(0,R.length-1)},v.renderTo2dContext=function(a,f){f=f||2;for(var e=v.getModuleCount(),u=0;u<e;u++)for(var o=0;o<e;o++)a.fillStyle=v.isDark(u,o)?"black":"white",a.fillRect(o*f,u*f,f,f)},v};P.stringToBytesFuncs={default:function(x){for(var w=[],g=0;g<x.length;g+=1){var l=x.charCodeAt(g);w.push(l&255)}return w}},P.stringToBytes=P.stringToBytesFuncs.default,P.createStringToBytes=function(x,w){var g=(function(){for(var n=rr(x),s=function(){var T=n.read();if(T==-1)throw"eof";return T},t=0,r={};;){var h=n.read();if(h==-1)break;var i=s(),v=s(),_=s(),B=String.fromCharCode(h<<8|i),y=v<<8|_;r[B]=y,t+=1}if(t!=w)throw t+" != "+w;return r})(),l=63;return function(n){for(var s=[],t=0;t<n.length;t+=1){var r=n.charCodeAt(t);if(r<128)s.push(r);else{var h=g[n.charAt(t)];typeof h=="number"?(h&255)==h?s.push(h):(s.push(h>>>8),s.push(h&255)):s.push(l)}}return s}};var D={MODE_NUMBER:1,MODE_ALPHA_NUM:2,MODE_8BIT_BYTE:4,MODE_KANJI:8},O={L:1,M:0,Q:3,H:2},L={PATTERN000:0,PATTERN001:1,PATTERN010:2,PATTERN011:3,PATTERN100:4,PATTERN101:5,PATTERN110:6,PATTERN111:7},k=(function(){var x=[[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70],[6,26,50,74],[6,30,54,78],[6,30,56,82],[6,30,58,86],[6,34,62,90],[6,28,50,72,94],[6,26,50,74,98],[6,30,54,78,102],[6,28,54,80,106],[6,32,58,84,110],[6,30,58,86,114],[6,34,62,90,118],[6,26,50,74,98,122],[6,30,54,78,102,126],[6,26,52,78,104,130],[6,30,56,82,108,134],[6,34,60,86,112,138],[6,30,58,86,114,142],[6,34,62,90,118,146],[6,30,54,78,102,126,150],[6,24,50,76,102,128,154],[6,28,54,80,106,132,158],[6,32,58,84,110,136,162],[6,26,54,82,110,138,166],[6,30,58,86,114,142,170]],w=1335,g=7973,l=21522,n={},s=function(t){for(var r=0;t!=0;)r+=1,t>>>=1;return r};return n.getBCHTypeInfo=function(t){for(var r=t<<10;s(r)-s(w)>=0;)r^=w<<s(r)-s(w);return(t<<10|r)^l},n.getBCHTypeNumber=function(t){for(var r=t<<12;s(r)-s(g)>=0;)r^=g<<s(r)-s(g);return t<<12|r},n.getPatternPosition=function(t){return x[t-1]},n.getMaskFunction=function(t){switch(t){case L.PATTERN000:return function(r,h){return(r+h)%2==0};case L.PATTERN001:return function(r,h){return r%2==0};case L.PATTERN010:return function(r,h){return h%3==0};case L.PATTERN011:return function(r,h){return(r+h)%3==0};case L.PATTERN100:return function(r,h){return(Math.floor(r/2)+Math.floor(h/3))%2==0};case L.PATTERN101:return function(r,h){return r*h%2+r*h%3==0};case L.PATTERN110:return function(r,h){return(r*h%2+r*h%3)%2==0};case L.PATTERN111:return function(r,h){return(r*h%3+(r+h)%2)%2==0};default:throw"bad maskPattern:"+t}},n.getErrorCorrectPolynomial=function(t){for(var r=K([1],0),h=0;h<t;h+=1)r=r.multiply(K([1,M.gexp(h)],0));return r},n.getLengthInBits=function(t,r){if(1<=r&&r<10)switch(t){case D.MODE_NUMBER:return 10;case D.MODE_ALPHA_NUM:return 9;case D.MODE_8BIT_BYTE:return 8;case D.MODE_KANJI:return 8;default:throw"mode:"+t}else if(r<27)switch(t){case D.MODE_NUMBER:return 12;case D.MODE_ALPHA_NUM:return 11;case D.MODE_8BIT_BYTE:return 16;case D.MODE_KANJI:return 10;default:throw"mode:"+t}else if(r<41)switch(t){case D.MODE_NUMBER:return 14;case D.MODE_ALPHA_NUM:return 13;case D.MODE_8BIT_BYTE:return 16;case D.MODE_KANJI:return 12;default:throw"mode:"+t}else throw"type:"+r},n.getLostPoint=function(t){for(var r=t.getModuleCount(),h=0,i=0;i<r;i+=1)for(var v=0;v<r;v+=1){for(var _=0,B=t.isDark(i,v),y=-1;y<=1;y+=1)if(!(i+y<0||r<=i+y))for(var T=-1;T<=1;T+=1)v+T<0||r<=v+T||y==0&&T==0||B==t.isDark(i+y,v+T)&&(_+=1);_>5&&(h+=3+_-5)}for(var i=0;i<r-1;i+=1)for(var v=0;v<r-1;v+=1){var E=0;t.isDark(i,v)&&(E+=1),t.isDark(i+1,v)&&(E+=1),t.isDark(i,v+1)&&(E+=1),t.isDark(i+1,v+1)&&(E+=1),(E==0||E==4)&&(h+=3)}for(var i=0;i<r;i+=1)for(var v=0;v<r-6;v+=1)t.isDark(i,v)&&!t.isDark(i,v+1)&&t.isDark(i,v+2)&&t.isDark(i,v+3)&&t.isDark(i,v+4)&&!t.isDark(i,v+5)&&t.isDark(i,v+6)&&(h+=40);for(var v=0;v<r;v+=1)for(var i=0;i<r-6;i+=1)t.isDark(i,v)&&!t.isDark(i+1,v)&&t.isDark(i+2,v)&&t.isDark(i+3,v)&&t.isDark(i+4,v)&&!t.isDark(i+5,v)&&t.isDark(i+6,v)&&(h+=40);for(var N=0,v=0;v<r;v+=1)for(var i=0;i<r;i+=1)t.isDark(i,v)&&(N+=1);var m=Math.abs(100*N/r/r-50)/5;return h+=m*10,h},n})(),M=(function(){for(var x=new Array(256),w=new Array(256),g=0;g<8;g+=1)x[g]=1<<g;for(var g=8;g<256;g+=1)x[g]=x[g-4]^x[g-5]^x[g-6]^x[g-8];for(var g=0;g<255;g+=1)w[x[g]]=g;var l={};return l.glog=function(n){if(n<1)throw"glog("+n+")";return w[n]},l.gexp=function(n){for(;n<0;)n+=255;for(;n>=256;)n-=255;return x[n]},l})();function K(x,w){if(typeof x.length>"u")throw x.length+"/"+w;var g=(function(){for(var n=0;n<x.length&&x[n]==0;)n+=1;for(var s=new Array(x.length-n+w),t=0;t<x.length-n;t+=1)s[t]=x[t+n];return s})(),l={};return l.getAt=function(n){return g[n]},l.getLength=function(){return g.length},l.multiply=function(n){for(var s=new Array(l.getLength()+n.getLength()-1),t=0;t<l.getLength();t+=1)for(var r=0;r<n.getLength();r+=1)s[t+r]^=M.gexp(M.glog(l.getAt(t))+M.glog(n.getAt(r)));return K(s,0)},l.mod=function(n){if(l.getLength()-n.getLength()<0)return l;for(var s=M.glog(l.getAt(0))-M.glog(n.getAt(0)),t=new Array(l.getLength()),r=0;r<l.getLength();r+=1)t[r]=l.getAt(r);for(var r=0;r<n.getLength();r+=1)t[r]^=M.gexp(M.glog(n.getAt(r))+s);return K(t,0).mod(n)},l}var Y=(function(){var x=[[1,26,19],[1,26,16],[1,26,13],[1,26,9],[1,44,34],[1,44,28],[1,44,22],[1,44,16],[1,70,55],[1,70,44],[2,35,17],[2,35,13],[1,100,80],[2,50,32],[2,50,24],[4,25,9],[1,134,108],[2,67,43],[2,33,15,2,34,16],[2,33,11,2,34,12],[2,86,68],[4,43,27],[4,43,19],[4,43,15],[2,98,78],[4,49,31],[2,32,14,4,33,15],[4,39,13,1,40,14],[2,121,97],[2,60,38,2,61,39],[4,40,18,2,41,19],[4,40,14,2,41,15],[2,146,116],[3,58,36,2,59,37],[4,36,16,4,37,17],[4,36,12,4,37,13],[2,86,68,2,87,69],[4,69,43,1,70,44],[6,43,19,2,44,20],[6,43,15,2,44,16],[4,101,81],[1,80,50,4,81,51],[4,50,22,4,51,23],[3,36,12,8,37,13],[2,116,92,2,117,93],[6,58,36,2,59,37],[4,46,20,6,47,21],[7,42,14,4,43,15],[4,133,107],[8,59,37,1,60,38],[8,44,20,4,45,21],[12,33,11,4,34,12],[3,145,115,1,146,116],[4,64,40,5,65,41],[11,36,16,5,37,17],[11,36,12,5,37,13],[5,109,87,1,110,88],[5,65,41,5,66,42],[5,54,24,7,55,25],[11,36,12,7,37,13],[5,122,98,1,123,99],[7,73,45,3,74,46],[15,43,19,2,44,20],[3,45,15,13,46,16],[1,135,107,5,136,108],[10,74,46,1,75,47],[1,50,22,15,51,23],[2,42,14,17,43,15],[5,150,120,1,151,121],[9,69,43,4,70,44],[17,50,22,1,51,23],[2,42,14,19,43,15],[3,141,113,4,142,114],[3,70,44,11,71,45],[17,47,21,4,48,22],[9,39,13,16,40,14],[3,135,107,5,136,108],[3,67,41,13,68,42],[15,54,24,5,55,25],[15,43,15,10,44,16],[4,144,116,4,145,117],[17,68,42],[17,50,22,6,51,23],[19,46,16,6,47,17],[2,139,111,7,140,112],[17,74,46],[7,54,24,16,55,25],[34,37,13],[4,151,121,5,152,122],[4,75,47,14,76,48],[11,54,24,14,55,25],[16,45,15,14,46,16],[6,147,117,4,148,118],[6,73,45,14,74,46],[11,54,24,16,55,25],[30,46,16,2,47,17],[8,132,106,4,133,107],[8,75,47,13,76,48],[7,54,24,22,55,25],[22,45,15,13,46,16],[10,142,114,2,143,115],[19,74,46,4,75,47],[28,50,22,6,51,23],[33,46,16,4,47,17],[8,152,122,4,153,123],[22,73,45,3,74,46],[8,53,23,26,54,24],[12,45,15,28,46,16],[3,147,117,10,148,118],[3,73,45,23,74,46],[4,54,24,31,55,25],[11,45,15,31,46,16],[7,146,116,7,147,117],[21,73,45,7,74,46],[1,53,23,37,54,24],[19,45,15,26,46,16],[5,145,115,10,146,116],[19,75,47,10,76,48],[15,54,24,25,55,25],[23,45,15,25,46,16],[13,145,115,3,146,116],[2,74,46,29,75,47],[42,54,24,1,55,25],[23,45,15,28,46,16],[17,145,115],[10,74,46,23,75,47],[10,54,24,35,55,25],[19,45,15,35,46,16],[17,145,115,1,146,116],[14,74,46,21,75,47],[29,54,24,19,55,25],[11,45,15,46,46,16],[13,145,115,6,146,116],[14,74,46,23,75,47],[44,54,24,7,55,25],[59,46,16,1,47,17],[12,151,121,7,152,122],[12,75,47,26,76,48],[39,54,24,14,55,25],[22,45,15,41,46,16],[6,151,121,14,152,122],[6,75,47,34,76,48],[46,54,24,10,55,25],[2,45,15,64,46,16],[17,152,122,4,153,123],[29,74,46,14,75,47],[49,54,24,10,55,25],[24,45,15,46,46,16],[4,152,122,18,153,123],[13,74,46,32,75,47],[48,54,24,14,55,25],[42,45,15,32,46,16],[20,147,117,4,148,118],[40,75,47,7,76,48],[43,54,24,22,55,25],[10,45,15,67,46,16],[19,148,118,6,149,119],[18,75,47,31,76,48],[34,54,24,34,55,25],[20,45,15,61,46,16]],w=function(n,s){var t={};return t.totalCount=n,t.dataCount=s,t},g={},l=function(n,s){switch(s){case O.L:return x[(n-1)*4+0];case O.M:return x[(n-1)*4+1];case O.Q:return x[(n-1)*4+2];case O.H:return x[(n-1)*4+3];default:return}};return g.getRSBlocks=function(n,s){var t=l(n,s);if(typeof t>"u")throw"bad rs block @ typeNumber:"+n+"/errorCorrectionLevel:"+s;for(var r=t.length/3,h=[],i=0;i<r;i+=1)for(var v=t[i*3+0],_=t[i*3+1],B=t[i*3+2],y=0;y<v;y+=1)h.push(w(_,B));return h},g})(),G=function(){var x=[],w=0,g={};return g.getBuffer=function(){return x},g.getAt=function(l){var n=Math.floor(l/8);return(x[n]>>>7-l%8&1)==1},g.put=function(l,n){for(var s=0;s<n;s+=1)g.putBit((l>>>n-s-1&1)==1)},g.getLengthInBits=function(){return w},g.putBit=function(l){var n=Math.floor(w/8);x.length<=n&&x.push(0),l&&(x[n]|=128>>>w%8),w+=1},g},$=function(x){var w=D.MODE_NUMBER,g=x,l={};l.getMode=function(){return w},l.getLength=function(t){return g.length},l.write=function(t){for(var r=g,h=0;h+2<r.length;)t.put(n(r.substring(h,h+3)),10),h+=3;h<r.length&&(r.length-h==1?t.put(n(r.substring(h,h+1)),4):r.length-h==2&&t.put(n(r.substring(h,h+2)),7))};var n=function(t){for(var r=0,h=0;h<t.length;h+=1)r=r*10+s(t.charAt(h));return r},s=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-48;throw"illegal char :"+t};return l},W=function(x){var w=D.MODE_ALPHA_NUM,g=x,l={};l.getMode=function(){return w},l.getLength=function(s){return g.length},l.write=function(s){for(var t=g,r=0;r+1<t.length;)s.put(n(t.charAt(r))*45+n(t.charAt(r+1)),11),r+=2;r<t.length&&s.put(n(t.charAt(r)),6)};var n=function(s){if("0"<=s&&s<="9")return s.charCodeAt(0)-48;if("A"<=s&&s<="Z")return s.charCodeAt(0)-65+10;switch(s){case" ":return 36;case"$":return 37;case"%":return 38;case"*":return 39;case"+":return 40;case"-":return 41;case".":return 42;case"/":return 43;case":":return 44;default:throw"illegal char :"+s}};return l},V=function(x){var w=D.MODE_8BIT_BYTE,g=x,l=P.stringToBytes(x),n={};return n.getMode=function(){return w},n.getLength=function(s){return l.length},n.write=function(s){for(var t=0;t<l.length;t+=1)s.put(l[t],8)},n},q=function(x){var w=D.MODE_KANJI,g=x,l=P.stringToBytesFuncs.SJIS;if(!l)throw"sjis not supported.";(function(t,r){var h=l(t);if(h.length!=2||(h[0]<<8|h[1])!=r)throw"sjis not supported."})("\u53CB",38726);var n=l(x),s={};return s.getMode=function(){return w},s.getLength=function(t){return~~(n.length/2)},s.write=function(t){for(var r=n,h=0;h+1<r.length;){var i=(255&r[h])<<8|255&r[h+1];if(33088<=i&&i<=40956)i-=33088;else if(57408<=i&&i<=60351)i-=49472;else throw"illegal char at "+(h+1)+"/"+i;i=(i>>>8&255)*192+(i&255),t.put(i,13),h+=2}if(h<r.length)throw"illegal char at "+(h+1)},s},j=function(){var x=[],w={};return w.writeByte=function(g){x.push(g&255)},w.writeShort=function(g){w.writeByte(g),w.writeByte(g>>>8)},w.writeBytes=function(g,l,n){l=l||0,n=n||g.length;for(var s=0;s<n;s+=1)w.writeByte(g[s+l])},w.writeString=function(g){for(var l=0;l<g.length;l+=1)w.writeByte(g.charCodeAt(l))},w.toByteArray=function(){return x},w.toString=function(){var g="";g+="[";for(var l=0;l<x.length;l+=1)l>0&&(g+=","),g+=x[l];return g+="]",g},w},z=function(){var x=0,w=0,g=0,l="",n={},s=function(r){l+=String.fromCharCode(t(r&63))},t=function(r){if(!(r<0)){if(r<26)return 65+r;if(r<52)return 97+(r-26);if(r<62)return 48+(r-52);if(r==62)return 43;if(r==63)return 47}throw"n:"+r};return n.writeByte=function(r){for(x=x<<8|r&255,w+=8,g+=1;w>=6;)s(x>>>w-6),w-=6},n.flush=function(){if(w>0&&(s(x<<6-w),x=0,w=0),g%3!=0)for(var r=3-g%3,h=0;h<r;h+=1)l+="="},n.toString=function(){return l},n},rr=function(x){var w=x,g=0,l=0,n=0,s={};s.read=function(){for(;n<8;){if(g>=w.length){if(n==0)return-1;throw"unexpected end of file./"+n}var r=w.charAt(g);if(g+=1,r=="=")return n=0,-1;if(r.match(/^\s$/))continue;l=l<<6|t(r.charCodeAt(0)),n+=6}var h=l>>>n-8&255;return n-=8,h};var t=function(r){if(65<=r&&r<=90)return r-65;if(97<=r&&r<=122)return r-97+26;if(48<=r&&r<=57)return r-48+52;if(r==43)return 62;if(r==47)return 63;throw"c:"+r};return s},tr=function(x,w){var g=x,l=w,n=new Array(x*w),s={};s.setPixel=function(i,v,_){n[v*g+i]=_},s.write=function(i){i.writeString("GIF87a"),i.writeShort(g),i.writeShort(l),i.writeByte(128),i.writeByte(0),i.writeByte(0),i.writeByte(0),i.writeByte(0),i.writeByte(0),i.writeByte(255),i.writeByte(255),i.writeByte(255),i.writeString(","),i.writeShort(0),i.writeShort(0),i.writeShort(g),i.writeShort(l),i.writeByte(0);var v=2,_=r(v);i.writeByte(v);for(var B=0;_.length-B>255;)i.writeByte(255),i.writeBytes(_,B,255),B+=255;i.writeByte(_.length-B),i.writeBytes(_,B,_.length-B),i.writeByte(0),i.writeString(";")};var t=function(i){var v=i,_=0,B=0,y={};return y.write=function(T,E){if(T>>>E)throw"length over";for(;_+E>=8;)v.writeByte(255&(T<<_|B)),E-=8-_,T>>>=8-_,B=0,_=0;B=T<<_|B,_=_+E},y.flush=function(){_>0&&v.writeByte(B)},y},r=function(i){for(var v=1<<i,_=(1<<i)+1,B=i+1,y=h(),T=0;T<v;T+=1)y.add(String.fromCharCode(T));y.add(String.fromCharCode(v)),y.add(String.fromCharCode(_));var E=j(),N=t(E);N.write(v,B);var m=0,U=String.fromCharCode(n[m]);for(m+=1;m<n.length;){var H=String.fromCharCode(n[m]);m+=1,y.contains(U+H)?U=U+H:(N.write(y.indexOf(U),B),y.size()<4095&&(y.size()==1<<B&&(B+=1),y.add(U+H)),U=H)}return N.write(y.indexOf(U),B),N.write(_,B),N.flush(),E.toByteArray()},h=function(){var i={},v=0,_={};return _.add=function(B){if(_.contains(B))throw"dup key:"+B;i[B]=v,v+=1},_.size=function(){return v},_.indexOf=function(B){return i[B]},_.contains=function(B){return typeof i[B]<"u"},_};return s},er=function(x,w,g){for(var l=tr(x,w),n=0;n<w;n+=1)for(var s=0;s<x;s+=1)l.setPixel(s,n,g(s,n));var t=j();l.write(t);for(var r=z(),h=t.toByteArray(),i=0;i<h.length;i+=1)r.writeByte(h[i]);return r.flush(),"data:image/gif;base64,"+r};return P})();(function(){qrcode.stringToBytesFuncs["UTF-8"]=function(P){function D(O){for(var L=[],k=0;k<O.length;k++){var M=O.charCodeAt(k);M<128?L.push(M):M<2048?L.push(192|M>>6,128|M&63):M<55296||M>=57344?L.push(224|M>>12,128|M>>6&63,128|M&63):(k++,M=65536+((M&1023)<<10|O.charCodeAt(k)&1023),L.push(240|M>>18,128|M>>12&63,128|M>>6&63,128|M&63))}return L}return D(P)}})(),(function(P){typeof define=="function"&&define.amd?define([],P):typeof exports=="object"&&(module.exports=P())})(function(){return qrcode});
+
+</script>
+<script>
+(function(){
+  "use strict";
+
+  /* =====================================================================
+     공용: 손님용 포장 메뉴판 (단독 menu.html로 내보낼 때 이 함수 소스를 그대로 사용)
+     ===================================================================== */
+  function zeroMenuGuest(root, data, opts){
+    opts = opts || {};
+    var FEE_RATE = 0.078;
+    var cats = (data && data.c) || [];
+    var rawItems = (data && data.i) || [];
+    var items = [];
+    for (var k = 0; k < rawItems.length; k++) {
+      var it = rawItems[k] || [];
+      items.push({ idx: k, cat: String(cats[it[0]] || "메뉴"), name: String(it[1] || ""), price: Number(it[2]) || 0, desc: String(it[3] || ""), soldout: !!it[4] });
+    }
+    var store = {
+      name: String((data && data.s) || "우리 가게"),
+      type: String((data && data.t) || ""),
+      emoji: String((data && data.e) || "🏪"),
+      phone: String((data && data.p) || ""),
+      address: String((data && data.a) || ""),
+      hours: String((data && data.h) || ""),
+      tagline: String((data && data.m) || ""),
+      kakao: String((data && data.k) || ""),
+      naver: String((data && data.n) || ""),
+      pay: String((data && data.b) || "")
+    };
+    var cart = {};
+    var pickup = "";
+    var note = "";
+    var toastTimer = null;
+
+    function esc(s){
+      return String(s == null ? "" : s).replace(/[&<>"']/g, function(ch){
+        return ch === "&" ? "&amp;" : ch === "<" ? "&lt;" : ch === ">" ? "&gt;" : ch === '"' ? "&quot;" : "&#39;";
+      });
+    }
+    function won(n){ return Number(n || 0).toLocaleString("ko-KR") + "원"; }
+    function digits(s){ return String(s || "").replace(/[^0-9+]/g, ""); }
+    function safeUrl(u){
+      var t = String(u || "").trim();
+      if (!t) return "";
+      if (!/^https?:\/\//i.test(t)) t = "https://" + t;
+      return t;
+    }
+
+    var groups = [], groupMap = {};
+    for (var g = 0; g < items.length; g++) {
+      var key = items[g].cat;
+      if (!groupMap[key]) { groupMap[key] = { cat: key, items: [] }; groups.push(groupMap[key]); }
+      groupMap[key].items.push(items[g]);
+    }
+
+    var phoneDigits = digits(store.phone);
+    var html = "";
+
+    /* ---- store header ---- */
+    html += '<header class="zm-g-head">';
+    html += '<div class="zm-g-store"><span class="zm-g-emoji" aria-hidden="true">' + esc(store.emoji) + '</span><div class="zm-g-store-text">' + (store.type ? '<p class="zm-g-type">' + esc(store.type) + '</p>' : '') + '<h1 class="zm-g-name">' + esc(store.name) + '</h1></div></div>';
+    if (store.tagline) html += '<p class="zm-g-tagline">' + esc(store.tagline) + '</p>';
+    var infoRows = '';
+    if (store.hours) infoRows += '<p class="zm-g-info-row"><span aria-hidden="true">🕒</span><span>' + esc(store.hours) + '</span></p>';
+    if (store.address) infoRows += '<p class="zm-g-info-row"><span aria-hidden="true">📍</span><span>' + esc(store.address) + '</span></p>';
+    if (phoneDigits) infoRows += '<p class="zm-g-info-row"><span aria-hidden="true">📞</span><a href="tel:' + esc(phoneDigits) + '">' + esc(store.phone) + '</a></p>';
+    if (infoRows) html += '<div class="zm-g-info">' + infoRows + '</div>';
+    var links = '';
+    if (safeUrl(store.kakao)) links += '<a class="zm-g-link" href="' + esc(safeUrl(store.kakao)) + '" target="_blank" rel="noopener noreferrer">💬 카카오채널</a>';
+    if (safeUrl(store.naver)) links += '<a class="zm-g-link" href="' + esc(safeUrl(store.naver)) + '" target="_blank" rel="noopener noreferrer">🗺️ 네이버 플레이스</a>';
+    if (links) html += '<div class="zm-g-links">' + links + '</div>';
+    if (store.pay) html += '<p class="zm-g-pay">💳 ' + esc(store.pay) + '</p>';
+    html += '</header>';
+
+    /* ---- category quick nav ---- */
+    if (groups.length > 1) {
+      html += '<nav class="zm-g-catnav" aria-label="메뉴 카테고리">';
+      for (var gi = 0; gi < groups.length; gi++) html += '<button type="button" class="zm-g-catbtn" data-scroll="zm-cat-' + gi + '">' + esc(groups[gi].cat) + '</button>';
+      html += '</nav>';
+    }
+
+    /* ---- menu list ---- */
+    html += '<div id="zmMenu">';
+    for (var gj = 0; gj < groups.length; gj++) {
+      var grp = groups[gj];
+      html += '<section class="zm-g-cat" id="zm-cat-' + gj + '"><h2 class="zm-g-cat-title">' + esc(grp.cat) + '<span>' + grp.items.length + '개</span></h2><div class="zm-g-items">';
+      for (var ii = 0; ii < grp.items.length; ii++) {
+        var item = grp.items[ii];
+        html += '<div class="zm-g-item' + (item.soldout ? ' is-soldout' : '') + '" data-idx="' + item.idx + '">';
+        html += '<div class="zm-g-item-main"><div class="zm-g-item-top"><strong class="zm-g-item-name">' + esc(item.name) + '</strong><span class="zm-g-item-price">' + won(item.price) + '</span></div>';
+        if (item.desc) html += '<p class="zm-g-item-desc">' + esc(item.desc) + '</p>';
+        if (item.soldout) html += '<span class="zm-g-soldout">오늘은 품절이에요</span>';
+        html += '</div>';
+        html += '<div class="zm-g-qty" data-qty="' + item.idx + '"></div>';
+        html += '</div>';
+      }
+      html += '</div></section>';
+    }
+    if (!items.length) html += '<p class="zm-g-cart-empty">아직 등록된 메뉴가 없어요.</p>';
+    html += '</div>';
+
+    /* ---- cart / order sheet ---- */
+    html += '<section class="zm-g-cart" id="zmCart" aria-label="포장 주문서">';
+    html += '<h2 class="zm-g-cart-title">🛒 포장 주문서</h2>';
+    html += '<div id="zmCartBody"></div>';
+    html += '<div id="zmTotals" class="zm-g-totals"></div>';
+    html += '<div class="zm-g-field"><label class="zm-g-label" for="zmPickup">픽업 요청 시간</label><input class="zm-g-input" id="zmPickup" type="text" maxlength="30" placeholder="예: 15분 후 / 오후 3시 30분"></div>';
+    html += '<div class="zm-g-chips" aria-label="픽업 시간 빠른 선택"><button type="button" class="zm-g-chip" data-pickup="지금 바로 (약 10분 후)">지금 바로</button><button type="button" class="zm-g-chip" data-pickup="15분 후">15분 후</button><button type="button" class="zm-g-chip" data-pickup="30분 후">30분 후</button><button type="button" class="zm-g-chip" data-pickup="1시간 후">1시간 후</button></div>';
+    html += '<div class="zm-g-field"><label class="zm-g-label" for="zmNote">요청사항</label><textarea class="zm-g-textarea" id="zmNote" maxlength="120" placeholder="예: 덜 맵게 해주세요 / 얼음 적게 / 수저 빼 주세요"></textarea></div>';
+    html += '<pre class="zm-g-ordertext" id="zmOrderText" aria-live="polite"></pre>';
+    html += '<div class="zm-g-actions">';
+    if (phoneDigits) {
+      html += '<a class="zm-btn primary" id="zmCall" href="tel:' + esc(phoneDigits) + '">📞 전화 주문 걸기</a>';
+      html += '<a class="zm-btn soft" id="zmSms" href="sms:' + esc(phoneDigits) + '">💬 문자 주문서 자동 작성</a>';
+    }
+    html += '<button type="button" class="zm-btn ghost" id="zmCopy">📋 주문서 복사해서 카톡 보내기</button>';
+    html += '</div>';
+    html += '<p class="zm-g-note">매장이 직접 만든 포장 주문 메뉴판이에요. 주문·결제는 매장과 직접(전화·문자·카톡) 이뤄지며 배달앱 중개수수료 0원입니다.</p>';
+    html += '</section>';
+
+    html += '<p class="zm-g-made">무료 메뉴판 빌더 · <a href="' + esc(opts.builderUrl || "https://suilchai139-cell.github.io/sichai-tools/tools/zero-menu/") + '">시차이 도구함 「수수료 0원 포장 메뉴판」</a>' + (opts.standalone ? "으로 만들었어요" : "") + '</p>';
+    html += '<div class="zm-g-bar" id="zmBar" hidden><button type="button" class="zm-g-bar-inner" data-act="goCart"><span>장바구니 <b id="zmBarCount">0</b>개</span><strong id="zmBarTotal">0원</strong><span class="zm-g-bar-cta">주문서 보기 →</span></button></div>';
+    html += '<div class="zm-toast" id="zmGToast" role="status" aria-live="polite"></div>';
+
+    root.innerHTML = html;
+
+    function qs(sel){ return root.querySelector(sel); }
+    var els = {
+      cartBody: qs("#zmCartBody"), totals: qs("#zmTotals"), order: qs("#zmOrderText"),
+      call: qs("#zmCall"), sms: qs("#zmSms"), copy: qs("#zmCopy"),
+      bar: qs("#zmBar"), barCount: qs("#zmBarCount"), barTotal: qs("#zmBarTotal"),
+      pickup: qs("#zmPickup"), note: qs("#zmNote"), toast: qs("#zmGToast"), cart: qs("#zmCart")
+    };
+
+    function totals(){
+      var count = 0, total = 0;
+      for (var i = 0; i < items.length; i++) {
+        var c = cart[items[i].idx] || 0;
+        count += c;
+        total += c * items[i].price;
+      }
+      return { count: count, total: total };
+    }
+
+    function renderQtyAll(){
+      var cells = root.querySelectorAll(".zm-g-qty[data-qty]");
+      for (var i = 0; i < cells.length; i++) {
+        var cell = cells[i];
+        var idx = Number(cell.getAttribute("data-qty"));
+        var item = items[idx];
+        if (!item) continue;
+        if (item.soldout) { cell.innerHTML = '<button type="button" class="zm-g-add" disabled>품절</button>'; continue; }
+        var c = cart[idx] || 0;
+        if (c <= 0) {
+          cell.innerHTML = '<button type="button" class="zm-g-add" data-act="inc" data-idx="' + idx + '" aria-label="' + esc(item.name) + ' 담기">＋ 담기</button>';
+        } else {
+          cell.innerHTML = '<button type="button" class="zm-g-qbtn" data-act="dec" data-idx="' + idx + '" aria-label="' + esc(item.name) + ' 빼기">−</button><span class="zm-g-qnum" aria-label="수량">' + c + '</span><button type="button" class="zm-g-qbtn" data-act="inc" data-idx="' + idx + '" aria-label="' + esc(item.name) + ' 더하기">＋</button>';
+        }
+      }
+    }
+
+    function renderCart(){
+      var t = totals();
+      if (t.count === 0) {
+        els.cartBody.innerHTML = '<p class="zm-g-cart-empty">아직 담은 메뉴가 없어요. 위 메뉴에서 <b>＋ 담기</b>를 눌러 주세요.</p>';
+        els.totals.innerHTML = '<div class="zm-g-totalrow"><span>총 0개</span><strong>0원</strong></div>';
+        els.bar.hidden = true;
+        return;
+      }
+      var rows = "";
+      for (var i = 0; i < items.length; i++) {
+        var item = items[i];
+        var c = cart[item.idx] || 0;
+        if (c <= 0) continue;
+        rows += '<div class="zm-g-crow" data-idx="' + item.idx + '">' +
+          '<div class="zm-g-crow-main"><span class="zm-g-crow-name">' + esc(item.name) + '</span><span class="zm-g-crow-meta">' + won(item.price) + ' × ' + c + '</span></div>' +
+          '<span class="zm-g-crow-price">' + won(item.price * c) + '</span>' +
+          '<div class="zm-g-qty"><button type="button" class="zm-g-qbtn" data-act="dec" data-idx="' + item.idx + '" aria-label="' + esc(item.name) + ' 빼기">−</button><span class="zm-g-qnum">' + c + '</span><button type="button" class="zm-g-qbtn" data-act="inc" data-idx="' + item.idx + '" aria-label="' + esc(item.name) + ' 더하기">＋</button></div>' +
+          '</div>';
+      }
+      els.cartBody.innerHTML = '<div class="zm-g-clist">' + rows + '</div>';
+      var fee = Math.round(t.total * FEE_RATE);
+      els.totals.innerHTML = '<div class="zm-g-totalrow"><span>총 ' + t.count + '개</span><strong>' + won(t.total) + '</strong></div>' +
+        '<div class="zm-g-save"><strong>직접 포장 주문으로 사장님께 ' + won(fee) + '이 온전히 남아요!</strong><span>배달앱(7.8%)으로 주문했다면 중개수수료로 나갔을 ' + won(fee) + '을 아끼는 셈이에요. 중개수수료 0원 · 결제수수료 0원.</span></div>';
+      els.bar.hidden = false;
+      els.barCount.textContent = String(t.count);
+      els.barTotal.textContent = won(t.total);
+    }
+
+    function buildOrderText(){
+      var t = totals();
+      if (t.count === 0) return "";
+      var lines = [], n = 1;
+      for (var i = 0; i < items.length; i++) {
+        var item = items[i];
+        var c = cart[item.idx] || 0;
+        if (c <= 0) continue;
+        lines.push(n + ". " + item.name + " ×" + c + " — " + won(item.price * c));
+        n++;
+      }
+      var out = ["[포장 주문] " + store.name];
+      for (var j = 0; j < lines.length; j++) out.push(lines[j]);
+      out.push("합계: " + won(t.total) + " (총 " + t.count + "개)");
+      out.push("픽업 요청: " + (pickup.trim() || "가능한 빨리"));
+      if (note.trim()) out.push("요청사항: " + note.trim());
+      out.push("- " + store.name + (store.phone ? " / " + store.phone : ""));
+      return out.join("\n");
+    }
+
+    function updateOrder(){
+      var text = buildOrderText();
+      els.order.textContent = text || "메뉴를 담으면 주문서가 여기에 자동으로 만들어져요.";
+      var off = !text;
+      [els.call, els.sms, els.copy].forEach(function(el){ if (!el) return; if (off) el.classList.add("is-off"); else el.classList.remove("is-off"); });
+      if (phoneDigits) {
+        if (els.call) els.call.href = "tel:" + phoneDigits;
+        if (els.sms) els.sms.href = "sms:" + phoneDigits + "?body=" + encodeURIComponent(text || "");
+      }
+    }
+
+    function showToast(msg){
+      if (!els.toast) return;
+      els.toast.textContent = msg;
+      els.toast.classList.add("is-on");
+      if (toastTimer) clearTimeout(toastTimer);
+      toastTimer = setTimeout(function(){ els.toast.classList.remove("is-on"); }, 2600);
+    }
+
+    function copyText(text, cb){
+      function legacy(){
+        try {
+          var ta = document.createElement("textarea");
+          ta.value = text; ta.setAttribute("readonly", "");
+          ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+          document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+          var ok = document.execCommand("copy");
+          document.body.removeChild(ta);
+          cb(ok);
+        } catch (e) { cb(false); }
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(function(){ cb(true); }, legacy);
+      } else legacy();
+    }
+
+    root.addEventListener("click", function(ev){
+      var target = ev.target;
+      var btn = target && target.closest ? target.closest("[data-act],[data-pickup],[data-scroll]") : null;
+      if (!btn || !root.contains(btn)) return;
+      var act = btn.getAttribute("data-act");
+      if (act === "inc" || act === "dec") {
+        var idx = Number(btn.getAttribute("data-idx"));
+        var item = items[idx];
+        if (!item || item.soldout) return;
+        var c = cart[idx] || 0;
+        if (act === "inc") c = Math.min(99, c + 1); else c = Math.max(0, c - 1);
+        if (c === 0) delete cart[idx]; else cart[idx] = c;
+        renderQtyAll(); renderCart(); updateOrder();
+        return;
+      }
+      if (act === "goCart") {
+        if (els.cart && els.cart.scrollIntoView) els.cart.scrollIntoView({ behavior: "smooth", block: "start" });
+        return;
+      }
+      var pick = btn.getAttribute("data-pickup");
+      if (pick) {
+        pickup = pick;
+        if (els.pickup) els.pickup.value = pick;
+        updateOrder();
+        return;
+      }
+      var scrollId = btn.getAttribute("data-scroll");
+      if (scrollId) {
+        var el = root.querySelector("#" + scrollId);
+        if (el && el.scrollIntoView) el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    });
+
+    if (els.pickup) els.pickup.addEventListener("input", function(){ pickup = els.pickup.value; updateOrder(); });
+    if (els.note) els.note.addEventListener("input", function(){ note = els.note.value; updateOrder(); });
+
+    function guardOrderLink(ev){
+      if (!buildOrderText()) { ev.preventDefault(); showToast("먼저 메뉴를 담아 주세요."); }
+    }
+    if (els.call) els.call.addEventListener("click", guardOrderLink);
+    if (els.sms) els.sms.addEventListener("click", guardOrderLink);
+
+    if (els.copy) els.copy.addEventListener("click", function(){
+      var text = buildOrderText();
+      if (!text) { showToast("먼저 메뉴를 담아 주세요."); return; }
+      copyText(text, function(ok){
+        showToast(ok ? "주문서를 복사했어요. 카카오톡 대화방에 붙여넣어 보내 주세요!" : "복사가 막혔어요. 아래 주문서를 길게 눌러 복사해 주세요.");
+      });
+    });
+
+    renderQtyAll();
+    renderCart();
+    updateOrder();
+  }
+
+  /* =====================================================================
+     사장님 빌더
+     ===================================================================== */
+  var SITE_URL = "https://suilchai139-cell.github.io/sichai-tools/tools/zero-menu/";
+  var STORAGE_KEY = "sichai_zero_menu_v1";
+  var FEE_RATE = 0.078;
+  var QR_SOFT_LIMIT = 2900;
+  var CANVAS_FONT = 'Pretendard,"Apple SD Gothic Neo","Noto Sans KR","Noto Sans CJK KR","Malgun Gothic",sans-serif';
+
+  var PRESETS = {
+    cafe: { label: "카페", emoji: "☕", items: [
+      { cat: "커피", name: "아메리카노", price: 3500, desc: "고소한 원두로 내린 기본 커피" },
+      { cat: "커피", name: "카페라떼", price: 4000, desc: "부드러운 우유가 들어간 라떼" },
+      { cat: "커피", name: "바닐라라떼", price: 4500, desc: "은은한 바닐라 향의 달콤한 라떼" },
+      { cat: "음료", name: "자몽에이드", price: 4500, desc: "상큼한 수제 자몽 청" },
+      { cat: "음료", name: "복숭아 아이스티", price: 3500, desc: "달지 않게 만든 복숭아 티" },
+      { cat: "디저트", name: "티라미수", price: 5500, desc: "매일 아침 만드는 수제 케이크" },
+      { cat: "디저트", name: "크로플", price: 4000, desc: "겉바속촉 크루아상 와플" }
+    ]},
+    bunsik: { label: "분식", emoji: "🍢", items: [
+      { cat: "분식", name: "떡볶이", price: 4000, desc: "쌀떡으로 만든 매콤 떡볶이" },
+      { cat: "분식", name: "김밥", price: 3500, desc: "아침에 싼 깨끗한 김밥" },
+      { cat: "분식", name: "라볶이", price: 5000, desc: "라면과 떡볶이를 한 번에" },
+      { cat: "분식", name: "순대", price: 4000, desc: "찹쌀 순대 한 접시" },
+      { cat: "튀김", name: "김말이 3개", price: 1500, desc: "바삭한 김말이 튀김" },
+      { cat: "튀김", name: "오징어 튀김 3개", price: 2500, desc: "통오징어 튀김" },
+      { cat: "음료", name: "캔콜라", price: 1500, desc: "시원한 탄산음료" }
+    ]},
+    hansik: { label: "한식·반찬", emoji: "🍚", items: [
+      { cat: "식사", name: "제육볶음", price: 9000, desc: "국내산 돼지고기 매콤 볶음" },
+      { cat: "식사", name: "된장찌개", price: 8000, desc: "집에서 끓인 구수한 된장찌개" },
+      { cat: "식사", name: "비빔밥", price: 9000, desc: "계절 나물 가득 비빔밥" },
+      { cat: "반찬", name: "멸치볶음 (소)", price: 5000, desc: "아몬드 멸치볶음 200g" },
+      { cat: "반찬", name: "깻잎장아찌 (소)", price: 4000, desc: "간장 깻잎장아찌 200g" },
+      { cat: "반찬", name: "계란말이", price: 6000, desc: "부드러운 계란말이 한 줄" }
+    ]},
+    bakery: { label: "베이커리", emoji: "🥐", items: [
+      { cat: "빵", name: "소금빵", price: 3500, desc: "겉바속촉 소금빵" },
+      { cat: "빵", name: "크루아상", price: 4000, desc: "버터 향 가득한 크루아상" },
+      { cat: "빵", name: "치아바타", price: 4500, desc: "올리브오일 넣은 쫀득한 치아바타" },
+      { cat: "빵", name: "단팥빵", price: 3000, desc: "직접 삶은 팥 앙금" },
+      { cat: "음료", name: "아메리카노", price: 3500, desc: "매일 아침 원두를 갈아 내려요" },
+      { cat: "음료", name: "우유", price: 2000, desc: "시원한 우유 한 잔" }
+    ]},
+    chicken: { label: "치킨·피자", emoji: "🍗", items: [
+      { cat: "치킨", name: "후라이드 한 마리", price: 19000, desc: "매일 아침 반죽한 국내산 닭" },
+      { cat: "치킨", name: "양념치킨 한 마리", price: 20000, desc: "직접 만든 매콤달콤 양념" },
+      { cat: "치킨", name: "간장치킨 한 마리", price: 20000, desc: "짭조름한 수제 간장 소스" },
+      { cat: "피자", name: "페퍼로니 피자 (M)", price: 16000, desc: "도우부터 직접 만든 피자" },
+      { cat: "피자", name: "고구마 피자 (M)", price: 17000, desc: "달콤한 고구마 무스 듬뿍" },
+      { cat: "사이드", name: "치즈볼 5개", price: 5000, desc: "쭉 늘어나는 치즈볼" }
+    ]}
+  };
+
+  var SAMPLE_STORE = {
+    name: "김씨네 분식", type: "분식", emoji: "🍢", phone: "010-1234-5678",
+    address: "서울 마포구 성산동 월드컵로 12길 3 1층", hours: "매일 10:00~20:00 (브레이크 15:00~17:00)",
+    tagline: "동네 친구들이 모이는 매콤 분식집", kakao: "https://pf.kakao.com/_example", naver: "https://naver.me/example",
+    pay: "광주사랑카드·온누리상품권 가능 / 계좌: 카카오뱅크 3333-00-0000000"
+  };
+
+  function escHtml(s){
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function(ch){
+      return ch === "&" ? "&amp;" : ch === "<" ? "&lt;" : ch === ">" ? "&gt;" : ch === '"' ? "&quot;" : "&#39;";
+    });
+  }
+  function won(n){ return Number(n || 0).toLocaleString("ko-KR") + "원"; }
+  function safeFileName(s){ return String(s || "가게").replace(/[\\/:*?"<>|]/g, "").trim().slice(0, 24) || "가게"; }
+  function blankStore(){ return { name: "", type: "", emoji: "", phone: "", address: "", hours: "", tagline: "", kakao: "", naver: "", pay: "" }; }
+  function defaultState(){ return { store: blankStore(), items: [], seq: 0 }; }
+  function $(id){ return document.getElementById(id); }
+
+  function loadState(){
+    try {
+      var raw = localStorage.getItem(STORAGE_KEY);
+      if (!raw) return defaultState();
+      var s = JSON.parse(raw);
+      if (!s || typeof s !== "object") return defaultState();
+      var st = defaultState();
+      if (s.store) for (var k in st.store) { if (typeof s.store[k] === "string") st.store[k] = s.store[k]; }
+      if (Array.isArray(s.items)) {
+        st.items = s.items.filter(function(x){ return x && typeof x.name === "string"; }).map(function(x, i){
+          return { id: Number(x.id) || (i + 1), cat: String(x.cat || "메뉴"), name: String(x.name), price: Number(x.price) || 0, desc: String(x.desc || ""), soldout: !!x.soldout };
+        });
+      }
+      st.seq = Math.max(Number(s.seq) || 0, st.items.reduce(function(m, x){ return Math.max(m, x.id); }, 0));
+      return st;
+    } catch (e) { return defaultState(); }
+  }
+
+  var state = loadState();
+  var editingId = null, pendingPreset = null, armedDelId = null, armedTimer = null;
+  var shareGenerated = false, refreshTimer = null, currentLink = "", currentQr = null, posterUrl = "";
+  var resetArmed = false, resetTimer = null;
+
+  var FIELD_MAP = [["fName", "name"], ["fType", "type"], ["fPhone", "phone"], ["fHours", "hours"], ["fAddress", "address"], ["fTagline", "tagline"], ["fKakao", "kakao"], ["fNaver", "naver"], ["fPay", "pay"]];
+
+  function syncFields(){
+    FIELD_MAP.forEach(function(pair){ var el = $(pair[0]); if (el) el.value = state.store[pair[1]] || ""; });
+  }
+
+  function toast(msg){
+    var t = $("zmToast");
+    if (!t) return;
+    t.textContent = msg; t.classList.add("is-on");
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ t.classList.remove("is-on"); }, 2600);
+  }
+  var toastTimer = null;
+
+  function saveNow(){
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (e) {}
+    var b = $("saveBadge");
+    if (b) {
+      var now = new Date();
+      var hh = ("0" + now.getHours()).slice(-2), mm = ("0" + now.getMinutes()).slice(-2), ss = ("0" + now.getSeconds()).slice(-2);
+      b.textContent = "자동 저장됨 " + hh + ":" + mm + ":" + ss;
+    }
+  }
+  function onStateChanged(){
+    saveNow();
+    if (shareGenerated) {
+      clearTimeout(refreshTimer);
+      refreshTimer = setTimeout(function(){ generateShare(true); }, 420);
+    }
+  }
+
+  function syncPresetActive(){
+    var chips = document.querySelectorAll("#presetRow .zm-chip");
+    for (var i = 0; i < chips.length; i++) {
+      var p = PRESETS[chips[i].getAttribute("data-preset")];
+      chips[i].classList.toggle("is-on", !!p && p.label === state.store.type);
+    }
+  }
+
+  function renderMenu(){
+    var list = $("menuList");
+    var count = state.items.length;
+    var sold = state.items.filter(function(x){ return x.soldout; }).length;
+    $("menuCount").textContent = "메뉴 " + count + "개" + (count ? " · 품절 " + sold + "개" : "");
+    var cats = [];
+    state.items.forEach(function(it){ var c = String(it.cat || "메뉴").trim() || "메뉴"; if (cats.indexOf(c) < 0) cats.push(c); });
+    $("catList").innerHTML = cats.map(function(c){ return '<option value="' + escHtml(c) + '"></option>'; }).join("");
+    if (!count) {
+      list.innerHTML = '<p class="zm-empty">아직 메뉴가 없어요. 위에서 첫 메뉴를 추가하거나, 업종을 고른 뒤 <b>예시 메뉴 채우기</b>를 눌러 보세요.</p>';
+      return;
+    }
+    var groups = [], map = {};
+    state.items.forEach(function(it){
+      var c = String(it.cat || "메뉴").trim() || "메뉴";
+      if (!map[c]) { map[c] = { cat: c, items: [] }; groups.push(map[c]); }
+      map[c].items.push(it);
+    });
+    var html = "";
+    groups.forEach(function(g){
+      html += '<div class="zm-group"><h3 class="zm-cat-head">' + escHtml(g.cat) + '<span>' + g.items.length + '개</span></h3><div class="zm-mitems">';
+      g.items.forEach(function(it){
+        var isEdit = editingId === it.id;
+        html += '<div class="zm-mitem' + (it.soldout ? " is-soldout" : "") + (isEdit ? " is-editing" : "") + '" data-id="' + it.id + '">' +
+          '<div class="zm-mitem-main"><div class="zm-mitem-top"><strong class="zm-mitem-name">' + escHtml(it.name) + '</strong><span class="zm-price">' + won(it.price) + '</span></div>' +
+          (it.desc ? '<p class="zm-mitem-desc">' + escHtml(it.desc) + '</p>' : '') +
+          '<div class="zm-mitem-meta"><span class="zm-tag">' + escHtml(String(it.cat || "메뉴").trim() || "메뉴") + '</span>' + (it.soldout ? '<span class="zm-tag is-soldout">품절</span>' : '') + '</div></div>' +
+          '<div class="zm-mitem-actions">' +
+          '<button type="button" class="zm-mini' + (it.soldout ? " is-soldout" : "") + '" data-act="soldout" data-id="' + it.id + '">' + (it.soldout ? "품절 해제" : "품절") + '</button>' +
+          '<button type="button" class="zm-mini" data-act="up" data-id="' + it.id + '" aria-label="위로 이동">↑</button>' +
+          '<button type="button" class="zm-mini" data-act="down" data-id="' + it.id + '" aria-label="아래로 이동">↓</button>' +
+          '<button type="button" class="zm-mini" data-act="edit" data-id="' + it.id + '">수정</button>' +
+          '<button type="button" class="zm-mini ' + (armedDelId === it.id ? "is-armed" : "danger") + '" data-act="del" data-id="' + it.id + '">' + (armedDelId === it.id ? "정말 삭제" : "삭제") + '</button>' +
+          '</div></div>';
+      });
+      html += '</div></div>';
+    });
+    list.innerHTML = html;
+    syncPresetActive();
+  }
+
+  function resetItemForm(){
+    editingId = null;
+    $("iCat").value = ""; $("iName").value = ""; $("iPrice").value = ""; $("iDesc").value = "";
+    $("btnAddItem").textContent = "메뉴 추가";
+    $("btnCancelEdit").hidden = true;
+    $("itemErr").hidden = true;
+  }
+
+  function startEdit(it){
+    editingId = it.id;
+    $("iCat").value = it.cat; $("iName").value = it.name; $("iPrice").value = it.price; $("iDesc").value = it.desc;
+    $("btnAddItem").textContent = "수정 저장";
+    $("btnCancelEdit").hidden = false;
+    $("itemErr").hidden = true;
+    renderMenu();
+    $("itemForm").scrollIntoView({ behavior: "smooth", block: "center" });
+  }
+
+  /* ---- store inputs ---- */
+  FIELD_MAP.forEach(function(pair){
+    var el = $(pair[0]);
+    el.addEventListener("input", function(){ state.store[pair[1]] = el.value; onStateChanged(); });
+  });
+  syncFields();
+
+  $("presetRow").addEventListener("click", function(ev){
+    var btn = ev.target.closest(".zm-chip"); if (!btn) return;
+    var key = btn.getAttribute("data-preset"); var p = PRESETS[key]; if (!p) return;
+    state.store.type = p.label; state.store.emoji = p.emoji;
+    $("fType").value = p.label;
+    pendingPreset = key;
+    $("presetHintText").textContent = p.emoji + " " + p.label + " 예시 메뉴 " + p.items.length + "개를 채워 드릴까요?";
+    $("btnFillPreset").textContent = "예시 메뉴 " + p.items.length + "개 채우기";
+    $("presetHint").hidden = false;
+    syncPresetActive(); onStateChanged();
+  });
+
+  $("btnFillPreset").addEventListener("click", function(){
+    if (!pendingPreset) return;
+    var p = PRESETS[pendingPreset];
+    state.items = p.items.map(function(it){ state.seq += 1; return { id: state.seq, cat: it.cat, name: it.name, price: it.price, desc: it.desc, soldout: false }; });
+    state.store.type = p.label; state.store.emoji = p.emoji;
+    $("fType").value = p.label;
+    pendingPreset = null; $("presetHint").hidden = true;
+    armedDelId = null;
+    resetItemForm(); renderMenu(); onStateChanged();
+    toast(p.label + " 예시 메뉴 " + state.items.length + "개를 채웠어요. 이름·가격을 고쳐 쓰세요.");
+  });
+
+  $("btnSample").addEventListener("click", function(){
+    state.store = Object.assign(blankStore(), SAMPLE_STORE);
+    state.items = PRESETS.bunsik.items.map(function(it){ state.seq += 1; return { id: state.seq, cat: it.cat, name: it.name, price: it.price, desc: it.desc, soldout: false }; });
+    syncFields(); pendingPreset = null; $("presetHint").hidden = true; armedDelId = null;
+    resetItemForm(); renderMenu(); onStateChanged();
+    toast("예시 가게 「김씨네 분식」을 불러왔어요. 자유롭게 고쳐 보세요.");
+  });
+
+  $("btnReset").addEventListener("click", function(){
+    var b = $("btnReset");
+    if (!resetArmed) {
+      resetArmed = true; b.textContent = "한 번 더 누르면 전체 지워져요";
+      clearTimeout(resetTimer); resetTimer = setTimeout(function(){ resetArmed = false; b.textContent = "전체 지우기"; }, 3000);
+      return;
+    }
+    resetArmed = false; b.textContent = "전체 지우기";
+    state = defaultState();
+    shareGenerated = false; currentLink = ""; currentQr = null; pendingPreset = null;
+    $("linkBox").hidden = true; $("btnCopyLink").disabled = true; $("openGuestLink").hidden = true;
+    setWarn("", false); $("shareMeta").textContent = ""; $("linkLen").textContent = ""; $("posterBox").hidden = true;
+    $("presetHint").hidden = true;
+    syncFields(); resetItemForm(); renderMenu(); saveNow();
+    toast("가게 정보와 메뉴를 모두 지웠어요.");
+  });
+
+  /* ---- menu form ---- */
+  $("itemForm").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var cat = $("iCat").value.trim() || "메뉴";
+    var name = $("iName").value.trim();
+    var priceRaw = $("iPrice").value.trim();
+    var price = Math.max(0, Math.round(Number(priceRaw) || 0));
+    var desc = $("iDesc").value.trim();
+    var err = $("itemErr");
+    if (!name) { err.textContent = "메뉴명을 입력해 주세요."; err.hidden = false; $("iName").focus(); return; }
+    if (priceRaw !== "" && !isFinite(Number(priceRaw))) { err.textContent = "가격은 숫자로 입력해 주세요."; err.hidden = false; return; }
+    if (price > 10000000) { err.textContent = "가격이 너무 커요. 원 단위로 입력해 주세요."; err.hidden = false; return; }
+    err.hidden = true;
+    if (editingId != null) {
+      var idx = state.items.findIndex(function(x){ return x.id === editingId; });
+      if (idx >= 0) { state.items[idx].cat = cat; state.items[idx].name = name; state.items[idx].price = price; state.items[idx].desc = desc; }
+      resetItemForm(); renderMenu(); onStateChanged(); toast("메뉴를 수정했어요.");
+    } else {
+      state.seq += 1;
+      state.items.push({ id: state.seq, cat: cat, name: name, price: price, desc: desc, soldout: false });
+      resetItemForm(); renderMenu(); onStateChanged(); toast("메뉴를 추가했어요.");
+    }
+  });
+  $("btnCancelEdit").addEventListener("click", function(){ resetItemForm(); renderMenu(); });
+
+  $("menuList").addEventListener("click", function(ev){
+    var btn = ev.target.closest("button[data-act]"); if (!btn) return;
+    var id = Number(btn.getAttribute("data-id"));
+    var idx = state.items.findIndex(function(x){ return x.id === id; });
+    if (idx < 0) return;
+    var act = btn.getAttribute("data-act");
+    if (act === "soldout") { state.items[idx].soldout = !state.items[idx].soldout; armedDelId = null; renderMenu(); onStateChanged(); }
+    else if (act === "up") { if (idx > 0) { var a = state.items[idx - 1]; state.items[idx - 1] = state.items[idx]; state.items[idx] = a; armedDelId = null; renderMenu(); onStateChanged(); } }
+    else if (act === "down") { if (idx < state.items.length - 1) { var b = state.items[idx + 1]; state.items[idx + 1] = state.items[idx]; state.items[idx] = b; armedDelId = null; renderMenu(); onStateChanged(); } }
+    else if (act === "edit") { armedDelId = null; startEdit(state.items[idx]); }
+    else if (act === "del") {
+      if (armedDelId === id) {
+        state.items.splice(idx, 1); armedDelId = null;
+        if (editingId === id) resetItemForm();
+        renderMenu(); onStateChanged(); toast("메뉴를 삭제했어요.");
+      } else {
+        armedDelId = id; renderMenu();
+        clearTimeout(armedTimer); armedTimer = setTimeout(function(){ armedDelId = null; renderMenu(); }, 3000);
+      }
+    }
+  });
+
+  /* ---- encoding helpers ---- */
+  function b64urlEncode(bytes){
+    var bin = "", chunk = 0x8000;
+    for (var i = 0; i < bytes.length; i += chunk) bin += String.fromCharCode.apply(null, bytes.subarray(i, i + chunk));
+    return btoa(bin).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
+  }
+  function b64urlDecode(s){
+    s = String(s).replace(/-/g, "+").replace(/_/g, "/");
+    while (s.length % 4) s += "=";
+    var bin = atob(s), out = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) out[i] = bin.charCodeAt(i);
+    return out;
+  }
+  async function encodePayload(obj){
+    var json = JSON.stringify(obj);
+    var bytes = new TextEncoder().encode(json);
+    if (typeof CompressionStream !== "undefined") {
+      try {
+        var stream = new Blob([bytes]).stream().pipeThrough(new CompressionStream("deflate-raw"));
+        var buf = await new Response(stream).arrayBuffer();
+        return "z." + b64urlEncode(new Uint8Array(buf));
+      } catch (e) {}
+    }
+    return "j." + b64urlEncode(bytes);
+  }
+  async function decodePayload(s){
+    var dot = s.indexOf(".");
+    var fmt = dot > 0 ? s.slice(0, dot) : "j";
+    var body = dot > 0 ? s.slice(dot + 1) : s;
+    var bytes = b64urlDecode(body);
+    if (fmt === "z") {
+      if (typeof DecompressionStream === "undefined") throw new Error("no-decompress");
+      var stream = new Response(bytes).body.pipeThrough(new DecompressionStream("deflate-raw"));
+      var buf = await new Response(stream).arrayBuffer();
+      bytes = new Uint8Array(buf);
+    }
+    return JSON.parse(new TextDecoder().decode(bytes));
+  }
+
+  function compactState(){
+    var cats = [];
+    state.items.forEach(function(it){ var c = String(it.cat || "메뉴").trim() || "메뉴"; if (cats.indexOf(c) < 0) cats.push(c); });
+    return {
+      v: 1,
+      s: state.store.name.trim(), t: state.store.type.trim(), e: state.store.emoji || "",
+      p: state.store.phone.trim(), a: state.store.address.trim(), h: state.store.hours.trim(), m: state.store.tagline.trim(),
+      k: state.store.kakao.trim(), n: state.store.naver.trim(), b: state.store.pay.trim(),
+      c: cats,
+      i: state.items.map(function(it){ var c = String(it.cat || "메뉴").trim() || "메뉴"; return [cats.indexOf(c), it.name, Number(it.price) || 0, it.desc || "", it.soldout ? 1 : 0]; })
+    };
+  }
+
+  /* ---- QR (qrcode-generator 내장, 외부 요청 0) ---- */
+  function makeQrMatrix(text){
+    try {
+      if (typeof qrcode !== "function") return { ok: false, error: "no-lib" };
+      if (!qrcode.__utf8Ready) {
+        qrcode.stringToBytes = function(s){ var enc = new TextEncoder().encode(s); var out = []; for (var i = 0; i < enc.length; i++) out.push(enc[i]); return out; };
+        qrcode.__utf8Ready = true;
+      }
+      var qr = qrcode(0, "L");
+      qr.addData(text, "Byte");
+      qr.make();
+      var n = qr.getModuleCount();
+      return { ok: true, qr: qr, size: n, version: (n - 17) / 4 };
+    } catch (e) { return { ok: false, error: String((e && e.message) || e) }; }
+  }
+
+  function setWarn(msg, isErr){
+    var w = $("shareWarn");
+    if (!msg) { w.hidden = true; w.textContent = ""; w.classList.remove("is-err"); return; }
+    w.hidden = false; w.textContent = msg; w.classList.toggle("is-err", !!isErr);
+  }
+
+  async function generateShare(silent){
+    if (!state.store.name.trim()) { setWarn("가게 이름을 먼저 입력해 주세요. (1번 가게 기본 정보)", true); if (!silent) toast("가게 이름을 먼저 입력해 주세요."); return; }
+    if (!state.items.length) { setWarn("메뉴를 하나 이상 등록해 주세요. (2번 메뉴 등록)", true); if (!silent) toast("메뉴를 하나 이상 등록해 주세요."); return; }
+    var encoded = await encodePayload(compactState());
+    var base = location.href.split("#")[0];
+    currentLink = base + "#data=" + encoded;
+    shareGenerated = true;
+    $("linkBox").hidden = false;
+    $("shareUrl").value = currentLink;
+    $("btnCopyLink").disabled = false;
+    var open = $("openGuestLink"); open.hidden = false; open.href = currentLink;
+    var len = currentLink.length;
+    $("linkLen").textContent = len.toLocaleString("ko-KR") + "자";
+    currentQr = makeQrMatrix(currentLink);
+    var meta = $("shareMeta");
+    if (currentQr.ok) {
+      meta.textContent = "링크 " + len.toLocaleString("ko-KR") + "자 · QR 버전 " + currentQr.version + " (" + currentQr.size + "×" + currentQr.size + " 모듈) — 스캔 가능";
+      meta.classList.add("is-ok");
+    } else {
+      meta.textContent = "링크 " + len.toLocaleString("ko-KR") + "자 · QR 한도 초과로 QR을 만들 수 없어요";
+      meta.classList.remove("is-ok");
+    }
+    $("btnPosterA5").disabled = !currentQr.ok;
+    $("btnPosterSq").disabled = !currentQr.ok;
+    if (!currentQr.ok) setWarn("링크가 너무 길어 QR 코드로 만들 수 없어요 (" + len.toLocaleString("ko-KR") + "자 / QR 한도 약 " + QR_SOFT_LIMIT.toLocaleString("ko-KR") + "자). 메뉴 설명을 줄이거나 메뉴 수를 줄인 뒤 다시 만들어 주세요. 링크 복사와 menu.html 저장은 그대로 쓸 수 있어요.", true);
+    else if (len > 2200) setWarn("QR이 아주 촘촘해요 (" + len.toLocaleString("ko-KR") + "자 · 버전 " + currentQr.version + "). A5 포스터를 더 크게 인쇄하거나 메뉴 설명을 줄이면 더 잘 찍혀요.", false);
+    else if (len > 1600) setWarn("QR이 조금 촘촘해요 (" + len.toLocaleString("ko-KR") + "자 · 버전 " + currentQr.version + "). A5 포스터로 인쇄하면 잘 찍혀요.", false);
+    else setWarn("", false);
+    if (!silent) toast("공유 링크를 만들었어요. 복사해서 손님에게 보내 보세요.");
+  }
+
+  function copyText(text, cb){
+    function legacy(){
+      try {
+        var ta = document.createElement("textarea");
+        ta.value = text; ta.setAttribute("readonly", "");
+        ta.style.position = "fixed"; ta.style.top = "-1000px"; ta.style.opacity = "0";
+        document.body.appendChild(ta); ta.select(); ta.setSelectionRange(0, text.length);
+        var ok = document.execCommand("copy");
+        document.body.removeChild(ta);
+        cb(ok);
+      } catch (e) { cb(false); }
+    }
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(text).then(function(){ cb(true); }, legacy);
+    } else legacy();
+  }
+
+  function downloadBlob(blob, filename){
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url; a.download = filename;
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function(){ URL.revokeObjectURL(url); }, 6000);
+  }
+
+  $("btnMakeLink").addEventListener("click", function(){ generateShare(false); });
+  $("btnCopyLink").addEventListener("click", function(){
+    if (!currentLink) return;
+    copyText(currentLink, function(ok){ toast(ok ? "공유 링크를 복사했어요." : "복사가 막혔어요. 링크 칸을 길게 눌러 복사해 주세요."); });
+  });
+
+  /* ---- standalone menu.html ---- */
+  function buildStandaloneHtml(){
+    var css = document.getElementById("guestCss").textContent;
+    var json = JSON.stringify(compactState()).replace(/</g, "\\u003c");
+    var fnSrc = zeroMenuGuest.toString();
+    var title = escHtml(state.store.name.trim() || "우리 가게") + " 포장 메뉴판";
+    return "<!doctype html>\n<html lang=\"ko\">\n<head>\n<meta charset=\"utf-8\">\n<meta name=\"viewport\" content=\"width=device-width, initial-scale=1, viewport-fit=cover\">\n<meta name=\"color-scheme\" content=\"light\">\n<title>" + title + "</title>\n<style>" + css + "</style>\n</head>\n<body>\n<div id=\"zm-guest\"></div>\n<script>\nwindow.__ZERO_MENU_DATA__=" + json + ";\n(" + fnSrc + ")(document.getElementById(\"zm-guest\"), window.__ZERO_MENU_DATA__, {standalone:true, builderUrl:" + JSON.stringify(SITE_URL) + "});\n<\/scr" + "ipt>\n</body>\n</html>\n";
+  }
+
+  $("btnHtml").addEventListener("click", function(){
+    if (!state.store.name.trim()) { toast("가게 이름을 먼저 입력해 주세요."); return; }
+    if (!state.items.length) { toast("메뉴를 하나 이상 등록해 주세요."); return; }
+    var html = buildStandaloneHtml();
+    downloadBlob(new Blob([html], { type: "text/html;charset=utf-8" }), safeFileName(state.store.name) + "-포장메뉴판.html");
+    toast("menu.html 파일을 저장했어요. 인터넷 없이도 열려요.");
+  });
+
+  /* ---- QR POP poster (canvas → PNG) ---- */
+  function roundRect(ctx, x, y, w, h, r){
+    r = Math.min(r, w / 2, h / 2);
+    ctx.beginPath();
+    ctx.moveTo(x + r, y);
+    ctx.arcTo(x + w, y, x + w, y + h, r);
+    ctx.arcTo(x + w, y + h, x, y + h, r);
+    ctx.arcTo(x, y + h, x, y, r);
+    ctx.arcTo(x, y, x + w, y, r);
+    ctx.closePath();
+  }
+  function wrapLines(ctx, text, maxWidth){
+    var lines = [], line = "";
+    text = String(text || "");
+    for (var i = 0; i < text.length; i++) {
+      var ch = text.charAt(i);
+      if (ch === "\n") { lines.push(line); line = ""; continue; }
+      var test = line + ch;
+      if (line && ctx.measureText(test).width > maxWidth) { lines.push(line); line = ch; } else line = test;
+    }
+    if (line) lines.push(line);
+    return lines;
+  }
+  function drawTextBlock(ctx, text, x, y, maxWidth, maxSize, minSize, weight, color, align, maxLines, lineMul){
+    var size = maxSize, lines = [];
+    while (size > minSize) {
+      ctx.font = weight + " " + size + "px " + CANVAS_FONT;
+      lines = wrapLines(ctx, text, maxWidth);
+      if (lines.length <= maxLines) break;
+      size -= 2;
+    }
+    ctx.font = weight + " " + size + "px " + CANVAS_FONT;
+    lines = wrapLines(ctx, text, maxWidth);
+    if (lines.length > maxLines) {
+      lines = lines.slice(0, maxLines);
+      lines[maxLines - 1] = lines[maxLines - 1].replace(/.$/, "…");
+    }
+    var lh = Math.round(size * (lineMul || 1.24));
+    ctx.fillStyle = color; ctx.textAlign = align || "center"; ctx.textBaseline = "middle";
+    for (var i = 0; i < lines.length; i++) ctx.fillText(lines[i], x, y + i * lh + lh / 2);
+    return lines.length * lh;
+  }
+  function drawQr(ctx, q, x, y, box){
+    var n = q.size, quiet = 4, total = n + quiet * 2;
+    var cell = Math.max(1, Math.floor(box / total));
+    var drawn = cell * total;
+    var ox = x + Math.floor((box - drawn) / 2), oy = y + Math.floor((box - drawn) / 2);
+    ctx.fillStyle = "#ffffff"; ctx.fillRect(ox, oy, drawn, drawn);
+    ctx.fillStyle = "#111827";
+    for (var r = 0; r < n; r++) for (var c = 0; c < n; c++) if (q.qr.isDark(r, c)) ctx.fillRect(ox + (c + quiet) * cell, oy + (r + quiet) * cell, cell, cell);
+    return drawn;
+  }
+  function bandGradient(ctx, w){
+    var g = ctx.createLinearGradient(0, 0, w, 420);
+    g.addColorStop(0, "#fb923c"); g.addColorStop(.55, "#ea580c"); g.addColorStop(1, "#c2410c");
+    return g;
+  }
+
+  function drawPosterA5(){
+    var W = 1240, H = 1754;
+    var cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+    var ctx = cv.getContext("2d");
+    var st = state.store;
+    ctx.fillStyle = "#fff8f1"; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = bandGradient(ctx, W); ctx.fillRect(0, 0, W, 380);
+    ctx.fillStyle = "rgba(255,255,255,.10)";
+    ctx.beginPath(); ctx.arc(1080, 40, 190, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(90, 340, 130, 0, Math.PI * 2); ctx.fill();
+    /* pill */
+    ctx.font = "800 28px " + CANVAS_FONT; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    var pill = "수수료 0원 · 매장 직접 포장 주문";
+    var pw = ctx.measureText(pill).width + 56;
+    ctx.fillStyle = "rgba(255,255,255,.22)"; roundRect(ctx, W / 2 - pw / 2, 50, pw, 54, 27); ctx.fill();
+    ctx.fillStyle = "#ffffff"; ctx.fillText(pill, W / 2, 78);
+    /* store name + type */
+    var nameH = drawTextBlock(ctx, st.name.trim() || "우리 가게", W / 2, 132, 1080, 96, 44, "900", "#ffffff", "center", 1, 1.15);
+    if (st.type.trim()) {
+      ctx.font = "700 32px " + CANVAS_FONT; ctx.fillStyle = "rgba(255,255,255,.92)"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.fillText(st.type.trim(), W / 2, 138 + nameH + 28);
+    }
+    /* white card */
+    ctx.save(); ctx.shadowColor = "rgba(28,25,23,.18)"; ctx.shadowBlur = 30; ctx.shadowOffsetY = 10;
+    ctx.fillStyle = "#ffffff"; roundRect(ctx, 70, 430, 1100, 1090, 46); ctx.fill(); ctx.restore();
+    /* QR */
+    var qrBox = 700, qx = (W - qrBox) / 2, qy = 462;
+    drawQr(ctx, currentQr, qx, qy, qrBox);
+    /* caption */
+    ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.fillStyle = "#1c1917"; ctx.font = "900 46px " + CANVAS_FONT;
+    ctx.fillText("QR을 찍으면 포장 메뉴판이 열려요", W / 2, 1214);
+    ctx.fillStyle = "#78716c"; ctx.font = "600 28px " + CANVAS_FONT;
+    ctx.fillText("휴대폰 카메라로 QR을 비춰 주세요", W / 2, 1268);
+    /* divider */
+    ctx.strokeStyle = "#ece7e1"; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(140, 1306); ctx.lineTo(1100, 1306); ctx.stroke();
+    /* info */
+    var y = 1326;
+    if (st.phone.trim()) { ctx.fillStyle = "#c2410c"; ctx.font = "900 36px " + CANVAS_FONT; ctx.fillText("전화 주문  " + st.phone.trim(), W / 2, y + 26); y += 58; }
+    if (st.hours.trim()) { ctx.fillStyle = "#44403c"; ctx.font = "700 28px " + CANVAS_FONT; ctx.fillText(st.hours.trim(), W / 2, y + 20); y += 46; }
+    if (st.address.trim()) {
+      ctx.fillStyle = "#78716c"; ctx.font = "600 25px " + CANVAS_FONT;
+      var al = wrapLines(ctx, st.address.trim(), 980).slice(0, 2);
+      for (var i = 0; i < al.length; i++) ctx.fillText(al[i], W / 2, y + 18 + i * 34);
+    }
+    /* bottom band */
+    ctx.fillStyle = "#c2410c"; ctx.fillRect(0, 1570, W, 184);
+    ctx.fillStyle = "#ffffff"; ctx.font = "900 42px " + CANVAS_FONT; ctx.fillText("배달앱 수수료 0원 · 매장 직접 포장 주문", W / 2, 1626);
+    ctx.fillStyle = "rgba(255,255,255,.9)"; ctx.font = "700 28px " + CANVAS_FONT; ctx.fillText("전화 · 문자 · 카카오톡 주문 모두 환영해요", W / 2, 1688);
+    return cv;
+  }
+
+  function drawPosterSquare(){
+    var W = 1080, H = 1080;
+    var cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+    var ctx = cv.getContext("2d");
+    var st = state.store;
+    ctx.fillStyle = "#fff8f1"; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = bandGradient(ctx, W); ctx.fillRect(0, 0, W, 280);
+    ctx.fillStyle = "rgba(255,255,255,.10)";
+    ctx.beginPath(); ctx.arc(1000, 20, 150, 0, Math.PI * 2); ctx.fill();
+    ctx.beginPath(); ctx.arc(60, 260, 100, 0, Math.PI * 2); ctx.fill();
+    /* pill */
+    ctx.font = "800 24px " + CANVAS_FONT; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    var pill = "수수료 0원 · 동네 포장 메뉴판";
+    var pw = ctx.measureText(pill).width + 48;
+    ctx.fillStyle = "rgba(255,255,255,.22)"; roundRect(ctx, W / 2 - pw / 2, 30, pw, 44, 22); ctx.fill();
+    ctx.fillStyle = "#ffffff"; ctx.fillText(pill, W / 2, 52);
+    /* name + type */
+    var nameH = drawTextBlock(ctx, st.name.trim() || "우리 가게", W / 2, 82, 940, 76, 40, "900", "#ffffff", "center", 1, 1.15);
+    if (st.type.trim()) {
+      ctx.font = "700 26px " + CANVAS_FONT; ctx.fillStyle = "rgba(255,255,255,.92)"; ctx.textAlign = "center"; ctx.textBaseline = "middle";
+      ctx.fillText(st.type.trim(), W / 2, 88 + nameH + 20);
+    }
+    /* white card */
+    ctx.save(); ctx.shadowColor = "rgba(28,25,23,.18)"; ctx.shadowBlur = 26; ctx.shadowOffsetY = 8;
+    ctx.fillStyle = "#ffffff"; roundRect(ctx, 60, 300, 960, 620, 42); ctx.fill(); ctx.restore();
+    drawQr(ctx, currentQr, (W - 500) / 2, 316, 500);
+    ctx.textAlign = "center"; ctx.textBaseline = "middle";
+    ctx.fillStyle = "#1c1917"; ctx.font = "900 38px " + CANVAS_FONT; ctx.fillText("QR 찍고 포장 주문", W / 2, 862);
+    /* phone + hours */
+    if (st.phone.trim()) { ctx.fillStyle = "#c2410c"; ctx.font = "900 30px " + CANVAS_FONT; ctx.fillText("전화 주문  " + st.phone.trim(), W / 2, 958); }
+    var subLine = st.hours.trim() || st.address.trim();
+    if (subLine) { ctx.fillStyle = "#78716c"; ctx.font = "600 22px " + CANVAS_FONT; var sl = wrapLines(ctx, subLine, 900)[0]; ctx.fillText(sl, W / 2, 996); }
+    /* bottom band */
+    ctx.fillStyle = "#c2410c"; ctx.fillRect(0, 1010, W, 70);
+    ctx.fillStyle = "#ffffff"; ctx.font = "900 26px " + CANVAS_FONT; ctx.fillText("배달앱 수수료 0원 · 매장 직접 포장 주문", W / 2, 1046);
+    return cv;
+  }
+
+  function canvasToPng(canvas, filename){
+    canvas.toBlob(function(blob){
+      if (!blob) { toast("이미지를 만들지 못했어요."); return; }
+      if (posterUrl) URL.revokeObjectURL(posterUrl);
+      posterUrl = URL.createObjectURL(blob);
+      $("posterBox").hidden = false;
+      var img = $("posterImg"); img.src = posterUrl; img.alt = filename + " 미리보기";
+      var dl = $("posterDl"); dl.href = posterUrl; dl.download = filename;
+      var a = document.createElement("a"); a.href = posterUrl; a.download = filename;
+      document.body.appendChild(a); a.click(); a.remove();
+      toast(filename + " 저장을 시작했어요.");
+    }, "image/png");
+  }
+
+  $("btnPosterA5").addEventListener("click", function(){
+    if (!currentQr || !currentQr.ok) { toast("먼저 ‘공유 링크 만들기’로 링크와 QR을 확인해 주세요."); return; }
+    canvasToPng(drawPosterA5(), safeFileName(state.store.name) + "-A5-포스터.png");
+  });
+  $("btnPosterSq").addEventListener("click", function(){
+    if (!currentQr || !currentQr.ok) { toast("먼저 ‘공유 링크 만들기’로 링크와 QR을 확인해 주세요."); return; }
+    canvasToPng(drawPosterSquare(), safeFileName(state.store.name) + "-정사각카드.png");
+  });
+
+  /* ---- guest mode (#data=...) ---- */
+  async function openGuestFromHash(){
+    var raw = location.hash.slice("#data=".length);
+    try {
+      var payload = await decodePayload(raw);
+      if (!payload || !Array.isArray(payload.i)) throw new Error("bad payload");
+      document.body.classList.add("zm-guest-mode");
+      $("builderView").hidden = true;
+      var root = $("guestRoot"); root.hidden = false;
+      document.title = String(payload.s || "우리 가게") + " 포장 메뉴판 · 수수료 0원";
+      var note = document.querySelector(".hub-top-note");
+      if (note) note.textContent = "수수료 0원 · 매장 직접 포장 주문";
+      zeroMenuGuest(root, payload, { builderUrl: SITE_URL });
+      window.scrollTo(0, 0);
+    } catch (e) {
+      toast("메뉴판 링크를 읽을 수 없어요. 링크 전체를 다시 복사해 열어 주세요.");
+    }
+  }
+
+  renderMenu();
+  syncPresetActive();
+  if (location.hash.indexOf("#data=") === 0) openGuestFromHash();
+})();
+</script>
+</body>
+</html>

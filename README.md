@@ -6,7 +6,7 @@
 - 라이브 사이트: <https://suilchai139-cell.github.io/sichai-tools/>
 - 호스팅: GitHub Pages (정적 사이트, 서버비 0원)
 
-## 포함된 도구 12종
+## 포함된 도구 13종
 
 | 도구 | URL | 설명 |
 | --- | --- | --- |
@@ -22,15 +22,16 @@
 | 인테리어 견적표 | `/tools/homeq/` | 평수(10~80평)·주거 유형·등급·연식 30초 예상 견적 범위, 12개 공정별 최소~최대 금액과 금액 직접 조정, 예비비·부가세 10%, 업체 A·B·C 비교(적정·낮음·높음), 계약 전 체크리스트 12항목, 예산 요약표 PNG, localStorage 자동 저장 |
 | 사장님 순이익 장부 | `/tools/profit/` | 매출·지출 10초 기록, 채널 7종 수수료율 자동 차감·설정, 오늘 요약·채널별 순이익·지출 비중·6개월 추이, 하루 본전(손익분기) 매출, 일반·간이과세 부가세·종합소득세 적립금 참고 계산, 월간 리포트 PNG, localStorage 자동 저장 |
 | 우리집 관리비 분석기 | `/tools/aptfee/` | 관리비 항목 입력·고지서 텍스트 자동 입력, ㎡당·평당·1인당 단가와 계절별·난방 방식별 참고 범위 진단, 항목별 비중 TOP 3, 절약 팁 체크리스트, 월별 추이, 장기수선충당금 반환 계산·반환 요청 문구, localStorage 자동 저장 |
+| 수수료 0원 포장 메뉴판 | `/tools/zero-menu/` | 동네 매장 포장·QR 메뉴판 빌더. 업종 프리셋 5종(카페·분식·한식·반찬·베이커리·치킨·피자), 가게 정보·메뉴 등록·수정·순서 변경·품절 토글, URL `#data=` 압축 인코딩 공유 링크(서버 없음), 손님용 장바구니·픽업 시간·요청사항·전화(tel:)·문자(sms:)·주문서 복사(카톡), 배달앱 수수료 7.8% 대비 절약 표시, 내장 오프라인 QR(qrcode-generator MIT)로 만드는 A5 포스터(1240×1754)·정사각 카드(1080×1080) PNG, 단독 실행 menu.html 다운로드, 링크 글자 수·QR 초과 경고, localStorage 자동 저장 |
 
 ## 사이트 구성
 
 ```
-index.html            허브 메인 (도구 카드 12종·FAQ·JSON-LD)
+index.html            허브 메인 (도구 카드 13종·FAQ·JSON-LD)
 about.html            사이트 소개
 privacy.html          개인정보처리방침 (로컬 처리 원칙·광고 쿠키 안내)
 contact.html          문의 (suilchai139@gmail.com)
-sitemap.xml           검색엔진 사이트맵 (16개 URL)
+sitemap.xml           검색엔진 사이트맵 (17개 URL)
 robots.txt            크롤링 허용 + sitemap 안내
 ads.txt               Google AdSense 게시자 확인 (pub-1042313847602855)
 assets/               site.css, favicon.svg, og-image.png, apple-touch-icon.png
@@ -48,6 +49,7 @@ tools/discount-map/data/  우리동네 할인지도 정적 데이터 (meta.json,
 각 페이지에는 허브 상단바·히어로·가이드·표·FAQ(JSON-LD FAQPage)가 포함되고, 앱 하단 탭바는 `position: sticky`로 웹 페이지 안에서 동작합니다.
 브리지에서 토스 SDK 의존성을 제거했는지 빌드 요약의 `hasTossSdk: false`로 확인합니다.
 결과 이미지 저장은 브라우저 내장 `<canvas>`로 PNG를 만들어 내려받습니다.
+13호 수수료 0원 포장 메뉴판(`/tools/zero-menu/`)은 `work/zero-menu/`의 부품(헤드·본문·앱 스크립트)과 MIT 라이선스 `qrcode-generator` v2.0.4 축소본(20.8KB)을 합쳐 만든 순수 HTML·CSS·JS 단일 파일입니다(외부 요청 0건). 메뉴판 데이터는 JSON→deflate-raw→Base64URL로 링크 `#data=z.…`에 담기며, 손님 화면은 같은 스크립트를 단독 `menu.html`로 내려받을 수 있도록 함수 단위로 분리했습니다. QR 포스터는 캔버스에 직접 그려 PNG로 저장합니다.
 여행 생존 회화(`/tools/travel-phrases/`)는 `apps/talk80` 소스를 `apps/talk80/tools/build-web.mjs`로
 웹 전용 브리지와 함께 번들한 단일 HTML입니다(토스 SDK 의존성 0건, 서버 전송 없음).
 우리동네 할인지도(`/tools/discount-map/`)는 공공데이터포털의 행정안전부 착한가격업소 등록현황(2026-09-30 기준, 12,935곳)과

@@ -431,6 +431,9 @@ ol {
 .tool-card--aptfee .tool-icon {
   background: #d9f2e8;
 }
+.tool-card--zeromenu .tool-icon {
+  background: #ffe3cf;
+}
 
 /* ── 특징 ── */
 .feature-grid {
