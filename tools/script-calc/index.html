@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light">
 <title>대본 글자 수 &amp; 낭독 시간 계산기 — 숏폼·오디오 대본 계산 | 시차이 도구함</title>
-<meta name="description" content="쇼츠·릴스·유튜브·수면 낭독 대본을 붙여넣으면 공백 포함·제외 글자 수, 바이트(UTF-8·EUC-KR), 단어·문장·문단 수와 속도별 낭독 시간을 실시간으로 계산합니다. 목표 시간(15초·30초·60초·3분·10분) 초과·부족 게이지, 3초 훅 구간 미리보기, TTS·프롬프터용 1문장 1줄 호흡 컷, 특수문자·해시태그·URL 제거, 결과 이미지 저장까지 무료. 회원가입 없이 모든 처리는 내 브라우저에서만 이뤄집니다.">
+<meta name="description" content="쇼츠·릴스·유튜브·수면 낭독 대본을 붙여넣으면 공백 포함·제외 글자 수, 바이트(UTF-8·EUC-KR), 단어·문장·문단 수와 TTS 기본 속도(분당 약 280자)를 포함한 속도별 낭독 시간을 실시간으로 계산합니다. 목표 시간(15초·30초·60초·3분·10분) 초과·부족 게이지, 3초 훅 구간 미리보기, TTS·프롬프터용 1문장 1줄 호흡 컷, 특수문자·해시태그·URL 제거, 결과 이미지 저장까지 무료. 회원가입 없이 모든 처리는 내 브라우저에서만 이뤄집니다.">
 <meta name="keywords" content="대본 글자 수, 글자 수 세기, 낭독 시간 계산기, 발표 시간 계산, 쇼츠 대본 글자 수, 릴스 대본, 유튜브 대본, TTS 대본, 프롬프터 대본, 호흡 컷, 공백 제외 글자 수, 바이트 계산, UTF-8, EUC-KR, 숏폼 대본, 오디오북 낭독, 수면 낭독, 크리에이터 도구">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <meta name="google-adsense-account" content="ca-pub-1042313847602855">
@@ -16,7 +16,7 @@
 <meta property="og:site_name" content="시차이 도구함">
 <meta property="og:locale" content="ko_KR">
 <meta property="og:title" content="대본 글자 수 &amp; 낭독 시간 계산기 — 숏폼·오디오 대본 계산 | 시차이 도구함">
-<meta property="og:description" content="대본을 붙여넣으면 글자 수와 속도별 낭독 시간, 목표 시간 초과·부족 게이지, 3초 훅 구간, TTS용 1문장 1줄 호흡 컷까지 한 번에. 설치·회원가입 없는 무료 웹 도구.">
+<meta property="og:description" content="대본을 붙여넣으면 글자 수와 속도별 낭독 시간(TTS 기본 속도 포함), 목표 시간 초과·부족 게이지, 3초 훅 구간, TTS용 1문장 1줄 호흡 컷까지 한 번에. 설치·회원가입 없는 무료 웹 도구.">
 <meta property="og:url" content="https://suilchai139-cell.github.io/sichai-tools/tools/script-calc/">
 <meta property="og:image" content="https://suilchai139-cell.github.io/sichai-tools/assets/og-image.png">
 <meta property="og:image:width" content="1200">
@@ -24,12 +24,12 @@
 <meta property="og:image:alt" content="시차이 도구함 — 대본 글자 수 &amp; 낭독 시간 계산기">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="대본 글자 수 &amp; 낭독 시간 계산기 — 숏폼·오디오 대본 계산 | 시차이 도구함">
-<meta name="twitter:description" content="대본을 붙여넣으면 글자 수·낭독 시간·목표 시간 게이지·3초 훅·TTS 호흡 컷을 실시간으로. 무료 웹 도구.">
+<meta name="twitter:description" content="대본을 붙여넣으면 글자 수·속도별 낭독 시간(TTS 기본 속도 포함)·목표 시간 게이지·3초 훅·TTS 호흡 컷을 실시간으로. 무료 웹 도구.">
 <meta name="twitter:image" content="https://suilchai139-cell.github.io/sichai-tools/assets/og-image.png">
 <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"대본 글자 수 & 낭독 시간 계산기","url":"https://suilchai139-cell.github.io/sichai-tools/tools/script-calc/","description":"쇼츠·릴스·유튜브·수면 낭독 대본을 붙여넣으면 공백 포함·제외 글자 수, UTF-8·EUC-KR 바이트, 단어·문장·문단·줄 수와 속도별 낭독 시간을 실시간으로 계산하는 무료 웹 도구. 목표 시간 초과·부족 게이지, 3초 훅 구간 미리보기, TTS·프롬프터용 1문장 1줄 호흡 컷, 특수문자·해시태그·URL 제거, 결과 이미지 저장, localStorage 자동 저장을 지원합니다.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","browserRequirements":"JavaScript 지원 브라우저 (PC·모바일)","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"featureList":["공백 포함·제외 글자 수와 바이트 계산","속도별 낭독 시간(숏폼 420자·일반 350자·수면 280자, 직접 조절)","목표 시간(15초·30초·60초·3분·10분·직접 입력) 초과·부족 게이지","3초 훅 구간 미리보기","TTS·프롬프터용 1문장 1줄 호흡 컷","특수문자·해시태그·URL 일괄 제거","샘플 대본 프리셋","localStorage 자동 저장","결과 텍스트·이미지 저장"],"isPartOf":{"@type":"WebSite","name":"시차이 도구함","url":"https://suilchai139-cell.github.io/sichai-tools/"},"publisher":{"@type":"Organization","name":"시차이 도구함","url":"https://suilchai139-cell.github.io/sichai-tools/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"시차이 도구함","item":"https://suilchai139-cell.github.io/sichai-tools/"},{"@type":"ListItem","position":2,"name":"대본 글자 수 & 낭독 시간 계산기","item":"https://suilchai139-cell.github.io/sichai-tools/tools/script-calc/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"대본 계산기는 정말 무료인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 글자 수·바이트 분석, 속도별 낭독 시간, 목표 시간 게이지, 3초 훅 구간, 1문장 1줄 호흡 컷, 특수문자·해시태그·URL 제거, 결과 이미지 저장까지 모두 무료이고 회원가입이나 앱 설치가 필요 없습니다. 사이트 운영 비용은 광고 수익으로 충당합니다."}},{"@type":"Question","name":"낭독 시간은 어떻게 계산되나요?","acceptedAnswer":{"@type":"Answer","text":"공백을 제외한 글자 수를 분당 글자 수(CPM)로 나눠 계산합니다. 기본값은 숏폼 빠르게 1.2배(분당 420자), 유튜브·발표 일반 1.0배(분당 350자), 수면·오디오북 낭독 0.8배(분당 280자)이고, 슬라이더로 분당 120~600자까지 직접 조절할 수 있습니다. 말의 속도는 사람과 문장에 따라 달라지므로 실제 녹음으로 한 번 확인하는 것이 가장 정확합니다."}},{"@type":"Question","name":"60초 쇼츠·릴스 대본은 몇 자 정도여야 하나요?","acceptedAnswer":{"@type":"Answer","text":"숏폼 빠르게(분당 420자) 기준으로 60초면 공백 제외 약 420자, 30초면 약 210자입니다. 일반 말하기 속도(분당 350자)라면 60초에 약 350자, 수면 낭독(분당 280자)이라면 3분에 약 840자입니다. 대본을 붙여넣고 목표 시간을 고르면 권장 글자 수와 초과·부족 분량을 게이지로 바로 보여 줍니다."}},{"@type":"Question","name":"글자 수의 공백 포함과 공백 제외는 어떻게 다른가요?","acceptedAnswer":{"@type":"Answer","text":"공백 포함 글자 수는 띄어쓰기와 줄바꿈까지 한 글자씩 세고, 공백 제외 글자 수는 띄어쓰기·줄바꿈·탭을 모두 빼고 셉니다. 낭독 시간은 말할 때 시간이 들지 않는 공백을 빼고 계산합니다. UTF-8 바이트는 한글 3바이트·영문 1바이트·이모지 4바이트, EUC-KR은 영문 1바이트·한글 2바이트 기준으로 표시합니다."}},{"@type":"Question","name":"3초 훅 구간은 어떻게 정해지나요?","acceptedAnswer":{"@type":"Answer","text":"현재 선택한 속도로 3초 동안 읽히는 글자 수(분당 420자면 약 21자, 350자면 약 18자, 280자면 약 15자)를 15~20자 범위로 맞춰 대본의 첫부분을 강조 표시합니다. 숏폼은 첫 3초에 계속 볼지 결정되므로 이 구간 안에 결과·궁금증·숫자 같은 핵심을 배치해 보세요."}},{"@type":"Question","name":"TTS·프롬프터용 1문장 1줄 호흡 컷은 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"대본을 문장 끝 마침표·물음표·느낌표·말줄임표 기준으로 잘라 문장마다 한 줄씩 배치하는 기능입니다. 텍스트 음성 변환(TTS)이나 프롬프터는 줄바꿈을 쉼표처럼 읽는 경우가 많아, 문장별로 줄을 나누면 호흡이 자연스러워지고 중간에 어색하게 끊기는 일이 줄어듭니다. 결과를 복사하거나 대본에 바로 반영할 수 있습니다."}},{"@type":"Question","name":"입력한 대본과 설정은 어디에 저장되나요?","acceptedAnswer":{"@type":"Answer","text":"대본과 속도·목표 시간 설정은 사용자의 브라우저 로컬 저장소(localStorage)에만 자동 저장되며 서버로 전송되지 않습니다. 새로고침하거나 다시 열어도 이어서 쓸 수 있고, 브라우저 기록을 지우면 함께 사라지며 다른 기기와 동기화되지 않습니다."}}]}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"대본 글자 수 & 낭독 시간 계산기","url":"https://suilchai139-cell.github.io/sichai-tools/tools/script-calc/","description":"쇼츠·릴스·유튜브·수면 낭독 대본을 붙여넣으면 공백 포함·제외 글자 수, UTF-8·EUC-KR 바이트, 단어·문장·문단·줄 수와 TTS 기본 속도(분당 약 280자)를 포함한 속도별 낭독 시간을 실시간으로 계산하는 무료 웹 도구. 목표 시간 초과·부족 게이지, 3초 훅 구간 미리보기, TTS·프롬프터용 1문장 1줄 호흡 컷, 특수문자·해시태그·URL 제거, 결과 이미지 저장, localStorage 자동 저장을 지원합니다.","applicationCategory":"UtilitiesApplication","operatingSystem":"Any (web browser)","browserRequirements":"JavaScript 지원 브라우저 (PC·모바일)","inLanguage":"ko","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"featureList":["공백 포함·제외 글자 수와 바이트 계산","속도별 낭독 시간(숏폼 420자·일반 350자·TTS 기본 280자·수면 280자, 직접 조절)","목표 시간(15초·30초·60초·3분·10분·직접 입력) 초과·부족 게이지","3초 훅 구간 미리보기","TTS·프롬프터용 1문장 1줄 호흡 컷","특수문자·해시태그·URL 일괄 제거","샘플 대본 프리셋","localStorage 자동 저장","결과 텍스트·이미지 저장"],"isPartOf":{"@type":"WebSite","name":"시차이 도구함","url":"https://suilchai139-cell.github.io/sichai-tools/"},"publisher":{"@type":"Organization","name":"시차이 도구함","url":"https://suilchai139-cell.github.io/sichai-tools/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"시차이 도구함","item":"https://suilchai139-cell.github.io/sichai-tools/"},{"@type":"ListItem","position":2,"name":"대본 글자 수 & 낭독 시간 계산기","item":"https://suilchai139-cell.github.io/sichai-tools/tools/script-calc/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"대본 계산기는 정말 무료인가요?","acceptedAnswer":{"@type":"Answer","text":"네. 글자 수·바이트 분석, 속도별 낭독 시간, 목표 시간 게이지, 3초 훅 구간, 1문장 1줄 호흡 컷, 특수문자·해시태그·URL 제거, 결과 이미지 저장까지 모두 무료이고 회원가입이나 앱 설치가 필요 없습니다. 사이트 운영 비용은 광고 수익으로 충당합니다."}},{"@type":"Question","name":"낭독 시간은 어떻게 계산되나요?","acceptedAnswer":{"@type":"Answer","text":"공백을 제외한 글자 수를 분당 글자 수(CPM)로 나눠 계산합니다. 속도 프리셋은 숏폼 빠르게 1.2배(분당 420자), 유튜브·발표 일반 1.0배(분당 350자), TTS 기본 속도(분당 약 280자·MS/AI TTS 기본 낭독 기준), 수면·오디오북 낭독 0.8배(분당 280자)이고, 슬라이더로 분당 120~600자까지 직접 조절할 수 있습니다. TTS로 쇼츠를 만든다면 ‘TTS 기본 속도’를 고르세요. 말의 속도는 사람과 문장에 따라 달라지므로 실제 녹음으로 한 번 확인하는 것이 가장 정확합니다."}},{"@type":"Question","name":"60초 쇼츠·릴스 대본은 몇 자 정도여야 하나요?","acceptedAnswer":{"@type":"Answer","text":"숏폼 빠르게(분당 420자) 기준으로 60초면 공백 제외 약 420자, 30초면 약 210자입니다. 일반 말하기 속도(분당 350자)라면 60초에 약 350자, TTS 기본 속도(분당 약 280자)라면 60초에 약 280자이고 420자 대본은 약 90초가 걸립니다. 수면 낭독(분당 280자)이라면 3분에 약 840자입니다. 대본을 붙여넣고 목표 시간을 고르면 권장 글자 수와 초과·부족 분량을 게이지로 바로 보여 줍니다."}},{"@type":"Question","name":"글자 수의 공백 포함과 공백 제외는 어떻게 다른가요?","acceptedAnswer":{"@type":"Answer","text":"공백 포함 글자 수는 띄어쓰기와 줄바꿈까지 한 글자씩 세고, 공백 제외 글자 수는 띄어쓰기·줄바꿈·탭을 모두 빼고 셉니다. 낭독 시간은 말할 때 시간이 들지 않는 공백을 빼고 계산합니다. UTF-8 바이트는 한글 3바이트·영문 1바이트·이모지 4바이트, EUC-KR은 영문 1바이트·한글 2바이트 기준으로 표시합니다."}},{"@type":"Question","name":"3초 훅 구간은 어떻게 정해지나요?","acceptedAnswer":{"@type":"Answer","text":"현재 선택한 속도로 3초 동안 읽히는 글자 수(분당 420자면 약 21자, 350자면 약 18자, 280자면 약 15자 — TTS 기본 속도·수면 낭독 모두 동일)를 15~20자 범위로 맞춰 대본의 첫부분을 강조 표시합니다. 숏폼은 첫 3초에 계속 볼지 결정되므로 이 구간 안에 결과·궁금증·숫자 같은 핵심을 배치해 보세요."}},{"@type":"Question","name":"TTS·프롬프터용 1문장 1줄 호흡 컷은 무엇인가요?","acceptedAnswer":{"@type":"Answer","text":"대본을 문장 끝 마침표·물음표·느낌표·말줄임표 기준으로 잘라 문장마다 한 줄씩 배치하는 기능입니다. 텍스트 음성 변환(TTS)이나 프롬프터는 줄바꿈을 쉼표처럼 읽는 경우가 많아, 문장별로 줄을 나누면 호흡이 자연스러워지고 중간에 어색하게 끊기는 일이 줄어듭니다. 결과를 복사하거나 대본에 바로 반영할 수 있습니다."}},{"@type":"Question","name":"입력한 대본과 설정은 어디에 저장되나요?","acceptedAnswer":{"@type":"Answer","text":"대본과 속도·목표 시간 설정은 사용자의 브라우저 로컬 저장소(localStorage)에만 자동 저장되며 서버로 전송되지 않습니다. 새로고침하거나 다시 열어도 이어서 쓸 수 있고, 브라우저 기록을 지우면 함께 사라지며 다른 기기와 동기화되지 않습니다."}}]}]}
 </script>
 <style>
 .hub-skip{position:absolute;left:-9999px;top:0;padding:10px 14px;background:#111827;color:#fff;font-size:14px;border-radius:0 0 10px 0;z-index:9999;text-decoration:none}
@@ -258,10 +258,10 @@ textarea,input{font:inherit;color:inherit}
     <div class="sc-wrap">
       <p class="sc-eyebrow">🎬 대본 계산기 · 숏폼·오디오 크리에이터</p>
       <h1>대본 글자 수 &amp; 낭독 시간,<br>붙여넣으면 한눈에</h1>
-      <p class="sc-lead">쇼츠·릴스 대본부터 유튜브 내레이션, 수면 낭독까지. 대본을 붙여넣으면 공백 포함·제외 글자 수와 바이트, 단어·문장 수를 실시간으로 세고, 속도별 낭독 시간과 목표 시간(15초·30초·60초·3분·10분) 대비 초과·부족 분량을 게이지로 보여 드립니다. TTS·프롬프터용 1문장 1줄 호흡 컷과 해시태그·URL 정리까지 무료로, 브라우저 안에서만 동작합니다.</p>
+      <p class="sc-lead">쇼츠·릴스 대본부터 유튜브 내레이션, 수면 낭독까지. 대본을 붙여넣으면 공백 포함·제외 글자 수와 바이트, 단어·문장 수를 실시간으로 세고, 속도별 낭독 시간과 목표 시간(15초·30초·60초·3분·10분) 대비 초과·부족 분량을 게이지로 보여 드립니다. TTS·프롬프터용 1문장 1줄 호흡 컷과 해시태그·URL 정리까지 무료로, 브라우저 안에서만 동작합니다. TTS 기본 속도(분당 약 280자) 프리셋도 들어 있어 TTS 쇼츠 대본을 실제 낭독 속도에 가깝게 확인할 수 있어요.</p>
       <div class="sc-stats">
         <span>⚡ 실시간 글자 수 분석</span>
-        <span>⏱ 속도 3단계 + 직접 조절</span>
+        <span>⏱ 속도 4단계 + 직접 조절</span>
         <span>🎯 목표 시간 게이지</span>
         <span>✂ 1문장 1줄 호흡 컷</span>
         <span>🖼 결과 이미지 저장</span>
@@ -330,16 +330,20 @@ textarea,input{font:inherit;color:inherit}
               <span class="time-sub" id="timeSub">대본을 입력하면 낭독 시간이 계산됩니다</span>
             </div>
             <div class="speed-list" id="speedList" role="group" aria-label="낭독 속도 프리셋">
-              <button type="button" class="speed-btn" data-cpm="420" aria-pressed="false">
-                <span class="speed-info"><b>숏폼 빠르게</b><small>1.2x · 분당 420자 · 쇼츠·릴스·틱톡</small></span>
+              <button type="button" class="speed-btn" data-speed="fast" data-cpm="420" data-time="speedTime420" aria-pressed="false">
+                <span class="speed-info"><b>숏폼 빠르게</b><small>1.2x · 분당 420자 · 사람이 빠르게 읽는 쇼츠·릴스·틱톡 (TTS는 ‘TTS 기본 속도’ 선택)</small></span>
                 <span class="speed-time" id="speedTime420">0초</span>
               </button>
-              <button type="button" class="speed-btn" data-cpm="350" aria-pressed="false">
+              <button type="button" class="speed-btn" data-speed="tts" data-cpm="280" data-time="speedTimeTts" aria-pressed="false">
+                <span class="speed-info"><b>TTS 기본 속도(분당 약 280자)</b><small>TTS 기본 낭독 · MS/AI TTS 기본 속도 · TTS 쇼츠·릴스 나레이션</small></span>
+                <span class="speed-time" id="speedTimeTts">0초</span>
+              </button>
+              <button type="button" class="speed-btn" data-speed="normal" data-cpm="350" data-time="speedTime350" aria-pressed="false">
                 <span class="speed-info"><b>유튜브·발표 일반</b><small>1.0x · 분당 350자 · 유튜브·강의·브이로그</small></span>
                 <span class="speed-time" id="speedTime350">0초</span>
               </button>
-              <button type="button" class="speed-btn" data-cpm="280" aria-pressed="false">
-                <span class="speed-info"><b>수면·오디오북 낭독</b><small>0.8x · 분당 280자 · 수면·ASMR·낭독</small></span>
+              <button type="button" class="speed-btn" data-speed="slow" data-cpm="280" data-time="speedTime280" aria-pressed="false">
+                <span class="speed-info"><b>수면·오디오북 낭독</b><small>0.8x · 분당 280자 · 수면·ASMR·오디오북</small></span>
                 <span class="speed-time" id="speedTime280">0초</span>
               </button>
             </div>
@@ -430,7 +434,7 @@ textarea,input{font:inherit;color:inherit}
         <article class="sc-guide-card">
           <span class="step">2</span>
           <h3>속도 모드를 고르고, 필요하면 슬라이더로 직접 조절</h3>
-          <p>숏폼 빠르게(1.2x·분당 420자), 유튜브·발표 일반(1.0x·분당 350자), 수면·오디오북 낭독(0.8x·분당 280자) 중 하나를 누르면 해당 속도로 읽었을 때 걸리는 시간이 크게 표시됩니다. 세 모드의 시간은 목록에 항상 함께 나오고, 슬라이더로 분당 120~600자까지 직접 맞출 수 있어요.</p>
+          <p>숏폼 빠르게(1.2x·분당 420자), TTS 기본 속도(분당 약 280자·MS/AI TTS 기본 낭독 기준), 유튜브·발표 일반(1.0x·분당 350자), 수면·오디오북 낭독(0.8x·분당 280자) 중 하나를 누르면 해당 속도로 읽었을 때 걸리는 시간이 크게 표시됩니다. 사람이 빠르게 읽는 쇼츠는 ‘숏폼 빠르게’, TTS로 만드는 쇼츠·릴스 나레이션은 ‘TTS 기본 속도’를 고르세요. 네 모드의 시간은 목록에 항상 함께 나오고, 슬라이더로 분당 120~600자까지 직접 맞출 수 있어요.</p>
         </article>
         <article class="sc-guide-card">
           <span class="step">3</span>
@@ -451,16 +455,17 @@ textarea,input{font:inherit;color:inherit}
             <tr><th>속도 모드</th><th>배율</th><th>분당 글자(CPM)</th><th>30초 목표</th><th>60초 목표</th><th>3분 목표</th><th>어울리는 콘텐츠</th></tr>
           </thead>
           <tbody>
-            <tr><td>숏폼 빠르게</td><td>1.2x</td><td>420자</td><td>210자</td><td>420자</td><td>1,260자</td><td>쇼츠·릴스·틱톡</td></tr>
+            <tr><td>숏폼 빠르게</td><td>1.2x</td><td>420자</td><td>210자</td><td>420자</td><td>1,260자</td><td>사람이 빠르게 읽는 쇼츠·릴스·틱톡</td></tr>
+            <tr><td>TTS 기본 속도</td><td>TTS 기본</td><td>약 280자</td><td>약 140자</td><td>약 280자</td><td>약 840자</td><td>TTS 쇼츠·릴스 나레이션, 오디오북</td></tr>
             <tr><td>유튜브·발표 일반</td><td>1.0x</td><td>350자</td><td>175자</td><td>350자</td><td>1,050자</td><td>유튜브·강의·브이로그</td></tr>
             <tr><td>수면·오디오북 낭독</td><td>0.8x</td><td>280자</td><td>140자</td><td>280자</td><td>840자</td><td>수면·ASMR·오디오북</td></tr>
           </tbody>
         </table>
       </div>
-      <p class="sc-note">꼭 확인하세요 · 낭독 시간은 공백을 제외한 글자 수를 기준으로 한 참고용 추정치입니다. 실제 말의 속도는 사람마다, 문장의 길이와 쉼표·화자 수에 따라 달라지므로 녹음 전에 한 번 직접 읽어 보거나 실제 녹음으로 확인하는 것이 가장 정확합니다. 글자 수의 ‘공백 포함’은 띄어쓰기와 줄바꿈을 한 글자씩 포함한 값입니다.</p>
+      <p class="sc-note">꼭 확인하세요 · 낭독 시간은 공백을 제외한 글자 수를 기준으로 한 참고용 추정치입니다. 실제 말의 속도는 사람마다, 문장의 길이와 쉼표·화자 수에 따라 달라지므로 녹음 전에 한 번 직접 읽어 보거나 실제 녹음으로 확인하는 것이 가장 정확합니다. 글자 수의 ‘공백 포함’은 띄어쓰기와 줄바꿈을 한 글자씩 포함한 값입니다. 한국어 TTS(MS SunHi·InJoon) 기본 속도로 420자 대본을 읽히면 약 85~93초(분당 약 270~300자)가 걸리므로, TTS로 쇼츠를 만든다면 ‘TTS 기본 속도(분당 약 280자)’로 확인하세요.</p>
 
       <h3>60초 쇼츠·릴스 대본은 몇 자가 알맞을까요?</h3>
-      <p class="sc-p">숏폼 빠르게(1.2x, 분당 420자) 기준으로 60초면 공백 제외 약 420자, 30초면 약 210자입니다. 일반 말하기 속도(1.0x, 분당 350자)라면 60초에 약 350자, 수면·오디오북 낭독(0.8x, 분당 280자)이라면 3분에 약 840자입니다. 위 계산기에 대본을 붙여넣고 목표 시간을 고르면 권장 글자 수와 부족하거나 넘치는 글자 수를 바로 알려 줍니다. 정확히 딱 맞추기보다 목표의 98~102% 범위 안에 들어오면 ‘딱 맞아요’로 표시돼요.</p>
+      <p class="sc-p">숏폼 빠르게(1.2x, 분당 420자) 기준으로 60초면 공백 제외 약 420자, 30초면 약 210자입니다. 일반 말하기 속도(1.0x, 분당 350자)라면 60초에 약 350자, TTS 기본 속도(분당 약 280자)라면 60초에 약 280자이고 420자 대본은 약 90초가 걸립니다. 수면·오디오북 낭독(0.8x, 분당 280자)이라면 3분에 약 840자입니다. 위 계산기에 대본을 붙여넣고 목표 시간을 고르면 권장 글자 수와 부족하거나 넘치는 글자 수를 바로 알려 줍니다. 정확히 딱 맞추기보다 목표의 98~102% 범위 안에 들어오면 ‘딱 맞아요’로 표시돼요.</p>
 
       <h3>TTS·프롬프터에 넣기 좋은 호흡 컷</h3>
       <p class="sc-p">AI 음성(TTS)이나 프롬프터는 줄바꿈을 쉼표처럼 읽는 경우가 많습니다. 문장 끝(마침표·물음표·느낌표·말줄임표)마다 한 줄씩 나눠 두면 호흡이 자연스러워지고, 문장 중간에서 어색하게 끊겨 읽히는 일도 줄어듭니다. 계산기에 대본을 넣으면 자동으로 1문장 1줄로 바꿔 주고, 결과를 복사하거나 대본에 바로 반영할 수 있습니다. 해시태그·URL·이모지·장식 기호는 ‘특수문자·해시태그·URL 제거’ 버튼으로 한 번에 정리해 보세요.</p>
@@ -473,11 +478,11 @@ textarea,input{font:inherit;color:inherit}
         </details>
         <details>
           <summary>낭독 시간은 어떻게 계산되나요?</summary>
-          <p>공백을 제외한 글자 수를 분당 글자 수(CPM)로 나눠 계산합니다. 기본값은 숏폼 빠르게 1.2배(분당 420자), 유튜브·발표 일반 1.0배(분당 350자), 수면·오디오북 낭독 0.8배(분당 280자)이고, 슬라이더로 분당 120~600자까지 직접 조절할 수 있습니다. 말의 속도는 사람과 문장에 따라 달라지므로 실제 녹음으로 한 번 확인하는 것이 가장 정확합니다.</p>
+          <p>공백을 제외한 글자 수를 분당 글자 수(CPM)로 나눠 계산합니다. 속도 프리셋은 숏폼 빠르게 1.2배(분당 420자), 유튜브·발표 일반 1.0배(분당 350자), TTS 기본 속도(분당 약 280자·MS/AI TTS 기본 낭독 기준), 수면·오디오북 낭독 0.8배(분당 280자)이고, 슬라이더로 분당 120~600자까지 직접 조절할 수 있습니다. TTS로 쇼츠를 만든다면 ‘TTS 기본 속도’를 고르세요. 말의 속도는 사람과 문장에 따라 달라지므로 실제 녹음으로 한 번 확인하는 것이 가장 정확합니다.</p>
         </details>
         <details>
           <summary>60초 쇼츠·릴스 대본은 몇 자 정도여야 하나요?</summary>
-          <p>숏폼 빠르게(분당 420자) 기준으로 60초면 공백 제외 약 420자, 30초면 약 210자입니다. 일반 말하기 속도(분당 350자)라면 60초에 약 350자, 수면 낭독(분당 280자)이라면 3분에 약 840자입니다. 대본을 붙여넣고 목표 시간을 고르면 권장 글자 수와 초과·부족 분량을 게이지로 바로 보여 줍니다.</p>
+          <p>숏폼 빠르게(분당 420자) 기준으로 60초면 공백 제외 약 420자, 30초면 약 210자입니다. 일반 말하기 속도(분당 350자)라면 60초에 약 350자, TTS 기본 속도(분당 약 280자)라면 60초에 약 280자이고 420자 대본은 약 90초가 걸립니다. 수면 낭독(분당 280자)이라면 3분에 약 840자입니다. 대본을 붙여넣고 목표 시간을 고르면 권장 글자 수와 초과·부족 분량을 게이지로 바로 보여 줍니다.</p>
         </details>
         <details>
           <summary>글자 수의 공백 포함과 공백 제외는 어떻게 다른가요?</summary>
@@ -485,7 +490,7 @@ textarea,input{font:inherit;color:inherit}
         </details>
         <details>
           <summary>3초 훅 구간은 어떻게 정해지나요?</summary>
-          <p>현재 선택한 속도로 3초 동안 읽히는 글자 수(분당 420자면 약 21자, 350자면 약 18자, 280자면 약 15자)를 15~20자 범위로 맞춰 대본의 첫부분을 강조 표시합니다. 숏폼은 첫 3초에 계속 볼지 결정되므로 이 구간 안에 결과·궁금증·숫자 같은 핵심을 배치해 보세요.</p>
+          <p>현재 선택한 속도로 3초 동안 읽히는 글자 수(분당 420자면 약 21자, 350자면 약 18자, 280자면 약 15자 — TTS 기본 속도·수면 낭독 모두 동일)를 15~20자 범위로 맞춰 대본의 첫부분을 강조 표시합니다. 숏폼은 첫 3초에 계속 볼지 결정되므로 이 구간 안에 결과·궁금증·숫자 같은 핵심을 배치해 보세요.</p>
         </details>
         <details>
           <summary>TTS·프롬프터용 1문장 1줄 호흡 컷은 무엇인가요?</summary>
@@ -526,10 +531,27 @@ textarea,input{font:inherit;color:inherit}
   var CANVAS_FONT = '"Pretendard","Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif';
 
   var SPEEDS = [
-    { id: "fast",   name: "숏폼 빠르게",       sub: "1.2x", cpm: 420 },
-    { id: "normal", name: "유튜브·발표 일반", sub: "1.0x", cpm: 350 },
-    { id: "slow",   name: "수면·오디오북 낭독", sub: "0.8x", cpm: 280 }
+    { id: "fast",   name: "숏폼 빠르게",       sub: "1.2x", cpm: 420, short: "숏폼 빠르게" },
+    { id: "tts",    name: "TTS 기본 속도",     sub: "분당 약 280자", cpm: 280, short: "TTS 기본 속도" },
+    { id: "normal", name: "유튜브·발표 일반", sub: "1.0x", cpm: 350, short: "유튜브·발표" },
+    { id: "slow",   name: "수면·오디오북 낭독", sub: "0.8x", cpm: 280, short: "수면·오디오북" }
   ];
+
+  /* 기본 선택 순서 — 같은 분당 글자 수(280자)면 기존처럼 수면·오디오북을 먼저 고르고, TTS 버튼을 누르면 TTS 기본 속도가 선택돼요. */
+  function presetFor(cpm, speedId){
+    if (speedId){
+      for (var i = 0; i < SPEEDS.length; i++){
+        if (SPEEDS[i].id === speedId && SPEEDS[i].cpm === cpm) return SPEEDS[i];
+      }
+    }
+    var order = ["fast", "normal", "slow", "tts"];
+    for (var j = 0; j < order.length; j++){
+      for (var k = 0; k < SPEEDS.length; k++){
+        if (SPEEDS[k].id === order[j] && SPEEDS[k].cpm === cpm) return SPEEDS[k];
+      }
+    }
+    return null;
+  }
 
   var GOALS = [
     { id: "15",     label: "15초",              short: "15초", sec: 15 },
@@ -613,7 +635,7 @@ textarea,input{font:inherit;color:inherit}
     toast: $("toast")
   };
 
-  var state = { text: "", cpm: 350, goalId: "60", customSec: 45 };
+  var state = { text: "", cpm: 350, speedId: null, goalId: "60", customSec: 45 };
   var undoStack = [];
   var saveTimer = null;
   var toastTimer = null;
@@ -761,6 +783,11 @@ textarea,input{font:inherit;color:inherit}
       if (!d || typeof d !== "object") return false;
       if (typeof d.text === "string") state.text = d.text;
       if (typeof d.cpm === "number" && d.cpm >= 120 && d.cpm <= 600) state.cpm = Math.round(d.cpm / 10) * 10;
+      if (typeof d.speedId === "string"){
+        for (var si = 0; si < SPEEDS.length; si++){
+          if (SPEEDS[si].id === d.speedId && SPEEDS[si].cpm === state.cpm){ state.speedId = d.speedId; break; }
+        }
+      }
       if (typeof d.goalId === "string"){
         for (var i = 0; i < GOALS.length; i++){ if (GOALS[i].id === d.goalId){ state.goalId = d.goalId; break; } }
       }
@@ -772,7 +799,7 @@ textarea,input{font:inherit;color:inherit}
   function saveState(){
     try {
       localStorage.setItem(STORAGE_KEY, JSON.stringify({
-        v: 1, text: state.text, cpm: state.cpm, goalId: state.goalId, customSec: state.customSec, savedAt: Date.now()
+        v: 1, text: state.text, cpm: state.cpm, speedId: state.speedId, goalId: state.goalId, customSec: state.customSec, savedAt: Date.now()
       }));
       var d = new Date();
       els.saveBadge.textContent = "✓ 저장됨 " + pad2(d.getHours()) + ":" + pad2(d.getMinutes());
@@ -890,8 +917,7 @@ textarea,input{font:inherit;color:inherit}
     els.timeSub.textContent = a.noSpace
       ? "공백 제외 " + fmtNum(a.noSpace) + "자 · 분당 " + c.cpm + "자 기준"
       : "대본을 입력하면 낭독 시간이 계산됩니다";
-    var preset = null;
-    SPEEDS.forEach(function(s){ if (s.cpm === c.cpm) preset = s; });
+    var preset = presetFor(c.cpm, state.speedId);
     els.timeLabel.textContent = preset
       ? preset.name + " (" + preset.sub + ")"
       : "직접 설정 · 분당 " + c.cpm + "자";
@@ -900,13 +926,14 @@ textarea,input{font:inherit;color:inherit}
     if (String(els.cpmRange.value) !== String(c.cpm)) els.cpmRange.value = c.cpm;
 
     var speedBtns = els.speedList.querySelectorAll(".speed-btn");
+    var activeSpeedId = preset ? preset.id : null;
     Array.prototype.forEach.call(speedBtns, function(btn){
       var bcpm = parseInt(btn.getAttribute("data-cpm"), 10);
-      var on = bcpm === c.cpm;
+      var on = btn.getAttribute("data-speed") === activeSpeedId;
       btn.classList.toggle("is-on", on);
       btn.setAttribute("aria-pressed", on ? "true" : "false");
-      var t = $("speedTime" + bcpm);
-      if (t) t.textContent = fmtTime(readSeconds(a.noSpace, bcpm));
+      var timeEl = $(btn.getAttribute("data-time"));
+      if (timeEl) timeEl.textContent = fmtTime(readSeconds(a.noSpace, bcpm));
     });
 
     // 목표 게이지
@@ -1011,6 +1038,7 @@ textarea,input{font:inherit;color:inherit}
   function drawShareImage(){
     var c = compute();
     var a = c.a;
+    var preset = presetFor(c.cpm, state.speedId);
     var cv = els.shareCanvas;
     var W = 1080, H = 1080;
     var ctx = cv.getContext("2d");
@@ -1113,20 +1141,27 @@ textarea,input{font:inherit;color:inherit}
     ctx.fillStyle = "#7c6753";
     ctx.font = "700 24px " + CANVAS_FONT;
     ctx.fillText("속도별 낭독 시간", 70, sy);
+    var sw = 223, sgap = 16;
     SPEEDS.forEach(function(s, i){
-      var x = 70 + i * 316;
-      roundRect(ctx, x, sy + 16, 300, 74, 16);
-      ctx.fillStyle = s.cpm === c.cpm ? "#ffedd5" : "#ffffff";
+      var x = 70 + i * (sw + sgap);
+      var isOn = preset ? s.id === preset.id : s.cpm === c.cpm;
+      roundRect(ctx, x, sy + 16, sw, 74, 16);
+      ctx.fillStyle = isOn ? "#ffedd5" : "#ffffff";
       ctx.fill();
-      ctx.strokeStyle = s.cpm === c.cpm ? "#c2410c" : "#e9dccb";
+      ctx.strokeStyle = isOn ? "#c2410c" : "#e9dccb";
       ctx.lineWidth = 2;
       ctx.stroke();
       ctx.fillStyle = "#7c6753";
-      ctx.font = "700 22px " + CANVAS_FONT;
-      ctx.fillText(s.name, x + 18, sy + 46);
+      var f = 18;
+      ctx.font = "700 " + f + "px " + CANVAS_FONT;
+      while (ctx.measureText(s.short).width > sw - 30 && f > 13){
+        f -= 1;
+        ctx.font = "700 " + f + "px " + CANVAS_FONT;
+      }
+      ctx.fillText(s.short, x + 15, sy + 46);
       ctx.fillStyle = "#9a3412";
-      ctx.font = "900 27px " + CANVAS_FONT;
-      ctx.fillText(fmtTime(readSeconds(a.noSpace, s.cpm)), x + 18, sy + 78);
+      ctx.font = "900 26px " + CANVAS_FONT;
+      ctx.fillText(fmtTime(readSeconds(a.noSpace, s.cpm)), x + 15, sy + 78);
     });
 
     ctx.fillStyle = "#ab9885";
@@ -1181,9 +1216,9 @@ textarea,input{font:inherit;color:inherit}
         if (!window.confirm("샘플 대본으로 바꾸면 지금 쓰던 대본이 덮어써집니다. 계속할까요?")) return;
       }
       pushUndo();
-      if (key === "shorts60"){ state.cpm = 420; state.goalId = "60"; }
-      else if (key === "reels30"){ state.cpm = 420; state.goalId = "30"; }
-      else if (key === "sleep3"){ state.cpm = 280; state.goalId = "180"; }
+      if (key === "shorts60"){ state.cpm = 420; state.speedId = "fast"; state.goalId = "60"; }
+      else if (key === "reels30"){ state.cpm = 420; state.speedId = "fast"; state.goalId = "30"; }
+      else if (key === "sleep3"){ state.cpm = 280; state.speedId = "slow"; state.goalId = "180"; }
       setText(sample);
       scheduleSave();
       toast(btn.textContent.trim() + " 샘플 대본을 불러왔어요");
@@ -1241,6 +1276,7 @@ textarea,input{font:inherit;color:inherit}
   Array.prototype.forEach.call(document.querySelectorAll(".speed-btn"), function(btn){
     btn.addEventListener("click", function(){
       state.cpm = parseInt(btn.getAttribute("data-cpm"), 10);
+      state.speedId = btn.getAttribute("data-speed");
       scheduleSave();
       render();
     });
@@ -1250,6 +1286,8 @@ textarea,input{font:inherit;color:inherit}
     var v = parseInt(els.cpmRange.value, 10);
     if (!isFinite(v)) return;
     state.cpm = clamp(v, 120, 600);
+    var match = presetFor(state.cpm, null);
+    state.speedId = match ? match.id : null;
     scheduleSave();
     render();
   });
@@ -1284,6 +1322,7 @@ textarea,input{font:inherit;color:inherit}
   if (!restored){
     state.text = SAMPLES.shorts60;
     state.cpm = 420;
+    state.speedId = "fast";
     state.goalId = "60";
   }
   els.script.value = state.text;
