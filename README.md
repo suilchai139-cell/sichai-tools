@@ -33,15 +33,16 @@
 | 축의·조의금 얼마 | `/tools/eventpay/` | 결혼식 축의금·장례식 조의금·돌잔치·회갑/칠순 경조사비 기준표 계산기(관계 6종·친밀도 3단계·참석/불참·동반 인원 0~3명·식대/호텔, 보수·표준·넉넉 세 가지 참고 금액과 이유, 4·9 금액 회피 1만원 단위), 세로 봉투 쓰는 법 미리보기(앞면 문구 5·5·3·4종, 뒷면 소속·이름 세로, 1080×1350 PNG 카드), 경조사 인사말 26종 원클릭 복사, 주고받은 경조사 메모장(총 보냄/받은 합계·차액·검색·CSV 내보내기, localStorage 키 `eventpay80:state:v1`), 예절 가이드 9개·FAQ 9문항. 100% 기기 내 처리·서버 전송 0건·외부 API 0건, 금액은 2026~2027 물가 참고 기준치 고지 |
 | 와이파이 QR 카드 | `/tools/wifiqr/` | 가게·집 와이파이 자동접속 표준 WIFI: QR 생성(SSID·비밀번호·암호화 WPA/WPA2/WPA3·WEP·비밀번호 없음·숨김 네트워크 H:true, 특수문자 \ ; , : " 자동 이스케이프), 6가지 테마(카페 우드·미니멀 화이트·다크 모던·파스텔 홈·허브 그린·선셋 오렌지) 매장 POP 카드 스튜디오(상단 제목·하단 문구 편집, 비밀번호 표시/숨김 토글, 1080×1080 정사각·1080×1350 세로 PNG), QR 단독 1000×1000 PNG 저장·내용 복사, 자주 쓰는 Wi-Fi 보관함(localStorage 키 `wifiqr80:state:v1`), 아이폰·갤럭시 스캔 방법·게스트 네트워크 보안 수칙 6개·FAQ 9문항. 100% 기기 내 처리·서버 전송 0건·외부 API 0건 |
 | 퍼스널컬러 진단 | `/tools/colorpick/` | 12문항 셀프 퍼스널컬러 문진(혈관 색·햇빛 반응·언더톤·눈동자·머리색·금속·립·흰옷·비비드/뮤트·대비·블러셔·칭찬) → 봄 웜·여름 쿨·가을 웜·겨울 쿨 4계절 × 라이트·트루·브라이트·뮤트·딥 = 12타입·일치도·축별 성향, 가상 컬러 드레이프 비교(내장 가상 샘플 2종·내 사진 업로드, 봄·여름·가을·겨울 대표 8색 1탭 전환, 4계절 한눈에 비교, 사진은 기기 안에서만 처리·미저장), 톤별 베스트 옷 4·립 2·블러셔 2·헤어 2·액세서리 2 = 12색 + 워스트 4색 팔레트·HEX 원클릭 복사·스타일링 팁 5종, 1080×1080 결과 PNG 카드 저장, 최근 진단 기록 20건(localStorage 키 `colorpick80:state:v1`)·다시 보기·삭제, 가이드 8개·FAQ 8문항. 100% 기기 내 처리·서버 전송 0건·외부 API 0건, 재미·참고용 고지 |
+| 예적금·복리 계산기 | `/tools/interest/` | 정기예금·정기적금·자유적금 단리·월복리·연복리 계산기(일반과세 15.4%·세금우대 9.5%·비과세 0%, 세전 이자·이자소득세·세후 만기 수령액, 월별·연도별 원리금 누적 막대그래프), 목표 금액 역산(적금 월 필요 납입액·예금 일시납 필요 원금), A·B·C 최대 3개 조건 비교(세후 만기 수령액·실질 수익률 연환산·1위 대비 차액), 1080×1080 결과 PNG 카드 3종, 예적금·이자 가이드 9개·FAQ 8문항, localStorage 키 `interest80:state:v1`. 100% 기기 내 처리·서버 전송 0건·외부 API 0건, 참고용 단순 계산·금융상품 권유·대출 알선 아님 고지 |
 
 ## 사이트 구성
 
 ```
-index.html            허브 메인 (도구 카드 23종·FAQ·JSON-LD)
+index.html            허브 메인 (도구 카드 24종·FAQ·JSON-LD)
 about.html            사이트 소개
 privacy.html          개인정보처리방침 (로컬 처리 원칙·광고 쿠키 안내)
 contact.html          문의 (suilchai139@gmail.com)
-sitemap.xml           검색엔진 사이트맵 (25개 URL)
+sitemap.xml           검색엔진 사이트맵 (28개 URL)
 robots.txt            크롤링 허용 + sitemap 안내
 ads.txt               Google AdSense 게시자 확인 (pub-1042313847602855)
 assets/               site.css, favicon.svg, og-image.png, apple-touch-icon.png
@@ -68,6 +69,7 @@ tools/discount-map/data/  우리동네 할인지도 정적 데이터 (meta.json,
 21호 축의·조의금 얼마(`/tools/eventpay/`)는 `apps/eventpay80` 소스를 `apps/eventpay80/tools/build-web.mjs`로 웹 전용 번들해 허브 공통 프레임과 합친 단일 HTML입니다(토스 SDK 의존성 0건, 서버 전송 0건·외부 API 0건, 와플 SDK 미삽입). 기준표·봉투 입력값과 메모장 기록만 localStorage(`eventpay80:state:v1`)에 저장하고, 금액은 2026~2027 물가 참고 기준치(공식 기준 아님)입니다.
 22호 와이파이 QR 카드(`/tools/wifiqr/`)는 `apps/wifiqr80` 소스를 `apps/wifiqr80/tools/build-web.mjs`로 웹 전용 번들(qrcode-generator MIT 내장)해 허브 공통 프레임과 합친 단일 HTML입니다(토스 SDK 의존성 0건, 서버 전송 0건·외부 API 0건, 와플 SDK 미삽입). 입력한 와이파이 정보와 보관함만 localStorage(`wifiqr80:state:v1`)에 저장하고 저장한 QR·카드 PNG 이미지는 저장하지 않습니다.
 23호 퍼스널컬러 진단(`/tools/colorpick/`)은 `apps/colorpick80` 소스를 `apps/colorpick80/tools/build-web.mjs`로 웹 전용 번들해 허브 공통 프레임과 합친 단일 HTML입니다(토스 SDK 의존성 0건, 서버 전송 0건·외부 API 0건, 와플 SDK 미삽입, 요청 시 외부 네트워크 0건).
+24호 예적금·복리 계산기(`/tools/interest/`)는 `apps/interest80` 소스를 `apps/interest80/tools/build-web.mjs`로 웹 전용 번들해 허브 공통 프레임과 합친 단일 HTML입니다(토스 SDK 의존성 0건, 서버 전송 0건·외부 API 0건, 와플 SDK 미삽입, 요청 시 외부 네트워크 0건). 예적금·목표·비교 입력값만 localStorage(`interest80:state:v1`)에 저장하고 결과 PNG 카드 이미지는 저장하지 않으며, 참고용 단순 계산(금융상품 권유·대출 알선 아님) 고지를 포함합니다.
 여행 생존 회화(`/tools/travel-phrases/`)는 `apps/talk80` 소스를 `apps/talk80/tools/build-web.mjs`로
 웹 전용 브리지와 함께 번들한 단일 HTML입니다(토스 SDK 의존성 0건, 서버 전송 없음).
 우리동네 할인지도(`/tools/discount-map/`)는 공공데이터포털의 행정안전부 착한가격업소 등록현황(2026-09-30 기준, 12,935곳)과
