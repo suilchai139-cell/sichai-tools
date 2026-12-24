@@ -6,7 +6,7 @@
 - 라이브 사이트: <https://suilchai139-cell.github.io/sichai-tools/>
 - 호스팅: GitHub Pages (정적 사이트, 서버비 0원)
 
-## 포함된 도구 17종
+## 포함된 도구 18종
 
 | 도구 | URL | 설명 |
 | --- | --- | --- |
@@ -27,15 +27,16 @@
 | AI·스마트폰 보안 점검 & 개인정보 가리개 | `/tools/ai-guard/` | 4개 탭의 브라우저 내 예방·점검·마스킹 도구(서버 전송 0건·외부 API 0건). ① AI 프롬프트 개인정보 가리개(이름·전화번호·주민번호·계좌번호·카드번호·이메일·사업자번호·도로명주소·API 키 9종 자동 탐지, 항목별 ON/OFF, 하이라이트 미리보기·원클릭 복사·메모리 내 매핑으로 `[전화번호]` 등 원문 복원, 예시 3종) ② 스미싱·피싱 문자·링크 위험 신호 진단기(단축 URL·IP 직접 링크·`@` 위장·비정상 TLD·브랜드 사칭 도메인·원격제어/APK 유도·협박/유혹 키워드 규칙 점수 0~100, 주의/경고/고위험·탐지 사유·강조 표시·공식 대처 순서 118·112·1332·계좌 지급정지) ③ AI·스마트폰 보안 점검표 20항목(4개 분야, 체크 상태만 `sichai_ai_guard_checks_v1`에 localStorage 저장, 보안 점수 0~100·등급·핵심 추천 3개) ④ 안전 비밀번호 생성(`crypto.getRandomValues`, 길이 10~32·문자 조합·유사 글자 제외)·로컬 강도 체크(엔트로피·연속 문자·키보드 배열·흔한 단어·반복·연도 패턴). 원문·문자·비밀번호는 저장하지 않음 |
 | 우리동네 공식 기부·나눔 가이드 & 세액공제 계산기 | `/tools/local-giving/` | 17개 시·도별 공식 기부·나눔 확인처(사랑의열매 착한가게·전국푸드뱅크·국가동물보호정보시스템·고향사랑e음·1365 자원봉사포털·대한적십자사·국세청·홈택스, 공식 도메인 확인 기관만). 2026년 기준 고향사랑기부금(10만원까지 100%·10~20만원 44%·20만원 초과 16.5%, 특별재난지역 33%)·특례기부금·일반기부금 세액공제 간이 계산(지방소득세 포함, 2025년 이전 기부분 비교, 소득금액 한도), 나눔 체크리스트 16항목(localStorage 키 `sichai_local_giving_v1`)과 1080×1080 기부 인증 카드 PNG 생성·저장, 기부 전 사칭·사기 안전 점검 10항목. 직접 모금·결제·후원 중개 0건, 개인 계좌번호·사설 모금함 링크 없음, 서버 전송 0건·외부 API 0건 |
 | 사진 보안·중고폰 점검 | `/tools/cleanphone/` | 사진 EXIF·GPS 위치정보·촬영 정보 검사(순수 JS JPEG/PNG 메타데이터 파서: EXIF IFD0·Exif IFD·GPS IFD, XMP·IPTC·COM, PNG eXIf·tEXt·tIME)와 Canvas 재렌더링으로 메타데이터를 모두 제거한 JPG·PNG 저장·정리 전/후 비교, 브러시·사각형 모자이크·블러(강도·굵기 선택, 실행 취소) 후 메타데이터 없이 저장, 중고폰 판매 전 갤럭시·아이폰 20항목 초기화 체크리스트(localStorage 키 `cleanphone80:state:v1`)·진행률·1080×1080 초기화 완료 체크표 PNG 카드, 데모 사진(서울 좌표 EXIF 내장). 100% 기기 내 처리·서버 전송 0건·외부 API 0건, 백신·해킹 차단·복구 앱 아님 고지 |
+| 문서 워터마크·가리개 | `/tools/watermark/` | 신분증·문서 사진에 제출처 이름·오늘 날짜가 들어간 반투명 반복 워터마크(프리셋 6종·직접 입력, 글자 크기·투명도·기울기·간격·색상 조절)와 민감정보 가리개(검정 바·회색 바·모자이크·블러, 실행 취소·전체 초기화), 흑백 사본 변환, 캔버스 재렌더링으로 EXIF·GPS 정보 없는 PNG·JPG 저장(긴 변 2400px 상한). 제출 전 체크리스트 6항목(localStorage 키 `sichai_watermark_checks_v1`)·설정 저장(`sichai_watermark_settings_v1`). 사진·가린 영역은 저장 안 함, 서버 전송 0건·외부 API 0건 |
 
 ## 사이트 구성
 
 ```
-index.html            허브 메인 (도구 카드 17종·FAQ·JSON-LD)
+index.html            허브 메인 (도구 카드 18종·FAQ·JSON-LD)
 about.html            사이트 소개
 privacy.html          개인정보처리방침 (로컬 처리 원칙·광고 쿠키 안내)
 contact.html          문의 (suilchai139@gmail.com)
-sitemap.xml           검색엔진 사이트맵 (21개 URL)
+sitemap.xml           검색엔진 사이트맵 (22개 URL)
 robots.txt            크롤링 허용 + sitemap 안내
 ads.txt               Google AdSense 게시자 확인 (pub-1042313847602855)
 assets/               site.css, favicon.svg, og-image.png, apple-touch-icon.png
@@ -57,6 +58,7 @@ tools/discount-map/data/  우리동네 할인지도 정적 데이터 (meta.json,
 14호 나·우리 아이 꿈 로드맵(`/tools/dream-roadmap/`)은 `work/dream-roadmap/`의 `jobs.json`(직업 64종 정적 DB)·`faq.json`·`template.html`을 `build.py`로 합쳐 만든 순수 HTML·CSS·JS 단일 파일입니다(외부 요청 0건, 서버·외부 API 0원). 입시 정원·시험 제도·응시자격·보수는 참고 정보로만 표기하고 커리어넷·Q-net·고용24 등 공식 확인처를 함께 안내합니다. 꿈 카드 PNG는 브라우저 캔버스에서 1080×1080으로 그려 내려받습니다.
 15호 AI·스마트폰 보안 점검 & 개인정보 가리개(`/tools/ai-guard/`)는 `work/ai-guard/`의 `faq.json`(8문항)·`template.html`을 `build.py`로 합친 순수 HTML·CSS·JS 단일 파일입니다(외부 요청 0건, 서버 전송 0건·외부 API 0건). 해킹 차단·백신·100% 보호를 표방하지 않는 예방·점검·마스킹 도구이며, localStorage에는 보안 점검표 체크 상태(`sichai_ai_guard_checks_v1`)만 저장하고 원문·치환 매핑·붙여넣은 문자·비밀번호는 저장하지 않습니다. 비밀번호 생성은 `crypto.getRandomValues`(rejection sampling)를 사용합니다.
 16호 우리동네 공식 기부·나눔 가이드 & 세액공제 계산기(`/tools/local-giving/`)는 `work/local-giving/`의 `faq.json`(8문항)·`template.html`을 `build.py`로 합친 순수 HTML·CSS·JS 단일 파일입니다(외부 요청 0건, 서버 전송 0건·외부 API 0건, 직접 모금·결제·후원 중개 0건). 공식 확인처는 실제 운영 중인 공식 도메인만 연결하며 개인 계좌번호·사설 모금함 링크·개별 업체 연락처·수수료 안내는 포함하지 않습니다. 세액공제는 2026년 귀속 기준(조세특례제한법 제58조 2026년 개정, 소득세법 제59조의4, 지방세특례제한법 제167조의2 한시 조항)의 참고용 간이 계산이며 연도별 기준 변동 가능을 고지합니다. localStorage에는 나눔 체크리스트 체크 상태와 닉네임(선택)만 저장하고 계산기 입력 금액·기부 전 안전 점검 체크는 저장하지 않습니다. 기부 인증 카드 PNG는 브라우저 캔버스에서 1080×1080으로 그려 내려받습니다.
+18호 문서 워터마크·가리개(`/tools/watermark/`)는 `work/watermark-web/`의 `custom.css`·`app.js`·`build.py`로 15호와 같은 허브 공통 프레임 CSS에 전용 스타일·본문·순수 JS를 합친 단일 HTML·CSS·JS 파일입니다(외부 요청 0건, 서버 전송 0건·외부 API 0건, 와플 SDK 미삽입). 샘플 신분증은 캔버스로 그린 가상 데이터(홍길동·000000-0000000)로만 제공합니다. 저장 파일은 캔버스에 다시 그려 EXIF·GPS가 없는 새 PNG/JPG이며, localStorage에는 워터마크 설정값(`sichai_watermark_settings_v1`)과 체크리스트 체크 상태(`sichai_watermark_checks_v1`)만 저장합니다.
 여행 생존 회화(`/tools/travel-phrases/`)는 `apps/talk80` 소스를 `apps/talk80/tools/build-web.mjs`로
 웹 전용 브리지와 함께 번들한 단일 HTML입니다(토스 SDK 의존성 0건, 서버 전송 없음).
 우리동네 할인지도(`/tools/discount-map/`)는 공공데이터포털의 행정안전부 착한가격업소 등록현황(2026-09-30 기준, 12,935곳)과
