@@ -1,0 +1,1314 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>증명사진·용량 맞춤 — 여권·반명함·운전면허·이력서 규격 크롭·얼굴 가이드선·목표 용량(KB) 자동 압축·EXIF 제거 | 시차이 도구함</title>
+<meta name="description" content="여권 3.5×4.5cm(413×531px), 반명함 3×4cm(354×472px), 운전면허, 이력서 300×400px 규격에 맞게 사진을 자르고, 눈높이·얼굴 폭 가이드선으로 얼굴 위치를 맞추고, 50KB~1MB 목표 용량 이하로 자동 압축해 EXIF·GPS 없는 JPG·WebP·PNG로 저장하세요. 100% 브라우저 안에서만 처리, 서버 전송 0건.">
+<meta name="keywords" content="증명사진, 여권사진, 반명함, 운전면허사진, 이력서사진, 증명사진 규격, 여권 사진 규격, 3.5x4.5 증명사진, 사진 용량 줄이기, 사진 kb 줄이기, 증명사진 용량, 사진 크기 조절, 사진 자르기, 비율 크롭, 사진 압축, JPG 압축, WebP 변환, EXIF 제거, GPS 제거, 얼굴 가이드선, 증명사진 만들기">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="google-adsense-account" content="ca-pub-1042313847602855">
+<meta name="author" content="시차이 도구함">
+<meta name="theme-color" content="#f1f7f6">
+<link rel="canonical" href="https://suilchai139-cell.github.io/sichai-tools/tools/idphoto/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="시차이 도구함">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="증명사진·용량 맞춤 — 여권·이력서 규격 크롭·목표 용량 압축 | 시차이 도구함">
+<meta property="og:description" content="여권 3.5×4.5cm(413×531px)·반명함 3×4cm(354×472px)·운전면허·이력서 300×400px 규격에 맞게 자르고, 얼굴 가이드선으로 위치를 맞추고, 50KB~1MB 목표 용량 이하로 압축해 EXIF 없는 JPG·WebP·PNG로 저장. 서버 전송 0건.">
+<meta property="og:url" content="https://suilchai139-cell.github.io/sichai-tools/tools/idphoto/">
+<meta property="og:image" content="https://suilchai139-cell.github.io/sichai-tools/assets/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="시차이 도구함 — 무료 웹 도구 20가지">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="증명사진·용량 맞춤 — 규격 크롭·목표 용량 압축 | 시차이 도구함">
+<meta name="twitter:description" content="여권·반명함·운전면허·이력서 규격에 맞게 사진을 자르고 얼굴 가이드선으로 위치를 맞춘 뒤 50KB~1MB 목표 용량 이하로 압축해 EXIF 없이 저장. 100% 브라우저 안에서만 처리.">
+<meta name="twitter:image" content="https://suilchai139-cell.github.io/sichai-tools/assets/og-image.png">
+<link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../../assets/apple-touch-icon.png">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "증명사진·용량 맞춤", "url": "https://suilchai139-cell.github.io/sichai-tools/tools/idphoto/", "description": "여권·반명함·운전면허·이력서 규격에 맞게 사진을 자르고, 얼굴 가이드선으로 위치를 맞추고, 목표 용량(KB) 이하로 자동 압축해 EXIF·GPS 없는 JPG·WebP·PNG로 저장하는 무료 웹 도구.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "browserRequirements": "JavaScript 지원 브라우저 (PC·모바일)", "inLanguage": "ko", "isAccessibleForFree": true, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "KRW"}, "featureList": ["여권(413×531px)·반명함(354×472px)·운전면허(413×531px)·이력서(300×400px)·직접 입력 규격 프리셋 크롭", "얼굴·눈높이(45%)·정수리(8%)·턱(86%)·얼굴 폭(22~78%) 가이드선 오버레이(미리보기 전용, 저장 이미지 미포함)", "목표 용량 50KB·100KB·200KB·500KB·1MB 이하 자동 압축(JPG·WebP 품질 이진 탐색)", "캔버스 재렌더링으로 EXIF·GPS 제거 후 JPG·WebP·PNG 다운로드, 전/후 px·KB 비교", "가상 샘플 증명사진·제출 규정 체크리스트 8항목·FAQ"], "isPartOf": {"@type": "WebSite", "name": "시차이 도구함", "url": "https://suilchai139-cell.github.io/sichai-tools/"}, "publisher": {"@type": "Organization", "name": "시차이 도구함", "url": "https://suilchai139-cell.github.io/sichai-tools/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "시차이 도구함", "item": "https://suilchai139-cell.github.io/sichai-tools/"}, {"@type": "ListItem", "position": 2, "name": "증명사진·용량 맞춤", "item": "https://suilchai139-cell.github.io/sichai-tools/tools/idphoto/"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "증명사진·용량 맞춤은 무료인가요? 회원가입이 필요한가요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 규격 프리셋 크롭, 얼굴 가이드선, 목표 용량 자동 압축, JPG·WebP·PNG 저장을 모두 무료로 쓸 수 있고 회원가입·앱 설치·결제가 필요 없습니다. 모든 처리는 내 기기 브라우저 안에서만 이루어지며 서버 전송 0건·외부 API 호출 0건입니다."}}, {"@type": "Question", "name": "사진이 서버로 전송되거나 저장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "전송되지 않고 저장되지도 않습니다. 고른 사진과 자르는 위치는 브라우저 메모리에서만 처리되며 서버·외부 API로 보내는 코드가 없고 localStorage에도 저장하지 않습니다. 화면을 새로고침하거나 닫으면 사라집니다. localStorage에는 규격·목표 용량 설정값(키 sichai_idphoto_settings_v1)과 제출 전 체크리스트 체크 상태(키 sichai_idphoto_checks_v1)만 저장됩니다."}}, {"@type": "Question", "name": "여권 사진 규격은 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 도구의 여권 프리셋은 3.5×4.5cm(413×531px, 300dpi)입니다. 흰 배경, 최근 6개월 이내 촬영, 정면·무표정이 기본이지만 촬영·제출 규정은 바뀔 수 있으니 외교부 여권 안내와 접수처 안내에서 최종 확인하세요. 규격이 다르면 직접 입력에서 가로·세로 px를 그대로 넣을 수 있습니다."}}, {"@type": "Question", "name": "반명함·운전면허·이력서 사진 규격도 알려 주세요.", "acceptedAnswer": {"@type": "Answer", "text": "반명함판은 3×4cm(354×472px), 운전면허증은 3.5×4.5cm(413×531px), 이력서·원서는 300×400px을 기본값으로 제공합니다. 운전면허 규정은 도로교통공단·운전면허시험장 안내를, 이력서·원서 규격은 지원처가 안내한 px·용량을 확인하세요. 기준이 다르면 직접 입력에서 px를 바꿔 주세요."}}, {"@type": "Question", "name": "목표 용량(KB)은 어떻게 맞추나요? 화질은 어떻게 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "JPG·WebP는 품질 95%부터 30%까지 이진 탐색해 목표 용량(50KB·100KB·200KB·500KB·1MB) 이하를 만족하는 가장 높은 품질을 자동으로 고릅니다. 품질 30%에서도 목표를 넘으면 \"목표 용량보다 커요\"라고 알려 주니 규격 px를 줄이거나 WebP로 바꿔 보세요. PNG는 무손실이라 품질 압축이 적용되지 않습니다."}}, {"@type": "Question", "name": "EXIF·GPS 정보가 정말 지워지나요?", "acceptedAnswer": {"@type": "Answer", "text": "네. 저장할 때 원본 파일을 그대로 복사하지 않고 캔버스에 다시 그려 새 이미지(JPG·WebP·PNG)로 만들기 때문에 원본의 EXIF·GPS·촬영 기기 정보가 들어가지 않습니다. 다만 기기에 남아 있는 원본 파일 자체는 바뀌지 않으니 원본은 따로 보관하고 제출용 사본만 보내세요."}}, {"@type": "Question", "name": "가이드선이 저장한 사진에도 들어가나요?", "acceptedAnswer": {"@type": "Answer", "text": "아니요. 눈높이·정수리·턱·얼굴 폭 가이드선은 위치를 맞추기 쉽도록 미리보기 화면에만 그립니다. 저장 이미지는 원본에서 자른 사진만 새 캔버스에 다시 그리므로 가이드선이 들어가지 않습니다."}}, {"@type": "Question", "name": "공식 규격과 다르면 어떻게 하나요? 접수는 보장되나요?", "acceptedAnswer": {"@type": "Answer", "text": "이 도구는 규격 크롭과 용량 압축을 돕는 보조 도구이며 접수·합격을 보장하지 않습니다. 여권과·운전면허시험장·학교·기업·민원 접수처마다 사진 규격과 용량이 다르고 규정이 바뀔 수 있으니, 제출 전 공식 안내를 꼭 확인하세요."}}]}]}</script>
+<style>
+
+:root{
+  --bg:#f2f7f6;--bg-deep:#e3f1ee;--card:#ffffff;--ink:#0f1f24;--ink-2:#33474e;--sub:#5f737a;--sub-2:#93a5ab;
+  --line:#d9e7e4;--line-soft:#ecf5f3;
+  --primary:#0f766e;--primary-dark:#0b5a54;--primary-soft:#e0f2ef;
+  --violet:#6d28d9;--violet-soft:#ede9fe;--blue:#1d4ed8;--blue-soft:#e0eaff;--amber:#b45309;--amber-soft:#fef3c7;
+  --red:#be123c;--red-soft:#ffe4e6;--green:#15803d;--green-soft:#dcfce7;--orange:#c2410c;--orange-soft:#ffedd5;
+  --shadow-card:0 1px 2px rgba(15,31,36,.04),0 10px 26px rgba(15,31,36,.07);
+  --radius-card:18px;
+  --safe-top:env(safe-area-inset-top,0px);
+  --safe-bottom:env(safe-area-inset-bottom,0px);
+  font-family:Pretendard,"Pretendard Variable",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans CJK KR","Noto Sans KR","Malgun Gothic",system-ui,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+body{font-size:15px;line-height:1.55;letter-spacing:-.01em;word-break:keep-all;overflow-wrap:anywhere;overflow-x:hidden}
+button{font:inherit;color:inherit;border:none;background:none;cursor:pointer;padding:0}
+ul,ol,li{list-style:none;margin:0;padding:0}
+h1,h2,h3,h4,p{margin:0}
+a{color:var(--primary);text-decoration:none}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:.92em;background:var(--line-soft);border:1px solid var(--line);border-radius:6px;padding:1px 5px;color:var(--ink-2);word-break:break-all}
+input,textarea{font:inherit}
+
+/* ── 시차이 도구함 공통 프레임 ── */
+.hub-skip{position:absolute;left:-9999px;top:0;padding:10px 14px;background:#111827;color:#fff;font-size:14px;border-radius:0 0 10px 0;z-index:9999;text-decoration:none}
+.hub-skip:focus{left:0}
+.hub-top{width:100%;background:#ffffff;border-bottom:1px solid rgba(17,24,39,.10);position:relative;z-index:30}
+.hub-top-inner{max-width:1040px;margin:0 auto;padding:9px 20px;display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:48px}
+.hub-back{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:700;letter-spacing:-.01em;color:#1f2937;text-decoration:none;padding:7px 10px;margin-left:-10px;border-radius:10px;line-height:1.2;white-space:nowrap}
+.hub-back:hover,.hub-back:focus-visible{background:rgba(17,24,39,.06)}
+.hub-top-note{font-size:12px;font-weight:600;color:#6b7280;white-space:nowrap;letter-spacing:-.01em}
+.hub-foot{width:100%;margin-top:4px;border-top:1px solid rgba(17,24,39,.10);background:#ffffff;color:#374151}
+.hub-foot-inner{max-width:1040px;margin:0 auto;padding:18px 20px 30px;display:flex;flex-direction:column;gap:10px;text-align:left}
+.hub-foot-notice{margin:0;font-size:13px;line-height:1.55;font-weight:600;color:#374151;word-break:keep-all}
+.hub-foot-tools{margin:0;font-size:12.5px;color:#6b7280;line-height:1.6}
+.hub-foot-tools a{color:#4b5563;text-decoration:none;font-weight:600}
+.hub-foot-tools a:hover{text-decoration:underline}
+.hub-foot-links{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:4px 14px}
+.hub-foot-links li{margin:0;padding:0;list-style:none}
+.hub-foot-links a{font-size:13px;color:#4b5563;text-decoration:none;padding:3px 0;display:inline-block}
+.hub-foot-links a:hover,.hub-foot-links a:focus-visible{color:#111827;text-decoration:underline}
+.hub-foot-copy{margin:0;font-size:12px;color:#9ca3af}
+
+/* ── 레이아웃 ── */
+.wrap{width:100%;max-width:1040px;margin:0 auto;padding:0 20px}
+.hero{padding:34px 0 24px;background:radial-gradient(70% 90% at 100% 0%,rgba(15,118,110,.16),transparent 60%),radial-gradient(60% 80% at 0% 10%,rgba(29,78,216,.09),transparent 58%),linear-gradient(180deg,#ffffff 0%,var(--bg) 100%);border-bottom:1px solid var(--line)}
+.eyebrow{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;background:var(--primary-soft);border:1px solid #bfe3de;color:var(--primary-dark);font-size:12.5px;font-weight:700}
+.hero h1{margin-top:14px;font-size:clamp(25px,4.6vw,40px);line-height:1.22;letter-spacing:-.04em;font-weight:800}
+.hero .lead{margin-top:12px;max-width:820px;color:var(--ink-2);font-size:clamp(14.5px,2vw,16.5px);line-height:1.7}
+.hero-stats{margin-top:18px;display:flex;flex-wrap:wrap;gap:8px}
+.hero-stats span{display:inline-flex;align-items:center;gap:6px;padding:7px 11px;border-radius:999px;background:rgba(255,255,255,.9);border:1px solid var(--line);font-size:12.5px;font-weight:700;color:var(--ink-2)}
+.notice{margin:18px 0 0;padding:14px 16px;border-radius:14px;background:var(--amber-soft);border:1px solid #f1ddb0;color:#5a4108;font-size:13.5px;line-height:1.65}
+.notice strong{color:#433000}
+.notice a{color:#7a4a00;font-weight:700;text-decoration:underline}
+
+/* ── 탭 ── */
+.tool-section{padding:20px 0 44px}
+.tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;padding:8px;background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow-card)}
+.tab-btn{display:flex;align-items:center;justify-content:center;gap:6px;min-height:50px;padding:8px 10px;border-radius:12px;font-size:13.5px;font-weight:800;letter-spacing:-.02em;color:var(--ink-2);border:1px solid transparent;background:transparent;line-height:1.3;text-align:center;transition:background .12s,color .12s,border-color .12s}
+.tab-btn:hover{background:var(--line-soft)}
+.tab-btn.is-active{background:var(--primary);color:#fff;border-color:var(--primary);box-shadow:0 6px 16px rgba(15,118,110,.22)}
+.tab-btn:focus-visible{outline:3px solid rgba(15,118,110,.35);outline-offset:2px}
+.tab-btn .tab-ico{font-size:17px;line-height:1}
+.panel{margin-top:16px;display:flex;flex-direction:column;gap:14px}
+.panel[hidden]{display:none!important}
+.panel-head h2{font-size:clamp(19px,3vw,24px);font-weight:800;letter-spacing:-.03em;line-height:1.32}
+.panel-head p{margin-top:7px;max-width:860px;font-size:14px;line-height:1.72;color:var(--ink-2)}
+
+/* ── 카드 공통 ── */
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius-card);box-shadow:var(--shadow-card);min-width:0}
+.card.pad{padding:16px}
+.card-title{font-size:15.5px;font-weight:800;letter-spacing:-.02em;line-height:1.4;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.card-title small{font-size:11.5px;font-weight:700;color:var(--sub);letter-spacing:-.01em}
+.card-note{margin-top:8px;font-size:12.5px;line-height:1.65;color:var(--sub)}
+.mini-label{font-size:12px;font-weight:800;color:var(--sub);letter-spacing:.02em}
+.field-label{display:block;font-size:13px;font-weight:800;color:var(--ink);letter-spacing:-.01em;margin-bottom:7px}
+.field-row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:7px}
+.field-row .field-label{margin-bottom:0}
+.row-between{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.link-btn{font-size:12px;font-weight:700;color:var(--primary-dark);text-decoration:underline;padding:2px 4px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 16px;border-radius:12px;font-size:14px;font-weight:800;letter-spacing:-.01em;line-height:1.2;white-space:nowrap;transition:background .12s,border-color .12s,opacity .12s}
+.btn:focus-visible{outline:3px solid rgba(15,118,110,.35);outline-offset:2px}
+.btn-primary{background:var(--primary);color:#fff}
+.btn-primary:hover{background:var(--primary-dark)}
+.btn-ghost{background:#fff;border:1.5px solid var(--line);color:var(--ink-2)}
+.btn-ghost:hover{background:var(--line-soft);border-color:#c4dcd8}
+.btn-sm{min-height:38px;padding:0 13px;font-size:12.5px;border-radius:10px}
+.btn-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+
+/* ── 탭1 가리개 ── */
+.toggle-grid{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}
+.tg{display:inline-flex;align-items:center;gap:6px;min-height:38px;padding:0 12px 0 9px;border-radius:999px;border:1.5px solid var(--line);background:#fbfdfd;font-size:13px;font-weight:700;color:var(--sub);cursor:pointer;user-select:none;transition:background .12s,border-color .12s,color .12s}
+.tg input{width:16px;height:16px;margin:0;accent-color:var(--primary);cursor:pointer}
+.tg:has(input:checked){background:var(--primary-soft);border-color:#a9d8d2;color:var(--primary-dark)}
+.example-row{margin-top:13px;display:flex;flex-direction:column;gap:7px}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{display:inline-flex;align-items:center;gap:5px;min-height:36px;padding:0 12px;border-radius:999px;border:1px solid var(--line);background:#fff;font-size:12.5px;font-weight:700;color:var(--ink-2);white-space:nowrap;transition:background .12s,border-color .12s}
+.chip:hover{background:var(--line-soft);border-color:#c4dcd8}
+.chip--ghost{color:var(--sub)}
+.two-col{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.two-col--lower{margin-top:14px}
+.col{min-width:0;display:flex;flex-direction:column}
+.ta{width:100%;min-height:170px;padding:12px 13px;border-radius:13px;border:1.5px solid var(--line);background:#fbfdfd;font-size:14px;line-height:1.65;color:var(--ink);outline:none;resize:vertical;letter-spacing:-.005em}
+.ta::placeholder{color:var(--sub-2)}
+.ta:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(15,118,110,.14);background:#fff}
+.ta-foot{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-top:6px;font-size:11.5px;font-weight:600;color:var(--sub)}
+.preview{flex:1;min-height:170px;max-height:340px;overflow-y:auto;padding:12px 13px;border-radius:13px;border:1.5px solid var(--line);background:#fbfdfd;font-size:14px;line-height:1.75;color:var(--ink);white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere}
+.preview-empty{color:var(--sub);font-size:13.5px}
+.tok{display:inline-block;padding:0 5px;border-radius:6px;font-weight:800;font-size:.94em;line-height:1.55;white-space:nowrap;border:1px solid transparent}
+mark.tok{color:inherit}
+.tok--name{background:#fdf0c8;color:#7a4a00;border-color:#f0d79a}
+.tok--phone{background:#dff2ff;color:#075985;border-color:#bae6fd}
+.tok--rrn{background:#ffe4e6;color:#9f1239;border-color:#fecdd3}
+.tok--bank{background:#e0f2ef;color:#0b5a54;border-color:#a9d8d2}
+.tok--card{background:#ede9fe;color:#5b21b6;border-color:#d8ccfb}
+.tok--email{background:#e0eaff;color:#1e40af;border-color:#c3d5fb}
+.tok--bizno{background:#ffedd5;color:#9a3412;border-color:#fed7aa}
+.tok--address{background:#dcfce7;color:#166534;border-color:#bbf7d0}
+.tok--apikey{background:#fce7f3;color:#9d174d;border-color:#fbcfe8}
+.map-list{margin-top:10px;display:flex;flex-direction:column;gap:7px;max-height:300px;overflow-y:auto}
+.map-row{display:flex;align-items:center;flex-wrap:wrap;gap:7px;padding:8px 10px;border-radius:11px;background:#f7fbfa;border:1px solid var(--line-soft)}
+.map-arrow{color:var(--sub-2);font-weight:800;font-size:12px}
+.map-val{background:#fff;font-size:12.5px;padding:2px 6px}
+.map-empty{margin-top:10px;font-size:13px;color:var(--sub);padding:14px;border:1px dashed var(--line);border-radius:12px;text-align:center}
+.restore-out{margin-top:10px;min-height:56px;padding:11px 12px;border-radius:12px;border:1.5px solid var(--line);background:#fbfdfd;font-size:13.5px;line-height:1.7;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere}
+.restore-out.is-empty{color:var(--sub);border-style:dashed}
+#restoreInput{min-height:104px}
+
+/* ── 탭2 진단기 ── */
+#diagInput{min-height:148px}
+.diag-result{margin-top:14px}
+.diag-idle{padding:22px 14px;text-align:center;border:1px dashed var(--line);border-radius:14px;color:var(--sub);font-size:13.5px;line-height:1.7}
+.diag-top{display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:14px;border-radius:15px;border:1.5px solid var(--line);background:#f8fbfb}
+.diag-top--safe{border-color:#a7dfb8;background:#f0fbf3}
+.diag-top--caution{border-color:#f0d79a;background:#fffaf0}
+.diag-top--warn{border-color:#fcc48c;background:#fff6ee}
+.diag-top--high{border-color:#f7a8b8;background:#fff1f3}
+.diag-score{width:92px;height:92px;flex:none;border-radius:50%;display:flex;align-items:baseline;justify-content:center;gap:2px;background:#fff;border:8px solid var(--line);flex-direction:row;line-height:1}
+.diag-score .diag-num{font-size:30px;font-weight:800;letter-spacing:-.04em}
+.diag-score .diag-unit{font-size:12px;font-weight:700;color:var(--sub)}
+.diag-top--safe .diag-score{border-color:#34a35a;color:#166534}
+.diag-top--caution .diag-score{border-color:#d9930f;color:#7a4a00}
+.diag-top--warn .diag-score{border-color:#e0610e;color:#9a3412}
+.diag-top--high .diag-score{border-color:#e11d48;color:#9f1239}
+.diag-verdict{flex:1;min-width:200px;display:flex;flex-direction:column;gap:7px}
+.diag-badge{display:inline-flex;align-items:center;align-self:flex-start;gap:5px;padding:4px 11px;border-radius:999px;font-size:13px;font-weight:800}
+.diag-badge--safe{background:var(--green-soft);color:#166534}
+.diag-badge--caution{background:var(--amber-soft);color:#7a4a00}
+.diag-badge--warn{background:var(--orange-soft);color:#9a3412}
+.diag-badge--high{background:var(--red-soft);color:#9f1239}
+.diag-msg{font-size:13.5px;line-height:1.65;color:var(--ink-2)}
+.diag-meter{height:8px;border-radius:99px;background:#e8f0ef;overflow:hidden}
+.diag-meter i{display:block;height:100%;border-radius:99px;background:#94a3a8;transition:width .25s ease}
+.diag-top--safe .diag-meter i{background:#34a35a}
+.diag-top--caution .diag-meter i{background:#d9930f}
+.diag-top--warn .diag-meter i{background:#e0610e}
+.diag-top--high .diag-meter i{background:#e11d48}
+.diag-h4{font-size:13.5px;font-weight:800;color:var(--ink);margin-top:16px;letter-spacing:-.01em}
+.sig-list{margin-top:8px;display:flex;flex-direction:column;gap:7px}
+.sig{display:flex;gap:10px;align-items:flex-start;padding:10px 12px;border-radius:12px;background:#f7fbfa;border:1px solid var(--line-soft)}
+.sig-pts{flex:none;min-width:44px;text-align:center;padding:2px 7px;border-radius:8px;background:#fff;border:1px solid var(--line);font-size:12px;font-weight:800;color:var(--ink-2)}
+.sig--high .sig-pts{background:var(--red-soft);border-color:#fecdd3;color:#9f1239}
+.sig--mid .sig-pts{background:var(--orange-soft);border-color:#fed7aa;color:#9a3412}
+.sig-body{min-width:0;flex:1}
+.sig-body strong{display:block;font-size:13.5px;font-weight:800;letter-spacing:-.01em;line-height:1.45}
+.sig-body p{font-size:12.5px;line-height:1.6;color:var(--ink-2);margin-top:2px}
+.sig-ev{display:inline-block;margin-top:5px;font-size:11.5px;padding:1px 6px;border-radius:6px;background:#fff;border:1px solid var(--line);font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;word-break:break-all;color:var(--ink-2)}
+.diag-hl{margin-top:8px;padding:12px 13px;border-radius:12px;border:1px solid var(--line);background:#fbfdfd;font-size:13.5px;line-height:1.75;white-space:pre-wrap;word-break:break-word;overflow-wrap:anywhere}
+.diag-hl mark.hl{background:#ffe08a;color:#3f2d00;border-radius:4px;padding:0 2px;font-weight:700}
+.steps{margin-top:10px;display:flex;flex-direction:column;gap:8px;counter-reset:st}
+.steps li{position:relative;padding:9px 12px 9px 38px;border-radius:11px;background:#f7fbfa;border:1px solid var(--line-soft);font-size:13.5px;line-height:1.65;color:var(--ink-2);counter-increment:st}
+.steps li::before{content:counter(st);position:absolute;left:11px;top:10px;width:20px;height:20px;border-radius:50%;background:var(--primary);color:#fff;font-size:11.5px;font-weight:800;display:flex;align-items:center;justify-content:center}
+.tel{display:inline-block;padding:0 6px;border-radius:6px;background:var(--primary-soft);color:var(--primary-dark);font-weight:800;font-variant-numeric:tabular-nums}
+
+/* ── 탭3 점검표 ── */
+.score-card{display:flex;align-items:center;gap:18px;flex-wrap:wrap;padding:18px;border-radius:var(--radius-card);border:1.5px solid var(--line);background:#fff;box-shadow:var(--shadow-card)}
+.ring-wrap{position:relative;width:132px;height:132px;flex:none}
+.ring{width:132px;height:132px;display:block;transform:rotate(-90deg)}
+.ring-bg{fill:none;stroke:#e4efed;stroke-width:10}
+.ring-fg{fill:none;stroke:#0f766e;stroke-width:10;stroke-linecap:round;transition:stroke-dashoffset .35s ease,stroke .25s ease}
+.ring-center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1.1}
+.ring-center strong{font-size:32px;font-weight:800;letter-spacing:-.04em}
+.ring-center span{font-size:11.5px;font-weight:700;color:var(--sub)}
+.score-info{flex:1;min-width:220px;display:flex;flex-direction:column;gap:9px}
+.grade-line{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
+.grade-badge{display:inline-flex;align-items:center;padding:4px 11px;border-radius:999px;font-size:13px;font-weight:800;background:var(--line-soft);color:var(--ink-2)}
+.score-count{font-size:12.5px;font-weight:700;color:var(--sub)}
+.score-msg{font-size:13.5px;line-height:1.65;color:var(--ink-2)}
+.cat-mini{display:flex;flex-wrap:wrap;gap:6px}
+.cat-mini span{display:inline-flex;align-items:center;gap:4px;padding:4px 9px;border-radius:8px;background:var(--line-soft);font-size:11.5px;font-weight:700;color:var(--ink-2)}
+.score-card--best .ring-fg{stroke:#15803d}
+.score-card--best .grade-badge{background:var(--green-soft);color:#166534}
+.score-card--good .ring-fg{stroke:#0f766e}
+.score-card--good .grade-badge{background:var(--primary-soft);color:var(--primary-dark)}
+.score-card--warn .ring-fg{stroke:#d9930f}
+.score-card--warn .grade-badge{background:var(--amber-soft);color:#7a4a00}
+.score-card--poor .ring-fg{stroke:#e0610e}
+.score-card--poor .grade-badge{background:var(--orange-soft);color:#9a3412}
+.score-card--urgent .ring-fg{stroke:#e11d48}
+.score-card--urgent .grade-badge{background:var(--red-soft);color:#9f1239}
+.rec-list{margin-top:10px;display:flex;flex-direction:column;gap:7px}
+.rec-list li{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;padding:10px 12px;border-radius:12px;background:#f7fbfa;border:1px solid var(--line-soft);font-size:13px;line-height:1.55}
+.rec-cat{flex:none;padding:2px 7px;border-radius:6px;background:var(--primary-soft);color:var(--primary-dark);font-size:11px;font-weight:800}
+.rec-list strong{font-size:13.5px;font-weight:800;letter-spacing:-.01em}
+.rec-how{flex-basis:100%;font-size:12px;color:var(--sub)}
+.rec-go{margin-left:auto;font-size:12px;font-weight:800;color:var(--primary-dark);text-decoration:underline;padding:3px 4px;white-space:nowrap}
+.rec-done{color:var(--green,#15803d);font-weight:700;background:var(--green-soft);border-color:#bbf7d0}
+.checklist{display:flex;flex-direction:column;gap:14px}
+.cl-group{min-width:0}
+.cl-title{display:flex;align-items:center;gap:7px;font-size:15.5px;font-weight:800;letter-spacing:-.02em;padding:4px 2px 8px}
+.cl-title small{font-size:11.5px;font-weight:700;color:var(--sub)}
+.cl-icon{font-size:17px}
+.cl-items{display:flex;flex-direction:column;gap:8px}
+.cl-item{display:flex;align-items:flex-start;gap:11px;padding:13px 14px;border-radius:14px;border:1.5px solid var(--line);background:#fff;cursor:pointer;transition:border-color .12s,background .12s}
+.cl-item:hover{border-color:#b7d9d4;background:#fbfdfd}
+.cl-item input{width:20px;height:20px;flex:none;margin:2px 0 0;accent-color:var(--primary);cursor:pointer}
+.cl-item.is-on{background:#f2faf8;border-color:#9fd5cf}
+.cl-item.is-on .cl-name{color:var(--primary-dark)}
+.cl-body{display:flex;flex-direction:column;gap:3px;min-width:0;flex:1}
+.cl-head{display:flex;flex-wrap:wrap;align-items:center;gap:6px}
+.cl-name{font-size:14px;font-weight:800;letter-spacing:-.015em;line-height:1.45;color:var(--ink)}
+.cl-core{flex:none;padding:2px 7px;border-radius:6px;background:var(--amber-soft);color:#7a4a00;font-size:10.5px;font-weight:800}
+.cl-desc{font-size:12.5px;line-height:1.65;color:var(--ink-2)}
+.cl-how{font-size:12px;line-height:1.55;color:var(--primary-dark);font-weight:700}
+.check-foot{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:8px;padding:4px 2px}
+.saved-note{font-size:11.5px;color:var(--sub);font-weight:600;line-height:1.55}
+
+/* ── 탭4 비밀번호 ── */
+.len-row{display:flex;flex-direction:column;gap:6px;margin:8px 0 10px}
+.len-row .field-label{margin:0}
+.len-row input[type=range]{width:100%;height:32px;accent-color:var(--primary);cursor:pointer}
+.opt-grid{display:flex;flex-direction:column;gap:6px}
+.opt{display:flex;align-items:center;gap:8px;min-height:34px;font-size:13.5px;font-weight:600;color:var(--ink-2);cursor:pointer}
+.opt input{width:17px;height:17px;accent-color:var(--primary);margin:0;cursor:pointer}
+.gen-box{margin-top:12px;padding:14px;border-radius:13px;border:1.5px solid var(--line);background:#f7fbfa;font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;font-size:min(19px,4.6vw);font-weight:700;letter-spacing:.02em;line-height:1.5;word-break:break-all;color:var(--ink);min-height:56px;display:flex;align-items:center}
+.gen-strength{display:flex;flex-wrap:wrap;align-items:center;gap:6px 9px;margin-top:10px;font-size:12px;color:var(--sub)}
+.gen-label{font-weight:700}
+.gen-crack{font-weight:600}
+.pw-input-row{display:flex;gap:8px;margin-top:10px}
+.pw-input{flex:1;min-width:0;min-height:46px;padding:0 12px;border-radius:12px;border:1.5px solid var(--line);background:#fbfdfd;font-size:15px;color:var(--ink);outline:none;letter-spacing:.01em}
+.pw-input:focus{border-color:var(--primary);box-shadow:0 0 0 3px rgba(15,118,110,.14);background:#fff}
+.pw-idle{margin-top:12px;padding:18px 12px;border:1px dashed var(--line);border-radius:12px;text-align:center;font-size:13px;color:var(--sub);line-height:1.65}
+#pwResult{margin-top:12px}
+.strength-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.strength-bars{display:flex;gap:4px;flex:1;min-width:120px}
+.strength-bars i{display:block;height:9px;flex:1;border-radius:99px;background:#e4efed}
+.strength-row--veryweak .strength-bars i.on{background:#e11d48}
+.strength-row--weak .strength-bars i.on{background:#e0610e}
+.strength-row--fair .strength-bars i.on{background:#d9930f}
+.strength-row--strong .strength-bars i.on{background:#0f766e}
+.strength-row--verystrong .strength-bars i.on{background:#15803d}
+.strength-label{display:inline-flex;align-items:center;padding:4px 10px;border-radius:999px;font-size:12.5px;font-weight:800;white-space:nowrap}
+.strength-label--veryweak{background:var(--red-soft);color:#9f1239}
+.strength-label--weak{background:var(--orange-soft);color:#9a3412}
+.strength-label--fair{background:var(--amber-soft);color:#7a4a00}
+.strength-label--strong{background:var(--primary-soft);color:var(--primary-dark)}
+.strength-label--verystrong{background:var(--green-soft);color:#166534}
+.pw-metrics{display:flex;flex-wrap:wrap;gap:6px 12px;margin-top:10px;font-size:12px;color:var(--sub);font-weight:600}
+.pw-metrics b{color:var(--ink-2);font-weight:800}
+.cls-chips{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.cls-chip{padding:3px 8px;border-radius:7px;font-size:11.5px;font-weight:700;background:var(--line-soft);color:var(--sub)}
+.cls-chip.is-on{background:var(--primary-soft);color:var(--primary-dark)}
+.finding-list{margin-top:10px;display:flex;flex-direction:column;gap:5px}
+.finding{display:flex;gap:6px;align-items:flex-start;padding:7px 10px;border-radius:10px;font-size:12.5px;line-height:1.55;font-weight:600}
+.finding--high{background:var(--red-soft);color:#9f1239}
+.finding--warn{background:var(--amber-soft);color:#7a4a00}
+.finding-ok{margin-top:10px;padding:8px 10px;border-radius:10px;background:var(--green-soft);color:#166534;font-size:12.5px;font-weight:700;line-height:1.55}
+.crack-line{margin-top:10px;font-size:12px;color:var(--sub);line-height:1.6}
+.crack-line b{color:var(--ink-2)}
+
+/* ── SEO 하단 ── */
+.seo{padding:34px 0 40px;background:#fff;border-top:1px solid var(--line)}
+.seo h2{font-size:clamp(21px,3.4vw,28px);font-weight:800;letter-spacing:-.035em;line-height:1.3}
+.seo h3{font-size:17px;font-weight:800;letter-spacing:-.02em;margin-top:22px}
+.seo p{font-size:14.5px;line-height:1.75;color:var(--ink-2);margin-top:8px}
+.seo .sec-head{max-width:780px}
+.seo .sec-head p{margin-top:8px;color:var(--sub)}
+.guide-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.guide-card{padding:16px;border-radius:16px;background:var(--bg);border:1px solid var(--line)}
+.guide-card h3{margin:0;font-size:15.5px;font-weight:800;letter-spacing:-.02em}
+.guide-card p{margin-top:6px;font-size:13.5px;line-height:1.65;color:var(--ink-2)}
+.guide-card .step{display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:8px;background:var(--primary);color:#fff;font-size:12.5px;font-weight:800;margin-bottom:8px}
+.table-wrap{margin-top:14px;overflow-x:auto;border:1px solid var(--line);border-radius:14px}
+table.cmp{width:100%;min-width:560px;border-collapse:collapse;font-size:13.5px;background:#fff}
+table.cmp th,table.cmp td{padding:10px 12px;border-bottom:1px solid var(--line-soft);text-align:left;vertical-align:top;line-height:1.55;color:var(--ink-2)}
+table.cmp th{background:var(--line-soft);color:var(--ink);font-weight:800;white-space:nowrap}
+table.cmp tr:last-child td{border-bottom:none}
+.faq{margin-top:22px;display:flex;flex-direction:column;gap:10px;max-width:820px}
+.faq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:0 18px}
+.faq summary{cursor:pointer;list-style:none;padding:15px 28px 15px 0;font-size:15px;font-weight:800;letter-spacing:-.02em;color:var(--ink);position:relative;line-height:1.5}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';position:absolute;right:2px;top:50%;transform:translateY(-50%);font-size:20px;font-weight:500;color:var(--sub);line-height:1}
+.faq details[open] summary::after{content:'–'}
+.faq details p{padding:0 0 15px;font-size:14px;line-height:1.75;color:var(--ink-2)}
+.seo-note{margin-top:20px;padding:14px 16px;border-radius:14px;background:var(--amber-soft);border:1px solid #f1ddb0;font-size:13px;line-height:1.7;color:#5a4108}
+.seo-sources{margin-top:16px;font-size:12.5px;color:var(--sub);line-height:1.8}
+.seo-sources a{color:var(--primary-dark);font-weight:700;text-decoration:underline}
+.toast{position:fixed;left:50%;bottom:22px;transform:translate(-50%,12px);z-index:200;padding:11px 16px;border-radius:12px;background:#0f1f24;color:#fff;font-size:13px;font-weight:700;opacity:0;pointer-events:none;transition:opacity .18s,transform .18s;max-width:calc(100vw - 32px);text-align:center}
+.toast.is-visible{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:760px){
+  .wrap{padding:0 14px}
+  .hero{padding:26px 0 20px}
+  .tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:6px}
+  .tab-btn{min-height:48px;font-size:12.5px;padding:6px 6px}
+  .tab-btn .tab-ico{display:none}
+  .two-col{grid-template-columns:1fr}
+  .guide-grid{grid-template-columns:1fr}
+  .seo{padding:28px 0 32px}
+  .diag-score{width:78px;height:78px;border-width:6px}
+  .diag-score .diag-num{font-size:25px}
+  .ring-wrap,.ring{width:112px;height:112px}
+  .ring-center strong{font-size:27px}
+  .score-card{padding:14px;gap:12px}
+  .cl-item{padding:12px 11px}
+  .hub-top-note{font-size:11px}
+}
+
+/* ── 문서 워터마크·가리개 (18호) 전용 스타일 ── */
+.wm-grid{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:16px;align-items:start}
+.wm-col{min-width:0;display:flex;flex-direction:column;gap:14px}
+.wm-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+.wm-upload-illust{width:64px;height:64px;border-radius:20px;background:var(--primary-soft);display:grid;place-items:center;font-size:30px;margin:2px auto 0}
+.wm-upload-title{font-size:17px;font-weight:800;letter-spacing:-.02em;text-align:center;color:var(--ink)}
+#uploadCard{display:flex;flex-direction:column;gap:10px;align-items:stretch;text-align:center;padding:24px 18px 20px;border:2px dashed var(--line);transition:border-color .12s,background .12s}
+#uploadCard.is-drag,#previewCard.is-drag{border-color:var(--primary);background:var(--primary-soft)}
+#uploadCard .btn-row{justify-content:center;width:100%;margin-top:2px}
+#uploadCard .btn-row .btn{flex:1 1 180px}
+.wm-canvas-wrap{position:relative;border-radius:14px;overflow:hidden;background:#e7eef0;border:1px solid var(--line);margin-top:10px;min-width:0}
+.wm-canvas{display:block;width:100%;height:auto;touch-action:pan-y;user-select:none;-webkit-user-select:none;cursor:default}
+.wm-canvas.is-draw{touch-action:none;cursor:crosshair}
+.wm-sample-badge{position:absolute;top:8px;right:8px;background:rgba(17,24,39,.78);color:#fff;font-size:12px;font-weight:800;padding:3px 10px;border-radius:999px;pointer-events:none}
+.wm-meta{margin-top:8px;font-size:12.5px;font-weight:600;color:var(--sub);line-height:1.5;overflow-wrap:anywhere}
+.wm-mask-box{margin-top:12px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:9px}
+.wm-mask-count{font-size:12px;font-weight:800;color:var(--primary-dark);background:var(--primary-soft);border-radius:999px;padding:3px 10px;white-space:nowrap}
+.wm-tools{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.wm-tool{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;min-height:56px;padding:6px 0 5px;border-radius:12px;background:#fff;border:1.5px solid var(--line);color:var(--ink-2);font-size:12px;font-weight:800;letter-spacing:-.04em;line-height:1.25}
+.wm-tool span{font-size:16px;line-height:1.2}
+.wm-tool.is-active{background:var(--primary);border-color:var(--primary);color:#fff;box-shadow:0 4px 10px rgba(15,118,110,.22)}
+.wm-hint{font-size:12.5px;font-weight:600;color:var(--ink-2);line-height:1.5;word-break:keep-all}
+.wm-mask-box .btn-row{margin-top:0}
+.wm-presets{margin-top:10px}
+.chip.is-active{background:var(--primary);border-color:var(--primary);color:#fff}
+.chip:hover{background:var(--line-soft)}
+.chip.is-active:hover{background:var(--primary-dark)}
+.wm-input{margin-top:6px;width:100%;min-height:46px;padding:0 13px;border-radius:12px;border:1.5px solid var(--line);background:#fff;font-size:15px;font-weight:700}
+.wm-preview{margin-top:12px;background:linear-gradient(135deg,#f4faf9,#e8f4f2);border:1.5px dashed #b7d8d3;border-radius:14px;padding:11px 12px}
+.wm-preview-text{margin-top:4px;font-size:15px;font-weight:800;color:var(--ink);line-height:1.5;letter-spacing:-.01em;overflow-wrap:anywhere}
+.wm-field{margin-top:12px;display:flex;flex-direction:column;gap:6px}
+.wm-slider-row{display:flex;flex-direction:column;gap:2px;margin-top:8px}
+.wm-slider-head{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.wm-slider-value{font-size:13px;font-weight:800;color:var(--primary-dark);background:var(--primary-soft);border-radius:999px;padding:2px 10px;min-width:54px;text-align:center}
+.wm-range{-webkit-appearance:none;appearance:none;width:100%;height:28px;margin:0;background:transparent;display:block}
+.wm-range::-webkit-slider-runnable-track{height:6px;border-radius:999px;background:#cfe1de}
+.wm-range::-webkit-slider-thumb{-webkit-appearance:none;appearance:none;width:22px;height:22px;margin-top:-8px;border-radius:50%;background:var(--primary);border:3px solid #fff;box-shadow:0 1px 5px rgba(15,31,36,.28)}
+.wm-range::-moz-range-track{height:6px;border-radius:999px;background:#cfe1de}
+.wm-range::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:var(--primary);border:3px solid #fff}
+.wm-switch{display:inline-flex;align-items:center;gap:6px;min-height:36px;padding:3px 10px 3px 4px;border-radius:999px;background:#dde6e5;border:1.5px solid var(--line);cursor:pointer;position:relative;flex:0 0 auto}
+.wm-switch input{position:absolute;opacity:0;width:1px;height:1px}
+.wm-switch-track{width:24px;height:24px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(15,31,36,.25);display:block;transition:transform .12s}
+.wm-switch:has(input:checked){background:var(--primary);border-color:var(--primary)}
+.wm-switch-text{font-size:12px;font-weight:800;color:var(--ink-2);white-space:nowrap}
+.wm-switch:has(input:checked) .wm-switch-text{color:#fff}
+.wm-switch:focus-within{outline:3px solid rgba(15,118,110,.35);outline-offset:2px}
+.wm-toggle-row{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:10px 12px;margin-bottom:12px}
+.wm-toggle-title{font-size:14px;font-weight:800;color:var(--ink)}
+.wm-seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:6px}
+.wm-seg-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;min-height:56px;padding:6px 4px;border-radius:14px;background:var(--bg);border:1.5px solid var(--line);color:var(--ink-2)}
+.wm-seg-btn b{font-size:15px;font-weight:800}
+.wm-seg-btn small{font-size:12px;font-weight:600;color:var(--sub)}
+.wm-seg-btn.is-active{background:var(--primary-soft);border-color:var(--primary);color:var(--primary-dark)}
+.wm-save{width:100%;min-height:52px;margin-top:14px;font-size:15.5px}
+.wm-save:disabled{background:#b9cfcc;cursor:default}
+.wm-result{margin-top:12px;background:var(--green-soft);border:1px solid #b7e4c7;border-radius:14px;padding:12px 14px}
+.wm-result-title{font-size:13.5px;font-weight:800;color:#14532d;margin:0}
+.wm-result-list{margin:8px 0 0;display:grid;grid-template-columns:auto 1fr;gap:4px 10px;font-size:12.5px}
+.wm-result-list dt{font-weight:800;color:#166534;margin:0}
+.wm-result-list dd{margin:0;font-weight:700;color:#14532d;overflow-wrap:anywhere}
+.wm-checks{display:flex;flex-direction:column;gap:6px;margin-top:10px}
+.wm-check{display:flex;align-items:flex-start;gap:9px;padding:9px 10px;border-radius:12px;background:var(--bg);border:1px solid var(--line);cursor:pointer}
+.wm-check.is-on{background:var(--primary-soft);border-color:#bfe3de}
+.wm-check input{position:absolute;opacity:0;width:1px;height:1px}
+.wm-check-box{flex:0 0 auto;width:22px;height:22px;border-radius:7px;border:1.5px solid var(--line);background:#fff;color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;line-height:1}
+.wm-check.is-on .wm-check-box{background:var(--primary);border-color:var(--primary)}
+.wm-check:focus-within{outline:3px solid rgba(15,118,110,.35);outline-offset:2px}
+.wm-check-text{font-size:13px;font-weight:700;color:var(--ink-2);line-height:1.5;word-break:keep-all}
+#checkReset{margin-top:10px}
+
+@media (max-width:880px){
+  .wm-grid{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:420px){
+  .wm-tool{font-size:12px}
+  .wm-save{font-size:15px}
+}
+
+[hidden]{display:none!important}
+
+/* ── 증명사진·용량 맞춤 (20호) 전용 추가 스타일 ── */
+.wm-canvas-wrap.is-crop{padding:10px;display:flex;justify-content:center;background:repeating-conic-gradient(#e9eef6 0% 25%, #f6f9fd 0% 50%) 50% / 18px 18px}
+.wm-canvas.is-grab{touch-action:none;cursor:grab;border-radius:6px;box-shadow:0 4px 14px rgba(16,27,45,.16);max-height:520px;width:auto;max-width:100%}
+.wm-canvas.is-grab.is-dragging{cursor:grabbing}
+.wm-legend{display:flex;flex-wrap:wrap;gap:6px}
+.wm-legend-chip{display:inline-flex;align-items:center;gap:5px;font-size:12px;font-weight:700;color:var(--ink-2);background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 9px;white-space:nowrap}
+.wm-legend-dot{width:8px;height:8px;border-radius:999px;background:#ff2d87;flex:0 0 auto}
+.wm-spec-pill{display:block;margin-top:10px;font-size:13px;font-weight:800;color:var(--primary-dark);background:var(--primary-soft);border:1px solid #bfe3de;border-radius:12px;padding:8px 11px;line-height:1.5;word-break:keep-all}
+.wm-preset-note{margin-top:8px;font-size:12.5px;font-weight:600;color:var(--ink-2);line-height:1.6;word-break:keep-all}
+.wm-size-inputs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.wm-size-field{display:flex;flex-direction:column;gap:4px;min-width:0}
+.wm-size-field input{margin-top:0}
+.wm-size-field input.is-error{border-color:#e11d48;background:#fff1f2}
+.wm-err{color:#be123c!important;font-weight:800!important}
+.wm-guide-box{margin-top:12px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:12px;display:flex;flex-direction:column;gap:9px}
+.wm-zoom-box{margin-top:10px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:11px 12px;display:flex;flex-direction:column;gap:8px}
+.wm-zoom-actions{display:flex;flex-wrap:wrap;gap:6px}
+.wm-zoom-actions .btn{flex:1 1 80px}
+.wm-target-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-top:6px}
+.wm-target{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:52px;padding:5px 2px;border-radius:12px;background:#fff;border:1.5px solid var(--line);color:var(--ink-2)}
+.wm-target b{font-size:13.5px;font-weight:800}
+.wm-target small{font-size:12px;color:var(--sub);font-weight:600}
+.wm-target.is-active{background:var(--primary-soft);border-color:var(--primary);color:var(--primary-dark)}
+.wm-seg.is-three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.wm-result.is-warn{background:#fdf3d8;border-color:#f0dfae}
+.wm-result.is-warn .wm-result-title{color:#5b3a04}
+.wm-result.is-warn .wm-result-list dt,.wm-result.is-warn .wm-result-list dd{color:#6b4708}
+.wm-compare{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}
+.wm-compare-box{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 10px;display:flex;flex-direction:column;gap:2px;min-width:0}
+.wm-compare-box.is-after{border-color:#8fc3a4;background:#f4fdf7}
+.wm-compare-label{font-size:12px;font-weight:800;color:var(--sub)}
+.wm-compare-value{font-size:14px;font-weight:800;color:var(--ink)}
+.wm-compare-sub{font-size:12px;font-weight:600;color:var(--sub)}
+.wm-spec-table{width:100%;border-collapse:collapse;font-size:13px;margin-top:8px}
+.wm-spec-table th,.wm-spec-table td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top;word-break:keep-all}
+.wm-spec-table th{font-weight:800;color:var(--primary-dark);white-space:nowrap}
+.wm-spec-table td{font-weight:600;color:var(--ink-2)}
+@media (max-width:420px){
+  .wm-target-grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .wm-seg.is-three .wm-seg-btn small{font-size:12px}
+}
+
+</style>
+</head>
+<body>
+<a class="hub-skip" href="#main">본문으로 건너뛰기</a>
+<header class="hub-top">
+  <div class="hub-top-inner">
+    <a class="hub-back" href="../../" aria-label="시차이 도구함 홈으로 돌아가기">← 도구 허브</a>
+    <span class="hub-top-note">무료 · 설치 없음 · 기기 내 처리 · 서버 전송 0건</span>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">📸 시차이 도구함 20호 · 증명사진·용량 맞춤</p>
+      <h1>여권·이력서 증명사진,<br>규격 자르고 용량까지 한 번에</h1>
+      <p class="lead">여권 3.5×4.5cm(413×531px), 반명함 3×4cm(354×472px), 운전면허, 이력서 300×400px 규격에 맞게 사진을 자르고, 눈높이·얼굴 폭 가이드선으로 얼굴 위치를 맞추고, 50KB~1MB 목표 용량 이하로 자동 압축해 EXIF·GPS 없는 JPG·WebP·PNG로 저장하세요. 사진은 100% 브라우저 안에서만 처리되고 어디에도 전송·저장되지 않습니다.</p>
+      <div class="hero-stats">
+        <span>🔒 서버 전송 0건 · 외부 API 0건</span>
+        <span>📐 여권·반명함·운전면허·이력서·직접 입력</span>
+        <span>🎯 목표 용량 50KB~1MB 자동 압축</span>
+        <span>👤 얼굴·눈높이 가이드선(미리보기 전용)</span>
+        <span>🧹 EXIF·GPS 제거 저장</span>
+      </div>
+      <div class="notice" role="note">
+        <strong>꼭 읽어 주세요 ·</strong> 공식 접수처 규정은 최종 확인이 필요해요. 여권과·운전면허시험장·학교·기업 등 접수처마다 사진 규격과 용량이 다르고 규정이 바뀔 수 있으니, 제출 전 공식 안내를 꼭 확인하세요. 이 도구는 사진 규격 맞춤과 용량 압축을 돕는 <strong>보조 도구</strong>이며 접수·합격을 보장하지 않아요.
+      </div>
+    </div>
+  </section>
+
+  <section class="tool-section" aria-label="증명사진·용량 맞춤 편집기">
+    <div class="wrap">
+      <input type="file" id="fileInput" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" class="wm-hidden" data-testid="file-input" aria-label="사진 선택">
+
+      <div class="wm-grid">
+        <div class="wm-col">
+          <div class="card pad" id="uploadCard" data-testid="upload-card">
+            <div class="wm-upload-illust" aria-hidden="true">🪪</div>
+            <p class="wm-upload-title">증명사진으로 쓸 사진을 골라 주세요</p>
+            <p class="card-note">정면 얼굴이 잘 나온 사진 1장. JPG·PNG·WEBP 파일을 끌어다 놓아도 돼요. 사진은 기기 밖으로 나가지 않아요.</p>
+            <div class="btn-row">
+              <button type="button" class="btn btn-primary" id="pickBtn" data-testid="pick-btn">사진 선택하기</button>
+              <button type="button" class="btn btn-ghost" id="sampleBtn" data-testid="sample-btn">샘플 사진으로 해보기</button>
+            </div>
+            <p class="card-note">샘플은 캔버스로 그린 가상 인물 사진이에요. 이름·연락처 같은 개인정보는 들어 있지 않아요.</p>
+          </div>
+
+          <div class="card pad" id="previewCard" data-testid="preview-card" hidden>
+            <div class="row-between">
+              <h2 class="card-title">🖼️ 자르기 미리보기</h2>
+              <button type="button" class="link-btn" id="changeBtn" data-testid="change-btn">사진 바꾸기</button>
+            </div>
+            <div class="wm-canvas-wrap is-crop" id="canvasWrap" data-testid="canvas-wrap">
+              <canvas id="previewCanvas" class="wm-canvas is-grab" data-testid="preview-canvas" aria-label="규격 비율로 자른 증명사진 미리보기"></canvas>
+              <span class="wm-sample-badge" id="sampleBadge" data-testid="sample-badge" hidden>가상 샘플</span>
+            </div>
+            <p class="wm-meta" id="previewMeta" data-testid="preview-meta"></p>
+            <p class="wm-hint" id="panHint" data-testid="pan-hint">사진을 마우스나 손가락으로 드래그해 얼굴 위치를 맞추고, 아래 확대 슬라이더로 크기를 조절하세요. 저장 이미지에는 가이드선이 들어가지 않아요.</p>
+
+            <div class="wm-guide-box" data-testid="guide-box">
+              <div class="row-between">
+                <span class="field-label">얼굴 가이드선</span>
+                <label class="wm-switch" for="guideToggle"><input type="checkbox" id="guideToggle" data-testid="guide-toggle" checked><span class="wm-switch-track" aria-hidden="true"></span><span class="wm-switch-text">가이드</span></label>
+              </div>
+              <div class="wm-legend" data-testid="guide-legend">
+                <span class="wm-legend-chip"><span class="wm-legend-dot" aria-hidden="true"></span>눈높이 위에서 45%</span>
+                <span class="wm-legend-chip"><span class="wm-legend-dot" aria-hidden="true"></span>정수리 여백 위에서 8%</span>
+                <span class="wm-legend-chip"><span class="wm-legend-dot" aria-hidden="true"></span>턱 끝 위에서 86%</span>
+                <span class="wm-legend-chip"><span class="wm-legend-dot" aria-hidden="true"></span>얼굴 폭 좌우 22~78%</span>
+              </div>
+              <p class="wm-hint" id="guideHint" data-testid="guide-hint"></p>
+            </div>
+
+            <div class="wm-zoom-box" data-testid="zoom-box">
+              <div class="wm-slider-head"><label class="field-label" for="zoomSlider">확대</label><span class="wm-slider-value" id="zoomValue" data-testid="zoom-value">1.00×</span></div>
+              <input type="range" class="wm-range" id="zoomSlider" min="1" max="3" step="0.05" value="1" data-testid="zoom-slider" aria-label="확대">
+              <div class="wm-zoom-actions">
+                <button type="button" class="btn btn-ghost btn-sm" id="zoomOutBtn" data-testid="zoom-out">− 축소</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="zoomInBtn" data-testid="zoom-in">+ 확대</button>
+                <button type="button" class="btn btn-ghost btn-sm" id="zoomResetBtn" data-testid="zoom-reset">↺ 가운데로</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="wm-col">
+          <div class="card pad" data-testid="preset-card">
+            <h2 class="card-title">📐 사진 규격</h2>
+            <div class="chips wm-presets" id="presetGroup" role="group" aria-label="사진 규격 프리셋">
+              <button type="button" class="chip" data-preset="passport" aria-pressed="false" data-testid="preset-passport">여권</button>
+              <button type="button" class="chip" data-preset="half" aria-pressed="false" data-testid="preset-half">반명함</button>
+              <button type="button" class="chip" data-preset="license" aria-pressed="false" data-testid="preset-license">운전면허</button>
+              <button type="button" class="chip" data-preset="resume" aria-pressed="false" data-testid="preset-resume">이력서·원서</button>
+              <button type="button" class="chip" data-preset="custom" aria-pressed="false" data-testid="preset-custom">직접 입력</button>
+            </div>
+            <span class="wm-spec-pill" id="specText" data-testid="spec-text"></span>
+            <p class="wm-preset-note" id="presetNote" data-testid="preset-note"></p>
+            <div id="customFields" data-testid="custom-fields" hidden>
+              <div class="wm-size-inputs">
+                <label class="wm-size-field"><span class="field-label">가로 (px)</span><input type="number" inputmode="numeric" min="50" max="2400" class="wm-input" id="customWidth" data-testid="custom-width" value="400"></label>
+                <label class="wm-size-field"><span class="field-label">세로 (px)</span><input type="number" inputmode="numeric" min="50" max="2400" class="wm-input" id="customHeight" data-testid="custom-height" value="600"></label>
+              </div>
+              <p class="wm-hint" id="customNote" data-testid="custom-note" style="margin-top:8px">입력한 400×600px 비율로 잘라요. (50~2400px)</p>
+            </div>
+          </div>
+
+          <div class="card pad" data-testid="save-card">
+            <h2 class="card-title">💾 목표 용량·형식</h2>
+            <span class="field-label" style="margin-top:10px">목표 용량 (이하로 자동 압축)</span>
+            <div class="wm-target-grid" id="targetGrid" role="group" aria-label="목표 용량">
+              <button type="button" class="wm-target" data-kb="50" aria-pressed="false" data-testid="target-50"><b>50KB</b><small>이하</small></button>
+              <button type="button" class="wm-target" data-kb="100" aria-pressed="false" data-testid="target-100"><b>100KB</b><small>이하</small></button>
+              <button type="button" class="wm-target" data-kb="200" aria-pressed="false" data-testid="target-200"><b>200KB</b><small>이하</small></button>
+              <button type="button" class="wm-target" data-kb="500" aria-pressed="false" data-testid="target-500"><b>500KB</b><small>이하</small></button>
+              <button type="button" class="wm-target" data-kb="1024" aria-pressed="false" data-testid="target-1024"><b>1MB</b><small>이하</small></button>
+            </div>
+            <span class="field-label" style="margin-top:12px">파일 형식</span>
+            <div class="wm-seg is-three" id="formatGroup" role="group" aria-label="파일 형식">
+              <button type="button" class="wm-seg-btn" data-format="jpeg" aria-pressed="false" data-testid="format-jpeg"><b>JPG</b><small>품질 자동 압축</small></button>
+              <button type="button" class="wm-seg-btn" data-format="webp" aria-pressed="false" data-testid="format-webp"><b>WebP</b><small>같은 품질에 더 작게</small></button>
+              <button type="button" class="wm-seg-btn" data-format="png" aria-pressed="false" data-testid="format-png"><b>PNG</b><small>무손실 · 압축 미적용</small></button>
+            </div>
+            <p class="wm-hint" id="formatNote" data-testid="format-note" style="margin-top:8px"></p>
+            <button type="button" class="btn btn-primary wm-save" id="saveBtn" data-testid="save-btn" disabled>사진을 먼저 골라 주세요</button>
+            <div class="wm-result" id="resultCard" data-testid="result-card" hidden role="status">
+              <p class="wm-result-title" id="resultTitle" data-testid="result-title">✅ 저장했어요 · EXIF·GPS 메타데이터 제거됨</p>
+              <dl class="wm-result-list">
+                <dt>파일</dt><dd id="resultName" data-testid="result-name"></dd>
+                <dt>규격</dt><dd id="resultDims" data-testid="result-dims"></dd>
+                <dt>목표</dt><dd id="resultMet" data-testid="result-met"></dd>
+                <dt>품질</dt><dd id="resultQuality" data-testid="result-quality"></dd>
+              </dl>
+              <div class="wm-compare" data-testid="result-compare">
+                <div class="wm-compare-box"><span class="wm-compare-label">원본</span><span class="wm-compare-value" id="compareBefore" data-testid="compare-before"></span><span class="wm-compare-sub" id="compareBeforePx"></span></div>
+                <div class="wm-compare-box is-after"><span class="wm-compare-label">저장 후</span><span class="wm-compare-value" id="compareAfter" data-testid="compare-after"></span><span class="wm-compare-sub" id="compareSaved" data-testid="compare-saved"></span></div>
+              </div>
+              <p class="wm-hint" id="resultWarn" data-testid="result-warn" hidden style="margin-top:8px"></p>
+            </div>
+            <p class="card-note" style="margin-top:10px">저장할 때 원본 파일을 그대로 쓰지 않고 새 캔버스에 다시 그려 이미지로 만들어요. 그래서 원본의 EXIF·GPS·촬영 기기 정보가 들어가지 않고, 가이드선도 저장 이미지에 들어가지 않아요.</p>
+          </div>
+
+          <div class="card pad" data-testid="check-card">
+            <div class="row-between">
+              <h2 class="card-title">✅ 제출 전 체크리스트</h2>
+              <span class="wm-mask-count" id="checkCount" data-testid="guide-check-count">0/8</span>
+            </div>
+            <p class="card-note">제출하기 전에 아래 항목을 한 번 더 확인해요. 체크 상태는 이 기기에만 저장돼요.</p>
+            <ul class="wm-checks" id="checkList" data-testid="guide-checks"></ul>
+            <button type="button" class="link-btn" id="checkReset" data-testid="guide-check-reset" hidden>체크 초기화</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seo" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="guide-title">증명사진·용량 맞춤, 이렇게 활용하세요</h2>
+        <p>규격 프리셋을 고르고 → 사진을 드래그·확대로 맞춰 가이드선에 얼굴을 맞추고 → 목표 용량과 형식을 골라 저장하세요. 사진은 브라우저 밖으로 나가지 않습니다.</p>
+      </div>
+
+      <div class="guide-grid">
+        <article class="guide-card">
+          <span class="step">1</span>
+          <h3>규격 고르기</h3>
+          <p>여권<strong>3.5×4.5cm(413×531px)</strong>, 반명함<strong>3×4cm(354×472px)</strong>, 운전면허, 이력서<strong>300×400px</strong> 중 접수처가 요구하는 규격을 고르거나, <strong>직접 입력</strong>에 가로·세로 px를 넣어요.</p>
+        </article>
+        <article class="guide-card">
+          <span class="step">2</span>
+          <h3>얼굴 위치 맞추기</h3>
+          <p>사진을 불러오면 규격 비율로 잘려 보여요. 사진을 드래그하거나 <strong>확대 슬라이더(1.0×~3.0×)</strong>로 얼굴을 맞추고, 분홍 <strong>눈높이(45%)·정수리(8%)·턱(86%)·얼굴 폭(22~78%)</strong> 가이드선에 맞춰 주세요. 가이드선은 미리보기에만 보이고 저장 이미지에는 들어가지 않아요.</p>
+        </article>
+        <article class="guide-card">
+          <span class="step">3</span>
+          <h3>목표 용량·형식 고르기</h3>
+          <p><strong>50KB·100KB·200KB·500KB·1MB</strong> 중 목표 용량을 고르고 <strong>JPG·WebP·PNG</strong> 형식을 선택해요. JPG·WebP는 품질을 이진 탐색해 목표 용량 이하의 가장 높은 품질로 맞춰요.</p>
+        </article>
+        <article class="guide-card">
+          <span class="step">4</span>
+          <h3>저장하고 확인하기</h3>
+          <p>저장하면 새 캔버스에 다시 그린 파일이라 <strong>EXIF·GPS·촬영 기기 정보가 들어가지 않아요</strong>. 저장 결과에서 전·후 px·KB와 품질을 확인하세요.</p>
+        </article>
+      </div>
+
+      <h3>규격 한눈에 보기</h3>
+      <div class="table-wrap">
+        <table class="wm-spec-table" data-testid="spec-table">
+          <thead><tr><th>규격</th><th>기본 크기·비율과 메모</th></tr></thead>
+          <tbody>
+              <tr><th scope="row">여권</th><td>3.5×4.5cm · 413×531px(300dpi) · 비율 7:9 — 흰 배경, 6개월 이내, 정면·무표정</td></tr>
+              <tr><th scope="row">반명함</th><td>3×4cm · 354×472px(300dpi) · 비율 3:4 — 학교·관공서 신청서</td></tr>
+              <tr><th scope="row">운전면허</th><td>3.5×4.5cm · 413×531px · 비율 7:9 — 최근 6개월, 모자·색안경 없이 정면</td></tr>
+              <tr><th scope="row">이력서·원서</th><td>300×400px · 비율 3:4 — 지원처 양식에 따라 px·용량 변경</td></tr>
+              <tr><th scope="row">직접 입력</th><td>50~2400px · 입력한 px에서 비율 자동 계산 — 민원·신분증 제출용</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3>규격별 촬영 팁</h3>
+      <div class="guide-grid">
+        <article class="guide-card">
+          <h3>📸 여권 사진 (3.5×4.5cm · 413×531px)</h3>
+          <p>흰 배경에 정면·무표정, 눈을 가리지 않는 사진이 기본이에요. 안경은 되도록 벗고 머리카락이 눈썹을 가리지 않게 해 주세요. 6개월 이내 촬영 사진인지, 접수처가 요구하는 용량·규격이 맞는지 여권과 안내에서 최종 확인하세요.</p>
+        </article>
+        <article class="guide-card">
+          <h3>📸 반명함판 (3×4cm · 354×472px)</h3>
+          <p>학교 제출·각종 신청서에 많이 쓰는 3×4cm 규격이에요. 접수처가 3×4cm 대신 px만 안내했다면 직접 입력에서 그 px를 그대로 넣어 주세요. 배경색(흰색·파란색 등)은 접수처 안내를 따라 주세요.</p>
+        </article>
+        <article class="guide-card">
+          <h3>📸 운전면허증 (3.5×4.5cm · 413×531px)</h3>
+          <p>최근 6개월 이내, 모자·색안경 없이 정면으로 찍은 사진이 기본이에요. 운전면허시험장·도로교통공단이 안내하는 규격과 사진 심사 기준은 바뀔 수 있으니 응시 전 공식 안내에서 최종 확인하세요.</p>
+        </article>
+        <article class="guide-card">
+          <h3>📸 이력서·원서 (300×400px)</h3>
+          <p>기업·학교 양식마다 요구 px와 용량이 달라요. 지원처가 안내한 규격이 300×400px과 다르면 직접 입력으로 바꾸고, 모집 요강의 사진 규정을 먼저 확인하세요.</p>
+        </article>
+        <article class="guide-card">
+          <h3>📸 민원·신분증 제출 (직접 입력)</h3>
+          <p>접수처가 안내한 가로·세로 px를 그대로 입력하면 그 비율로 자를 수 있어요. 50~2400px 범위에서 입력할 수 있고 비율은 입력값에서 자동 계산돼요. 규격을 모르겠다면 접수처에 먼저 문의하세요.</p>
+        </article>
+      </div>
+
+      <h3>이 도구가 해 주는 일과 하지 않는 일</h3>
+      <div class="table-wrap">
+        <table class="cmp">
+          <thead>
+            <tr><th>구분</th><th>이 도구 (브라우저 내 증명사진 보조 도구)</th><th>사진관·공식 접수처</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>실행 위치</strong></td><td>내 브라우저 메모리 안에서만 (서버 전송 0건·외부 API 0건)</td><td>사진관·접수처 서버·창구</td></tr>
+            <tr><td><strong>잘하는 일</strong></td><td>여권·반명함·운전면허·이력서·직접 입력 규격 크롭, 얼굴·눈높이 검증 가이드선, 목표 용량(50KB~1MB) 이하 자동 압축(JPG·WebP 품질 이진 탐색), EXIF·GPS 제거 JPG·WebP·PNG 저장</td><td>실제 촬영·조명, 규정 심사, 접수</td></tr>
+            <tr><td><strong>하지 않는 일</strong></td><td>접수·합격 보장, 접수처 대신 제출·전송, 원본 파일 자체 수정, AI 얼굴 보정·배경 제거</td><td>—</td></tr>
+            <tr><td><strong>저장하는 것</strong></td><td>규격·목표 용량 설정값(<code>sichai_idphoto_settings_v1</code>)과 체크리스트 체크 상태(<code>sichai_idphoto_checks_v1</code>)만. 사진은 저장 안 함</td><td>접수 기록·제출 서류 보관 정책에 따름</td></tr>
+            <tr><td><strong>함께 하면 좋은 것</strong></td><td>접수처 공식 규격·용량 확인, 원본 사진 따로 보관, 6개월 이내 촬영 사진 사용</td><td>공식 안내·사진관 촬영</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 id="faq-title">증명사진·용량 맞춤 자주 묻는 질문</h3>
+      <div class="faq" aria-labelledby="faq-title">
+        <details>
+          <summary>증명사진·용량 맞춤은 무료인가요? 회원가입이 필요한가요?</summary>
+          <p>네. 규격 프리셋 크롭, 얼굴 가이드선, 목표 용량 자동 압축, JPG·WebP·PNG 저장을 모두 무료로 쓸 수 있고 회원가입·앱 설치·결제가 필요 없습니다. 모든 처리는 내 기기 브라우저 안에서만 이루어지며 서버 전송 0건·외부 API 호출 0건입니다.</p>
+        </details>
+        <details>
+          <summary>사진이 서버로 전송되거나 저장되나요?</summary>
+          <p>전송되지 않고 저장되지도 않습니다. 고른 사진과 자르는 위치는 브라우저 메모리에서만 처리되며 서버·외부 API로 보내는 코드가 없고 localStorage에도 저장하지 않습니다. 화면을 새로고침하거나 닫으면 사라집니다. localStorage에는 규격·목표 용량 설정값(키 sichai_idphoto_settings_v1)과 제출 전 체크리스트 체크 상태(키 sichai_idphoto_checks_v1)만 저장됩니다.</p>
+        </details>
+        <details>
+          <summary>여권 사진 규격은 어떻게 되나요?</summary>
+          <p>이 도구의 여권 프리셋은 3.5×4.5cm(413×531px, 300dpi)입니다. 흰 배경, 최근 6개월 이내 촬영, 정면·무표정이 기본이지만 촬영·제출 규정은 바뀔 수 있으니 외교부 여권 안내와 접수처 안내에서 최종 확인하세요. 규격이 다르면 직접 입력에서 가로·세로 px를 그대로 넣을 수 있습니다.</p>
+        </details>
+        <details>
+          <summary>반명함·운전면허·이력서 사진 규격도 알려 주세요.</summary>
+          <p>반명함판은 3×4cm(354×472px), 운전면허증은 3.5×4.5cm(413×531px), 이력서·원서는 300×400px을 기본값으로 제공합니다. 운전면허 규정은 도로교통공단·운전면허시험장 안내를, 이력서·원서 규격은 지원처가 안내한 px·용량을 확인하세요. 기준이 다르면 직접 입력에서 px를 바꿔 주세요.</p>
+        </details>
+        <details>
+          <summary>목표 용량(KB)은 어떻게 맞추나요? 화질은 어떻게 되나요?</summary>
+          <p>JPG·WebP는 품질 95%부터 30%까지 이진 탐색해 목표 용량(50KB·100KB·200KB·500KB·1MB) 이하를 만족하는 가장 높은 품질을 자동으로 고릅니다. 품질 30%에서도 목표를 넘으면 "목표 용량보다 커요"라고 알려 주니 규격 px를 줄이거나 WebP로 바꿔 보세요. PNG는 무손실이라 품질 압축이 적용되지 않습니다.</p>
+        </details>
+        <details>
+          <summary>EXIF·GPS 정보가 정말 지워지나요?</summary>
+          <p>네. 저장할 때 원본 파일을 그대로 복사하지 않고 캔버스에 다시 그려 새 이미지(JPG·WebP·PNG)로 만들기 때문에 원본의 EXIF·GPS·촬영 기기 정보가 들어가지 않습니다. 다만 기기에 남아 있는 원본 파일 자체는 바뀌지 않으니 원본은 따로 보관하고 제출용 사본만 보내세요.</p>
+        </details>
+        <details>
+          <summary>가이드선이 저장한 사진에도 들어가나요?</summary>
+          <p>아니요. 눈높이·정수리·턱·얼굴 폭 가이드선은 위치를 맞추기 쉽도록 미리보기 화면에만 그립니다. 저장 이미지는 원본에서 자른 사진만 새 캔버스에 다시 그리므로 가이드선이 들어가지 않습니다.</p>
+        </details>
+        <details>
+          <summary>공식 규격과 다르면 어떻게 하나요? 접수는 보장되나요?</summary>
+          <p>이 도구는 규격 크롭과 용량 압축을 돕는 보조 도구이며 접수·합격을 보장하지 않습니다. 여권과·운전면허시험장·학교·기업·민원 접수처마다 사진 규격과 용량이 다르고 규정이 바뀔 수 있으니, 제출 전 공식 안내를 꼭 확인하세요.</p>
+        </details>
+      </div>
+
+      <div class="seo-note">
+        <strong>이용 안내 ·</strong> 공식 접수처 규정은 최종 확인이 필요해요. 이 페이지는 사진 규격 맞춤과 용량 압축을 돕는 보조 도구이며 접수·합격을 보장하지 않습니다. 고른 사진과 자르는 위치는 서버로 전송·저장되지 않고 브라우저를 닫으면 사라집니다. 저장된 설정값·체크리스트만 이 브라우저의 localStorage에 남습니다.
+      </div>
+      <p class="seo-sources">
+        함께 확인하면 좋은 공식 기관:
+        <a href="https://www.passport.go.kr/" target="_blank" rel="noopener">외교부 여권 안내</a> ·
+        <a href="https://www.koroad.or.kr/" target="_blank" rel="noopener">한국도로교통공단(운전면허)</a> ·
+        <a href="https://www.gov.kr/" target="_blank" rel="noopener">정부24</a> ·
+        <a href="https://www.epeople.go.kr/" target="_blank" rel="noopener">국민신문고</a>
+      </p>
+    </div>
+  </section>
+</main>
+
+<footer class="hub-foot">
+  <div class="hub-foot-inner">
+    <p class="hub-foot-notice">모든 처리는 기기 브라우저 안에서만 진행되며 서버로 전송되지 않습니다.</p>
+    <p class="hub-foot-tools">다른 무료 도구: <a href="../paycalc/">급여·주휴·퇴직금</a> · <a href="../watermark/">문서 워터마크·가리개</a> · <a href="../cleanphone/">사진 보안·중고폰 점검</a> · <a href="../ai-guard/">AI·스마트폰 보안 점검</a> · <a href="../pdf/">초간단 PDF</a></p>
+    <ul class="hub-foot-links">
+      <li><a href="../../">도구 허브</a></li>
+      <li><a href="../../about.html">사이트 소개</a></li>
+      <li><a href="../../privacy.html">개인정보처리방침</a></li>
+      <li><a href="../../contact.html">문의</a></li>
+    </ul>
+    <p class="hub-foot-copy">© 2026 시차이 도구함 (Sichai Tools)</p>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite" data-testid="toast"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  /* ───────── 상수 ───────── */
+  var PRESETS = [
+    { key: 'passport', label: '여권', short: '여권', desc: '여권 신청·갱신용 · 3.5×4.5cm', note: '흰 배경, 최근 6개월 이내, 정면·무표정이 기본이에요. 정확한 규격은 여권과·외교부 안내를 확인하세요.', w: 413, h: 531, mm: '3.5×4.5cm', dpi: 300 },
+    { key: 'half', label: '반명함', short: '반명함', desc: '반명함판 · 3×4cm · 354×472px', note: '학교·관공서·각종 신청서에 쓰는 3×4cm 규격이에요. 접수처가 px 기준을 따로 안내하면 직접 입력으로 맞추세요.', w: 354, h: 472, mm: '3×4cm', dpi: 300 },
+    { key: 'license', label: '운전면허', short: '운전면허', desc: '운전면허증용 · 3.5×4.5cm · 413×531px', note: '최근 6개월 이내, 모자·색안경 없이 정면 사진이 기본이에요. 최신 규정은 도로교통공단·운전면허시험장에 확인하세요.', w: 413, h: 531, mm: '3.5×4.5cm', dpi: 300 },
+    { key: 'resume', label: '이력서·원서', short: '이력서', desc: '이력서·입사지원·원서용 · 300×400px', note: '기업·학교 양식마다 요구 px가 달라요. 지원처가 안내한 규격이 다르면 직접 입력으로 바꿔 주세요.', w: 300, h: 400, mm: null, dpi: null },
+    { key: 'custom', label: '직접 입력', short: '직접입력', desc: '민원·신분증 제출용 · px·비율 직접 입력', note: '접수처가 안내한 가로·세로 px를 그대로 넣어 주세요. 비율은 입력한 px에서 자동으로 계산돼요.', w: 400, h: 600, mm: null, dpi: null }
+  ];
+  var FORMATS = [
+    { key: 'jpeg', label: 'JPG', desc: '품질 자동 압축', mime: 'image/jpeg', ext: 'jpg', lossy: true },
+    { key: 'webp', label: 'WebP', desc: '같은 품질에 더 작게', mime: 'image/webp', ext: 'webp', lossy: true },
+    { key: 'png', label: 'PNG', desc: '무손실 · 압축 미적용', mime: 'image/png', ext: 'png', lossy: false }
+  ];
+  var TARGETS = [
+    { kb: 50, label: '50KB', bytes: 51200 },
+    { kb: 100, label: '100KB', bytes: 102400 },
+    { kb: 200, label: '200KB', bytes: 204800 },
+    { kb: 500, label: '500KB', bytes: 512000 },
+    { kb: 1024, label: '1MB', bytes: 1048576 }
+  ];
+  var DEFAULTS = { preset: 'passport', customWidth: 400, customHeight: 600, zoom: 1, offsetX: 0, offsetY: 0, guideOn: true, targetKb: 200, format: 'jpeg' };
+  var CUSTOM_MIN = 50, CUSTOM_MAX = 2400, MIN_ZOOM = 1, MAX_ZOOM = 3, ZOOM_STEP = 0.05;
+  var GUIDE_COLOR = '#ff2d87';
+  var SETTINGS_KEY = 'sichai_idphoto_settings_v1';
+  var CHECKS_KEY = 'sichai_idphoto_checks_v1';
+  var CHECKS = [
+    { id: 'recent', text: '최근 6개월 이내에 촬영한 사진이에요' },
+    { id: 'front', text: '정면을 바라보고 고개를 기울이지 않았어요' },
+    { id: 'clear', text: '눈·눈썹·입이 머리카락이나 안경테에 가리지 않았어요' },
+    { id: 'nogear', text: '모자·선글라스·색안경은 벗었어요 (안경은 최대한 벗기)' },
+    { id: 'bg', text: '배경은 흰색 또는 단색이고 얼굴·배경에 그림자가 없어요' },
+    { id: 'face', text: '표정은 중립적이고 입을 다물고 있어요' },
+    { id: 'frame', text: '어깨 위 상반신이 나오고 얼굴이 화면의 70~80%를 차지해요' },
+    { id: 'spec', text: '접수처가 요구하는 규격 px와 용량(KB)을 확인했어요' }
+  ];
+  var FONT_STACK = "Pretendard, Pretendard Variable, -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Noto Sans CJK KR', 'Liberation Sans', 'Malgun Gothic', sans-serif";
+
+  /* ───────── 유틸 ───────── */
+  function $(sel) { return document.querySelector(sel); }
+  function $all(sel) { return Array.prototype.slice.call(document.querySelectorAll(sel)); }
+  function clamp(n, min, max) { if (!isFinite(n)) return min; return Math.min(max, Math.max(min, n)); }
+  function roundTo(n, step) { return Math.round(n / step) * step; }
+  function gcd(a, b) { a = Math.abs(Math.round(a)); b = Math.abs(Math.round(b)); while (b) { var t = a % b; a = b; b = t; } return a || 1; }
+  function presetOf(key) { for (var i = 0; i < PRESETS.length; i++) if (PRESETS[i].key === key) return PRESETS[i]; return PRESETS[0]; }
+  function formatOf(key) { for (var i = 0; i < FORMATS.length; i++) if (FORMATS[i].key === key) return FORMATS[i]; return FORMATS[0]; }
+  function targetOf(kb) { for (var i = 0; i < TARGETS.length; i++) if (TARGETS[i].kb === kb) return TARGETS[i]; return TARGETS[2]; }
+  function pad2(n) { return (n < 10 ? '0' : '') + n; }
+
+  function sanitize(input) {
+    var raw = input && typeof input === 'object' ? input : {};
+    var preset = DEFAULTS.preset;
+    for (var i = 0; i < PRESETS.length; i++) if (PRESETS[i].key === raw.preset) preset = raw.preset;
+    var format = DEFAULTS.format;
+    for (var j = 0; j < FORMATS.length; j++) if (FORMATS[j].key === raw.format) format = raw.format;
+    var targetKb = DEFAULTS.targetKb;
+    for (var k = 0; k < TARGETS.length; k++) if (TARGETS[k].kb === raw.targetKb) targetKb = raw.targetKb;
+    return {
+      preset: preset,
+      customWidth: Math.round(clamp(typeof raw.customWidth === 'number' ? raw.customWidth : DEFAULTS.customWidth, CUSTOM_MIN, CUSTOM_MAX)),
+      customHeight: Math.round(clamp(typeof raw.customHeight === 'number' ? raw.customHeight : DEFAULTS.customHeight, CUSTOM_MIN, CUSTOM_MAX)),
+      zoom: clamp(roundTo(typeof raw.zoom === 'number' ? raw.zoom : 1, 0.01), MIN_ZOOM, MAX_ZOOM),
+      offsetX: clamp(typeof raw.offsetX === 'number' ? raw.offsetX : 0, -1, 1),
+      offsetY: clamp(typeof raw.offsetY === 'number' ? raw.offsetY : 0, -1, 1),
+      guideOn: typeof raw.guideOn === 'boolean' ? raw.guideOn : DEFAULTS.guideOn,
+      targetKb: targetKb,
+      format: format
+    };
+  }
+  function loadSettings() {
+    try { var raw = localStorage.getItem(SETTINGS_KEY); return sanitize(raw ? JSON.parse(raw) : null); } catch (e) { return sanitize(null); }
+  }
+  function saveSettings() { try { localStorage.setItem(SETTINGS_KEY, JSON.stringify(sanitize(state))); } catch (e) { /* noop */ } }
+
+  function outputSize(st) {
+    if (st.preset === 'custom') return { w: Math.round(clamp(st.customWidth, CUSTOM_MIN, CUSTOM_MAX)), h: Math.round(clamp(st.customHeight, CUSTOM_MIN, CUSTOM_MAX)) };
+    var p = presetOf(st.preset); return { w: p.w, h: p.h };
+  }
+  function ratioText(w, h) { var g = gcd(w, h); return Math.round(w / g) + ':' + Math.round(h / g); }
+  function specText(st) {
+    var o = outputSize(st); var p = presetOf(st.preset);
+    if (st.preset === 'custom') return '직접 입력 ' + o.w + '×' + o.h + 'px · 비율 ' + ratioText(o.w, o.h);
+    var parts = [o.w + '×' + o.h + 'px'];
+    if (p.mm) parts.push(p.mm); if (p.dpi) parts.push(p.dpi + 'dpi');
+    parts.push('비율 ' + ratioText(o.w, o.h)); return parts.join(' · ');
+  }
+  function coverCrop(w, h, aspect) {
+    var sw, sh;
+    if (w / h > aspect) { sh = h; sw = h * aspect; } else { sw = w; sh = w / aspect; }
+    return { sx: (w - sw) / 2, sy: (h - sh) / 2, sw: sw, sh: sh };
+  }
+  function cropRectFor(w, h, aspect, zoom, ox, oy) {
+    var base = coverCrop(w, h, aspect); var z = clamp(zoom, MIN_ZOOM, MAX_ZOOM);
+    var sw = base.sw / z, sh = base.sh / z; var mx = w - sw, my = h - sh;
+    return { sx: clamp((mx * (clamp(ox, -1, 1) + 1)) / 2, 0, mx), sy: clamp((my * (clamp(oy, -1, 1) + 1)) / 2, 0, my), sw: sw, sh: sh };
+  }
+  function offsetDelta(deltaCss, cssLen, srcLen, cropLen) {
+    if (!(cssLen > 0) || !(srcLen > 0)) return 0;
+    var maxShift = srcLen - cropLen; if (maxShift <= 0.0001) return 0;
+    return (deltaCss * (cropLen / cssLen)) / (maxShift / 2);
+  }
+  function previewDims(w, h, maxSide) {
+    var m = Math.max(w, h) || 1, s = (maxSide || 480) / m;
+    return { w: Math.max(1, Math.round(w * s)), h: Math.max(1, Math.round(h * s)) };
+  }
+  function formatBytes(b) {
+    if (!isFinite(b) || b < 0) return '-';
+    if (b < 1024) return Math.round(b) + 'B';
+    if (b < 1048576) return (b / 1024).toFixed(1) + 'KB';
+    return (b / 1048576).toFixed(2) + 'MB';
+  }
+  function percentSaved(orig, fin) { return orig > 0 ? Math.round((1 - fin / orig) * 100) : 0; }
+  function compactDate(d) { return '' + d.getFullYear() + pad2(d.getMonth() + 1) + pad2(d.getDate()); }
+  function fileName(st, o, fmtKey) { return '증명사진_' + presetOf(st.preset).short + '_' + o.w + 'x' + o.h + '_' + compactDate(new Date()) + '.' + formatOf(fmtKey).ext; }
+
+  function findQuality(encode, targetBytes) {
+    var minQ = 30, maxQ = 95, attempts = 0;
+    function tryQ(q) { attempts += 1; return encode(q); }
+    return Promise.resolve(tryQ(maxQ)).then(function (top) {
+      if (top.bytes <= targetBytes) return { quality: maxQ, result: top, attempts: attempts, met: true, tooBigAtMin: false };
+      return tryQ(minQ).then(function (low) {
+        if (low.bytes > targetBytes) return { quality: minQ, result: low, attempts: attempts, met: false, tooBigAtMin: true };
+        var lo = minQ, hi = maxQ, bestQ = minQ, bestR = low;
+        function step() {
+          if (hi - lo <= 1) return { quality: bestQ, result: bestR, attempts: attempts, met: true, tooBigAtMin: false };
+          var mid = Math.floor((lo + hi) / 2);
+          return tryQ(mid).then(function (r) {
+            if (r.bytes <= targetBytes) { lo = mid; bestQ = mid; bestR = r; } else { hi = mid; }
+            return step();
+          });
+        }
+        return step();
+      });
+    });
+  }
+
+  /* ───────── 상태 ───────── */
+  var state = loadSettings();
+  var image = null;            // { el, width, height, name, bytes, isSample }
+  var busy = false;
+  var dragRef = null;
+  var checked = loadChecks();
+
+  var canvas = $('#previewCanvas');
+  var fileInput = $('#fileInput');
+  var toastTimer = null;
+
+  function showToast(msg) {
+    var t = $('#toast'); if (!t) return;
+    t.textContent = msg; t.classList.add('is-visible');
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { t.classList.remove('is-visible'); }, 2400);
+  }
+
+  function writeLocal(key, value) { try { localStorage.setItem(key, value); } catch (e) { /* noop */ } }
+
+  /* ───────── 미리보기 렌더 ───────── */
+  function drawGuides(ctx, w, h) {
+    var baseW = Math.max(2, Math.round(Math.min(w, h) * 0.008));
+    var lines = [
+      { y: h * 0.45, x1: 0, x2: w, dashed: false, lw: baseW + 1 },
+      { y: h * 0.08, x1: 0, x2: w, dashed: true, lw: baseW },
+      { y: h * 0.86, x1: 0, x2: w, dashed: true, lw: baseW },
+      { v: w * 0.22, dashed: true, lw: baseW },
+      { v: w * 0.78, dashed: true, lw: baseW },
+      { v: w * 0.5, dashed: true, lw: baseW }
+    ];
+    ctx.save(); ctx.strokeStyle = GUIDE_COLOR; ctx.globalAlpha = 1;
+    for (var i = 0; i < lines.length; i++) {
+      var L = lines[i]; ctx.lineWidth = L.lw;
+      ctx.setLineDash(L.dashed ? [Math.max(5, Math.round(w * 0.022)), Math.max(3, Math.round(w * 0.014))] : []);
+      ctx.beginPath();
+      if (L.v != null) { ctx.moveTo(Math.round(L.v), Math.round(h * 0.08)); ctx.lineTo(Math.round(L.v), Math.round(h * 0.86)); }
+      else { ctx.moveTo(Math.round(L.x1), Math.round(L.y)); ctx.lineTo(Math.round(L.x2), Math.round(L.y)); }
+      ctx.stroke();
+    }
+    ctx.setLineDash([]); ctx.restore();
+  }
+
+  function currentCrop() {
+    if (!image) return null;
+    var o = outputSize(state);
+    return cropRectFor(image.width, image.height, o.w / o.h, state.zoom, state.offsetX, state.offsetY);
+  }
+
+  function drawPreview() {
+    if (!image || !canvas) return;
+    var o = outputSize(state); var crop = currentCrop();
+    var dims = previewDims(o.w, o.h, 480);
+    if (canvas.width !== dims.w) canvas.width = dims.w;
+    if (canvas.height !== dims.h) canvas.height = dims.h;
+    var ctx = canvas.getContext('2d'); if (!ctx) return;
+    ctx.save(); ctx.globalAlpha = 1; ctx.filter = 'none';
+    ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(image.el, crop.sx, crop.sy, crop.sw, crop.sh, 0, 0, canvas.width, canvas.height);
+    ctx.restore();
+    if (state.guideOn) drawGuides(ctx, canvas.width, canvas.height);
+  }
+
+  function updateUI() {
+    var o = outputSize(state); var p = presetOf(state.preset); var t = targetOf(state.targetKb); var f = formatOf(state.format);
+
+    $all('#presetGroup .chip').forEach(function (b) {
+      var on = b.getAttribute('data-preset') === state.preset;
+      b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if ($('#specText')) $('#specText').textContent = specText(state);
+    if ($('#presetNote')) $('#presetNote').textContent = p.desc + '. ' + p.note;
+    if ($('#customFields')) $('#customFields').hidden = state.preset !== 'custom';
+    if ($('#customWidth')) $('#customWidth').value = String(state.customWidth);
+    if ($('#customHeight')) $('#customHeight').value = String(state.customHeight);
+
+    $all('#targetGrid .wm-target').forEach(function (b) {
+      var on = Number(b.getAttribute('data-kb')) === state.targetKb;
+      b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    $all('#formatGroup .wm-seg-btn').forEach(function (b) {
+      var on = b.getAttribute('data-format') === state.format;
+      b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    if ($('#formatNote')) {
+      $('#formatNote').textContent = state.format === 'png'
+        ? 'PNG는 무손실이라 품질 자동 압축이 적용되지 않아요. 용량을 맞추려면 JPG·WebP를 고르세요.'
+        : f.label + ' 품질을 95%→30%로 이진 탐색해 ' + t.label + ' 이하의 가장 높은 품질을 찾아요.';
+    }
+
+    if ($('#guideToggle')) {
+      $('#guideToggle').checked = !!state.guideOn;
+      if ($('#guideHint')) $('#guideHint').textContent = state.guideOn
+        ? '분홍 가이드선에 눈높이·정수리·턱·얼굴 폭을 맞춰 보세요. 가이드선은 미리보기에만 보이고 저장 이미지에는 들어가지 않아요.'
+        : '가이드선이 꺼져 있어요. 켜면 눈높이·정수리·턱·얼굴 폭을 맞추기 쉬워요.';
+    }
+    if ($('#zoomValue')) $('#zoomValue').textContent = state.zoom.toFixed(2) + '×';
+    if ($('#zoomSlider')) $('#zoomSlider').value = String(state.zoom);
+    if ($('#zoomOutBtn')) $('#zoomOutBtn').disabled = state.zoom <= MIN_ZOOM;
+    if ($('#zoomInBtn')) $('#zoomInBtn').disabled = state.zoom >= MAX_ZOOM;
+    if ($('#panHint')) $('#panHint').hidden = !image;
+    if ($('#previewMeta')) $('#previewMeta').textContent = image ? (image.name + ' · 원본 ' + image.width + '×' + image.height + 'px · ' + formatBytes(image.bytes) + ' → 저장 ' + o.w + '×' + o.h + 'px') : '';
+    if ($('#saveBtn')) {
+      $('#saveBtn').textContent = busy ? '용량 맞추는 중…' : (image ? o.w + '×' + o.h + 'px 증명사진 저장하기' : '사진을 먼저 골라 주세요');
+      $('#saveBtn').disabled = !image || busy;
+    }
+    drawPreview();
+  }
+
+  function patch(p) {
+    var next = Object.assign({}, state, p); state = sanitize(next);
+    hideResult();
+    updateUI(); saveSettings();
+  }
+
+  function hideResult() { var r = $('#resultCard'); if (r) r.hidden = true; }
+
+  /* ───────── 이미지 불러오기 ───────── */
+  function applyImage(next) {
+    image = next;
+    state = sanitize(Object.assign({}, state, { zoom: 1, offsetX: 0, offsetY: 0 }));
+    hideResult();
+    if ($('#uploadCard')) $('#uploadCard').hidden = true;
+    if ($('#previewCard')) $('#previewCard').hidden = false;
+    if ($('#sampleBadge')) $('#sampleBadge').hidden = !next.isSample;
+    updateUI(); saveSettings();
+  }
+
+  function loadFromSrc(src, name, bytes, isSample) {
+    var img = new Image();
+    img.onload = function () {
+      applyImage({ el: img, width: img.naturalWidth || img.width, height: img.naturalHeight || img.height, name: name, bytes: bytes, isSample: isSample });
+    };
+    img.onerror = function () { showToast('이미지를 열지 못했어요. 다른 사진으로 다시 시도해 주세요'); };
+    img.src = src;
+  }
+
+  function handleFile(file) {
+    if (!file) return;
+    if (!file.type || file.type.indexOf('image/') !== 0) { showToast('이미지 파일(JPG·PNG·WebP)만 열 수 있어요.'); return; }
+    if (file.size > 30 * 1024 * 1024) { showToast('사진은 30MB 이하만 열 수 있어요'); return; }
+    var reader = new FileReader();
+    reader.onerror = function () { showToast('파일을 읽지 못했어요. 다시 골라 주세요.'); };
+    reader.onload = function () {
+      loadFromSrc(String(reader.result), file.name, file.size, false);
+      showToast('사진을 불러왔어요 · 기기 안에서만 열려요');
+    };
+    reader.readAsDataURL(file);
+  }
+
+  /* ───────── 가상 샘플 증명사진 (900×1200) ───────── */
+  function createSample() {
+    var W = 900, H = 1200;
+    var c = document.createElement('canvas'); c.width = W; c.height = H;
+    var ctx = c.getContext('2d'); if (!ctx) return '';
+    var bg = ctx.createLinearGradient(0, 0, 0, H);
+    bg.addColorStop(0, '#f4f8fd'); bg.addColorStop(0.65, '#dde8f5'); bg.addColorStop(1, '#c9d9ec');
+    ctx.fillStyle = bg; ctx.fillRect(0, 0, W, H);
+    ctx.fillStyle = 'rgba(255,255,255,0.55)'; ctx.beginPath(); ctx.ellipse(450, 470, 420, 470, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#231a16'; ctx.beginPath(); ctx.ellipse(450, 566, 292, 458, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#1f3a5f'; ctx.beginPath(); ctx.moveTo(40, H); ctx.bezierCurveTo(70, 1120, 190, 1052, 356, 1032); ctx.lineTo(544, 1032); ctx.bezierCurveTo(710, 1052, 830, 1120, 860, H); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#e6b18f'; ctx.beginPath(); ctx.moveTo(372, 920); ctx.lineTo(528, 920); ctx.lineTo(544, 1052); ctx.lineTo(356, 1052); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.moveTo(356, 1032); ctx.lineTo(450, 1200); ctx.lineTo(544, 1032); ctx.lineTo(486, 1032); ctx.lineTo(450, 1112); ctx.lineTo(414, 1032); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#2563eb'; ctx.beginPath(); ctx.moveTo(432, 1068); ctx.lineTo(468, 1068); ctx.lineTo(484, 1200); ctx.lineTo(416, 1200); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#1d4ed8'; ctx.beginPath(); ctx.moveTo(432, 1068); ctx.lineTo(468, 1068); ctx.lineTo(462, 1100); ctx.lineTo(438, 1100); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#dba07d'; ctx.beginPath(); ctx.ellipse(214, 604, 34, 78, -0.05, 0, Math.PI * 2); ctx.ellipse(686, 604, 34, 78, 0.05, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#f0c4a5'; ctx.beginPath(); ctx.ellipse(450, 590, 238, 408, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.fillStyle = '#2c211b'; ctx.beginPath(); ctx.moveTo(212, 372); ctx.bezierCurveTo(222, 158, 336, 104, 450, 104); ctx.bezierCurveTo(566, 104, 682, 160, 688, 372); ctx.bezierCurveTo(640, 262, 560, 232, 468, 256); ctx.bezierCurveTo(372, 282, 300, 290, 212, 372); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = 'rgba(244,143,143,0.22)'; ctx.beginPath(); ctx.ellipse(292, 706, 68, 44, 0, 0, Math.PI * 2); ctx.ellipse(608, 706, 68, 44, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = '#3a2a20'; ctx.lineWidth = 20; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(286, 478); ctx.quadraticCurveTo(346, 446, 414, 470); ctx.moveTo(486, 470); ctx.quadraticCurveTo(554, 446, 614, 478); ctx.stroke();
+    var eyeY = 542, exs = [346, 554];
+    for (var i = 0; i < exs.length; i++) {
+      var ex = exs[i];
+      ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.ellipse(ex, eyeY, 54, 24, 0, 0, Math.PI * 2); ctx.fill();
+      ctx.strokeStyle = '#3a2a20'; ctx.lineWidth = 7; ctx.beginPath(); ctx.ellipse(ex, eyeY, 54, 24, 0, Math.PI * 1.05, Math.PI * 1.95); ctx.stroke();
+      ctx.fillStyle = '#6b4a2f'; ctx.beginPath(); ctx.arc(ex, eyeY + 1, 21, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#1b1b1b'; ctx.beginPath(); ctx.arc(ex, eyeY + 1, 10, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.arc(ex - 7, eyeY - 7, 5, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.strokeStyle = '#cf9372'; ctx.lineWidth = 9; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(448, 596); ctx.quadraticCurveTo(432, 676, 446, 692); ctx.quadraticCurveTo(458, 704, 478, 688); ctx.stroke();
+    ctx.fillStyle = '#b4534f'; ctx.beginPath(); ctx.ellipse(450, 800, 68, 18, 0, 0, Math.PI * 2); ctx.fill();
+    ctx.strokeStyle = '#9f3f3c'; ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(398, 800); ctx.quadraticCurveTo(450, 812, 502, 800); ctx.stroke();
+    ctx.font = '800 26px ' + FONT_STACK;
+    var badge = '가상 샘플 · 실제 인물 아님', tw = ctx.measureText(badge).width, bx = 22, by = 22, bw = tw + 28, bh = 46, rr = 23;
+    ctx.fillStyle = 'rgba(17,24,39,0.78)';
+    ctx.beginPath(); ctx.moveTo(bx + rr, by); ctx.arcTo(bx + bw, by, bx + bw, by + bh, rr); ctx.arcTo(bx + bw, by + bh, bx, by + bh, rr); ctx.arcTo(bx, by + bh, bx, by, rr); ctx.arcTo(bx, by, bx + bw, by, rr); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#ffffff'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.fillText(badge, bx + 14, by + bh / 2 + 1);
+    try { return c.toDataURL('image/png'); } catch (e) { return ''; }
+  }
+
+  function dataUrlBytes(dataUrl) {
+    var i = dataUrl.indexOf(','); if (i < 0) return 0;
+    var body = dataUrl.slice(i + 1); var pad = body.slice(-2) === '==' ? 2 : (body.slice(-1) === '=' ? 1 : 0);
+    return Math.max(0, Math.floor(body.length * 3 / 4) - pad);
+  }
+
+  function onSample() {
+    var url = createSample(); if (!url) { showToast('샘플을 만들지 못했어요. 다시 시도해 주세요'); return; }
+    loadFromSrc(url, '모의 증명사진 샘플', dataUrlBytes(url), true);
+    showToast('가상 샘플 증명사진을 불러왔어요');
+  }
+
+  /* ───────── 저장 ───────── */
+  function canvasToBlob(cv, mime, q) {
+    return new Promise(function (resolve) {
+      try {
+        cv.toBlob(function (b) { resolve(b || null); }, mime, q);
+      } catch (e) { resolve(null); }
+    });
+  }
+
+  function download(blob, name) {
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement('a'); a.href = url; a.download = name; a.rel = 'noopener'; a.style.display = 'none';
+    document.body.appendChild(a); a.click(); a.remove();
+    setTimeout(function () { try { URL.revokeObjectURL(url); } catch (e) { /* noop */ } }, 6000);
+  }
+
+  function save() {
+    if (!image || busy) return;
+    busy = true; updateUI();
+    var o = outputSize(state); var crop = currentCrop(); var fmt = formatOf(state.format); var tgt = targetOf(state.targetKb);
+    var cv = document.createElement('canvas'); cv.width = o.w; cv.height = o.h;
+    var ctx = cv.getContext('2d');
+    ctx.save(); ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, o.w, o.h);
+    ctx.imageSmoothingEnabled = true; ctx.imageSmoothingQuality = 'high';
+    ctx.drawImage(image.el, crop.sx, crop.sy, crop.sw, crop.sh, 0, 0, o.w, o.h); ctx.restore();
+
+    var chain;
+    if (!fmt.lossy) {
+      chain = canvasToBlob(cv, fmt.mime).then(function (b) {
+        if (!b) throw new Error('저장 파일을 만들지 못했어요');
+        return { blob: b, bytes: b.size, quality: null, attempts: 1, met: b.size <= tgt.bytes, tooBigAtMin: false };
+      });
+    } else {
+      chain = findQuality(function (q) {
+        return canvasToBlob(cv, fmt.mime, q / 100).then(function (b) {
+          if (!b) throw new Error('저장 파일을 만들지 못했어요');
+          if (b.type && b.type !== fmt.mime) throw new Error(fmt.label + ' 저장을 이 브라우저에서 지원하지 않아요. JPG로 저장해 주세요.');
+          return { bytes: b.size, blob: b };
+        });
+      }, tgt.bytes).then(function (r) {
+        return { blob: r.result.blob, bytes: r.result.bytes, quality: r.quality, attempts: r.attempts, met: r.met, tooBigAtMin: r.tooBigAtMin };
+      });
+    }
+
+    chain.then(function (res) {
+      var name = fileName(state, o, state.format);
+      download(res.blob, name);
+      var card = $('#resultCard');
+      card.hidden = false;
+      card.classList.toggle('is-warn', !res.met);
+      $('#resultTitle').textContent = res.met ? '✅ 저장했어요 · EXIF·GPS 메타데이터 제거됨' : '⚠️ 저장했지만 목표 용량보다 커요';
+      $('#resultName').textContent = name;
+      $('#resultDims').textContent = o.w + '×' + o.h + 'px · ' + formatBytes(res.bytes);
+      $('#resultMet').textContent = (state.targetKb >= 1024 ? '1MB' : state.targetKb + 'KB') + ' 이하 · ' + (res.met ? '맞춤' : '초과');
+      $('#resultQuality').textContent = res.quality !== null ? (fmt.label + ' ' + res.quality + '% · 이진 탐색 ' + res.attempts + '회') : 'PNG 무손실 · 압축 미적용';
+      $('#compareBefore').textContent = formatBytes(image.bytes);
+      $('#compareAfter').textContent = formatBytes(res.bytes);
+      var saved = percentSaved(image.bytes, res.bytes);
+      $('#compareSaved').textContent = (saved >= 0 ? '−' + saved + '%' : '+' + Math.abs(saved) + '%') + ' · ' + o.w + '×' + o.h + 'px';
+      $('#compareBeforePx').textContent = image.width + '×' + image.height + 'px';
+      var warn = $('#resultWarn');
+      if (!res.met) {
+        warn.hidden = false;
+        warn.textContent = res.tooBigAtMin ? '품질 30%에서도 목표 용량을 넘어요. 직접 입력에서 px를 줄이거나 WebP 형식으로 저장해 보세요.' : 'PNG는 무손실이라 목표 용량을 넘을 수 있어요. JPG·WebP로 저장해 보세요.';
+      } else { warn.hidden = true; }
+      showToast(res.met ? '증명사진을 저장했어요' : '저장했지만 목표 용량을 넘어요');
+    }).catch(function (err) {
+      showToast(err && err.message ? err.message : '저장 중 문제가 생겼어요. 다시 시도해 주세요');
+    }).then(function () { busy = false; updateUI(); });
+  }
+
+  /* ───────── 체크리스트 ───────── */
+  function loadChecks() {
+    try {
+      var raw = localStorage.getItem(CHECKS_KEY); if (!raw) return [];
+      var arr = JSON.parse(raw); if (!Array.isArray(arr)) return [];
+      var ids = CHECKS.map(function (c) { return c.id; });
+      return arr.filter(function (x) { return typeof x === 'string' && ids.indexOf(x) >= 0; });
+    } catch (e) { return []; }
+  }
+  function renderChecks() {
+    var list = $('#checkList'); if (!list) return;
+    list.innerHTML = '';
+    CHECKS.forEach(function (c) {
+      var on = checked.indexOf(c.id) >= 0;
+      var li = document.createElement('li');
+      var label = document.createElement('label');
+      label.className = 'wm-check' + (on ? ' is-on' : ''); label.setAttribute('data-testid', 'guide-check-row-' + c.id);
+      var input = document.createElement('input'); input.type = 'checkbox'; input.checked = on; input.setAttribute('data-testid', 'guide-check-' + c.id);
+      input.addEventListener('change', function () {
+        if (checked.indexOf(c.id) >= 0) checked = checked.filter(function (x) { return x !== c.id; }); else checked = checked.concat([c.id]);
+        writeLocal(CHECKS_KEY, JSON.stringify(checked)); renderChecks();
+      });
+      var box = document.createElement('span'); box.className = 'wm-check-box'; box.setAttribute('aria-hidden', 'true'); box.textContent = on ? '✓' : '';
+      var txt = document.createElement('span'); txt.className = 'wm-check-text'; txt.textContent = c.text;
+      label.appendChild(input); label.appendChild(box); label.appendChild(txt); li.appendChild(label); list.appendChild(li);
+    });
+    if ($('#checkCount')) $('#checkCount').textContent = checked.length + '/' + CHECKS.length;
+    if ($('#checkReset')) $('#checkReset').hidden = checked.length === 0;
+  }
+
+  /* ───────── 이벤트 연결 ───────── */
+  function bind() {
+    if ($('#pickBtn')) $('#pickBtn').addEventListener('click', function () { fileInput.click(); });
+    if ($('#changeBtn')) $('#changeBtn').addEventListener('click', function () { fileInput.click(); });
+    if (fileInput) fileInput.addEventListener('change', function (e) { var f = e.target.files && e.target.files[0]; handleFile(f); e.target.value = ''; });
+    if ($('#sampleBtn')) $('#sampleBtn').addEventListener('click', onSample);
+
+    ['uploadCard', 'previewCard'].forEach(function (id) {
+      var el = document.getElementById(id); if (!el) return;
+      el.addEventListener('dragover', function (e) { e.preventDefault(); el.classList.add('is-drag'); });
+      el.addEventListener('dragleave', function (e) { e.preventDefault(); el.classList.remove('is-drag'); });
+      el.addEventListener('drop', function (e) {
+        e.preventDefault(); el.classList.remove('is-drag');
+        var f = e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]; if (f) handleFile(f);
+      });
+    });
+
+    $all('#presetGroup .chip').forEach(function (b) {
+      b.addEventListener('click', function () {
+        var key = b.getAttribute('data-preset');
+        patch({ preset: key, zoom: 1, offsetX: 0, offsetY: 0 });
+      });
+    });
+
+    function onSizeInput() {
+      var w = Number($('#customWidth').value), h = Number($('#customHeight').value);
+      var note = $('#customNote'); var err = '';
+      var wEl = $('#customWidth'), hEl = $('#customHeight');
+      if (!String($('#customWidth').value).trim() || !String($('#customHeight').value).trim()) err = '가로·세로 px를 모두 입력해 주세요.';
+      else if (!isFinite(w) || !isFinite(h)) err = '숫자만 입력해 주세요. (' + CUSTOM_MIN + '~' + CUSTOM_MAX + 'px)';
+      else if (w < CUSTOM_MIN || w > CUSTOM_MAX || h < CUSTOM_MIN || h > CUSTOM_MAX) err = '가로·세로는 ' + CUSTOM_MIN + '~' + CUSTOM_MAX + 'px 사이로 입력해 주세요.';
+      wEl.classList.toggle('is-error', !!err); hEl.classList.toggle('is-error', !!err);
+      if (note) { note.textContent = err || ('입력한 ' + Math.round(w) + '×' + Math.round(h) + 'px 비율로 잘라요. (' + CUSTOM_MIN + '~' + CUSTOM_MAX + 'px)'); note.classList.toggle('wm-err', !!err); }
+      if (!err) { state = sanitize(Object.assign({}, state, { preset: 'custom', customWidth: Math.round(w), customHeight: Math.round(h) })); hideResult(); drawPreview(); saveSettings(); if ($('#specText')) $('#specText').textContent = specText(state); if ($('#saveBtn')) $('#saveBtn').textContent = outputSize(state).w + '×' + outputSize(state).h + 'px 증명사진 저장하기'; }
+    }
+    if ($('#customWidth')) $('#customWidth').addEventListener('input', onSizeInput);
+    if ($('#customHeight')) $('#customHeight').addEventListener('input', onSizeInput);
+
+    $all('#targetGrid .wm-target').forEach(function (b) {
+      b.addEventListener('click', function () { patch({ targetKb: Number(b.getAttribute('data-kb')) }); });
+    });
+    $all('#formatGroup .wm-seg-btn').forEach(function (b) {
+      b.addEventListener('click', function () { patch({ format: b.getAttribute('data-format') }); });
+    });
+
+    if ($('#guideToggle')) $('#guideToggle').addEventListener('change', function (e) { patch({ guideOn: !!e.target.checked }); });
+
+    if ($('#zoomSlider')) $('#zoomSlider').addEventListener('input', function (e) { patch({ zoom: Number(e.target.value) }); });
+    if ($('#zoomOutBtn')) $('#zoomOutBtn').addEventListener('click', function () { patch({ zoom: clamp(Math.round((state.zoom - 0.1) * 100) / 100, MIN_ZOOM, MAX_ZOOM) }); });
+    if ($('#zoomInBtn')) $('#zoomInBtn').addEventListener('click', function () { patch({ zoom: clamp(Math.round((state.zoom + 0.1) * 100) / 100, MIN_ZOOM, MAX_ZOOM) }); });
+    if ($('#zoomResetBtn')) $('#zoomResetBtn').addEventListener('click', function () { patch({ zoom: 1, offsetX: 0, offsetY: 0 }); showToast('가운데·확대 1.0×로 맞췄어요'); });
+
+    // 사진 드래그로 위치 조정 (마우스·터치 공통 pointer 이벤트)
+    if (canvas) {
+      canvas.addEventListener('pointerdown', function (e) {
+        if (!image) return;
+        if (e.pointerType === 'mouse' && e.button !== 0) return;
+        e.preventDefault();
+        try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* noop */ }
+        dragRef = { x: e.clientX, y: e.clientY, ox: state.offsetX, oy: state.offsetY };
+        canvas.classList.add('is-dragging');
+      });
+      canvas.addEventListener('pointermove', function (e) {
+        if (!dragRef || !image) return;
+        e.preventDefault();
+        var rect = canvas.getBoundingClientRect(); var crop = currentCrop();
+        var dOx = offsetDelta(e.clientX - dragRef.x, rect.width, image.width, crop.sw);
+        var dOy = offsetDelta(e.clientY - dragRef.y, rect.height, image.height, crop.sh);
+        state = sanitize(Object.assign({}, state, { offsetX: clamp(dragRef.ox - dOx, -1, 1), offsetY: clamp(dragRef.oy - dOy, -1, 1) }));
+        hideResult(); drawPreview(); saveSettings();
+      });
+      function endDrag(e) {
+        if (!dragRef) return; dragRef = null; canvas.classList.remove('is-dragging');
+        try { canvas.releasePointerCapture(e.pointerId); } catch (err) { /* noop */ }
+      }
+      canvas.addEventListener('pointerup', endDrag);
+      canvas.addEventListener('pointercancel', endDrag);
+    }
+
+    if ($('#saveBtn')) $('#saveBtn').addEventListener('click', save);
+    if ($('#checkReset')) $('#checkReset').addEventListener('click', function () { checked = []; writeLocal(CHECKS_KEY, '[]'); renderChecks(); });
+  }
+
+  /* ───────── 시작 ───────── */
+  bind();
+  renderChecks();
+  updateUI();
+})();
+
+</script>
+</body>
+</html>
